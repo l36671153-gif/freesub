@@ -2,20 +2,8 @@
   "version": 1,
   "outbounds": [
     {
-      "type": "hysteria2",
-      "tag": "🇩🇪 德国 | DEU_1",
-      "server": "135.126.21.107",
-      "server_port": 443,
-      "password": "6ac6d17d-040c-4fab-940e-8f5d72c3fed6",
-      "tls": {
-        "enabled": true,
-        "server_name": "de2-balance.rezproffx.ru",
-        "insecure": true
-      }
-    },
-    {
       "type": "vless",
-      "tag": "vless-1855705644",
+      "tag": "vless-1841767889",
       "server": "130.12.242.106",
       "server_port": 443,
       "uuid": "bc058e69-0444-4c7b-98da-bd67f0b143da",
@@ -25,7 +13,7 @@
         "server_name": "deepl.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -33,6 +21,44 @@
           "short_id": "15affa0af66dfc79"
         }
       }
+    },
+    {
+      "type": "vless",
+      "tag": "🆔ar14n24b 🔒 VL-TCP- ❔ XX 154ms",
+      "server": "48.103.231.2",
+      "server_port": 443,
+      "uuid": "a346c521-7a7f-452b-9356-a4893feb5982",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "ee1-r.bankai.party",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "FWitre1jinQR7qz5HQ0q2Q4Gg9xA9B0SyizCziN7Ch0",
+          "short_id": "457fab2ac885dbe0"
+        }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇩🇪 德国 | DEU #9",
+      "server": "Ir.wbzo.ir",
+      "server_port": 2080,
+      "uuid": "b7e3e8af-d1ca-45da-a95f-8b9ad77398b1",
+      "security": "auto",
+      "alter_id": 0
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇩🇪[www.v2nodes.com] ss-DE-1608...",
+      "server": "8.211.56.98",
+      "server_port": 443,
+      "method": "2022-blake3-chacha20-poly1305",
+      "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
     },
     {
       "type": "direct",
