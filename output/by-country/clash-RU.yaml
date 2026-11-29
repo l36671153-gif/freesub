@@ -3,22 +3,19 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
-- client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: mobile.api.Event
-  name: 🇷🇺 俄罗斯 | RUS_1
-  network: grpc
+- client-fingerprint: qq
+  name: 🔒 VL-TCP-TLS 🇷🇺 RU-136.148.83.71 443
   port: 443
-  server: leviko-ru0640.shopingggg.ir
-  servername: vps3.nemnogogo.com
+  server: 136.148.83.71
+  servername: wccfu-ru-79dc.my-fade.cloud
   tls: true
   type: vless
   udp: true
-  uuid: 38308ff1-5aa9-494f-a25a-0f2870d56b3e
+  uuid: 00000000-0000-0001-0000-000000000000
 proxy-groups:
 - name: PROXY
   proxies:
-  - 🇷🇺 俄罗斯 | RUS_1
+  - 🔒 VL-TCP-TLS 🇷🇺 RU-136.148.83.71 443
   type: select
 rules:
 - MATCH,PROXY

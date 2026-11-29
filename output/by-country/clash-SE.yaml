@@ -3,20 +3,23 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
-- alterId: 0
-  cipher: auto
-  name: 🔒 VM-TCP-TLS 🇸🇪 SE-62.93.166.184 1270
-  port: 1270
-  server: 62.93.166.184
-  servername: xmfhlpy.com
+- client-fingerprint: chrome
+  name: 🆔v2ray1_ng 🔒 VL-WS-N/A ❔ XX 31ms
+  network: ws
+  port: 2053
+  server: ws.dhafhdtjdti.site
+  servername: ws.dhafhdtjdti.site
   tls: true
-  type: vmess
+  type: vless
   udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  uuid: 9f749472-c636-4c5a-af51-7f8feefaac81
+  ws-opts:
+    headers: {}
+    path: /
 proxy-groups:
 - name: PROXY
   proxies:
-  - 🔒 VM-TCP-TLS 🇸🇪 SE-62.93.166.184 1270
+  - 🆔v2ray1_ng 🔒 VL-WS-N/A ❔ XX 31ms
   type: select
 rules:
 - MATCH,PROXY
