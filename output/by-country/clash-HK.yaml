@@ -3,25 +3,57 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
-- name: hysteria2-1853331593
+- name: 🏳️ ShatakVPN 987769
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   port: 443
   server: 202.146.222.29
   skip-cert-verify: true
-  sni: https%3a%2f%2ft.me%2fwangcai2%ef%a3%bf%c3%bc%c3%a1
+  sni: 202.146.222.29
   type: hysteria2
-- name: hysteria2-1832880229
+- name: hysteria2-1854131187
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  port: 443
+  server: 202.146.222.174
+  skip-cert-verify: true
+  sni: 202.146.222.174
+  type: hysteria2
+- name: hysteria2-1828371661
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  port: 443
+  server: 202.146.222.174
+  skip-cert-verify: true
+  sni: https://t.me/wangcai2
+  type: hysteria2
+- name: hysteria2-1832880248
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   port: 443
   server: 202.146.222.29
   skip-cert-verify: true
-  sni: https://t.me/wangcai2üá®üá≥
+  sni: whatsapp.com
+  type: hysteria2
+- name: hysteria2-1832880314
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  port: 443
+  server: 202.146.222.29
+  skip-cert-verify: true
+  sni: "https://t.me/wangcai2ð\x9F\x87ð\x9F\x87"
+  type: hysteria2
+- name: hysteria2-1828371510
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  port: 443
+  server: 202.146.222.29
+  skip-cert-verify: true
+  sni: css.rbxcdn.com
   type: hysteria2
 proxy-groups:
 - name: PROXY
   proxies:
-  - hysteria2-1853331593
-  - hysteria2-1832880229
+  - 🏳️ ShatakVPN 987769
+  - hysteria2-1854131187
+  - hysteria2-1828371661
+  - hysteria2-1832880248
+  - hysteria2-1832880314
+  - hysteria2-1828371510
   type: select
 rules:
 - MATCH,PROXY

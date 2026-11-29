@@ -4,23 +4,21 @@ mode: rule
 port: 7890
 proxies:
 - client-fingerprint: chrome
-  name: 🏳️ ShatakVPN 752571
-  network: ws
-  port: 8443
-  server: 147.93.171.8
-  servername: 147-93-171-8.sslip.io
+  name: vless-1926288618
+  port: 443
+  reality-opts:
+    public-key: 3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q
+    short-id: 6bdc8320
+  server: in.smrtai.top
+  servername: www.cloudflare.com
   tls: true
   type: vless
   udp: true
-  uuid: 591e7de6-f2dd-4ff9-ae21-8e00d5affa2a
-  ws-opts:
-    headers:
-      Host: 147-93-171-8.sslip.io
-    path: /vpn-live
+  uuid: 6bdc8320-7eae-46fc-be08-f5f54e65dfc8
 proxy-groups:
 - name: PROXY
   proxies:
-  - 🏳️ ShatakVPN 752571
+  - vless-1926288618
   type: select
 rules:
 - MATCH,PROXY

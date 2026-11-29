@@ -3,6 +3,16 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
+- name: vless-1936326087
+  network: ws
+  port: 25555
+  server: 152.69.226.63
+  type: vless
+  udp: true
+  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  ws-opts:
+    headers: {}
+    path: /
 - name: hysteria2-1828529345
   password: maintell
   port: 2053
@@ -13,6 +23,7 @@ proxies:
 proxy-groups:
 - name: PROXY
   proxies:
+  - vless-1936326087
   - hysteria2-1828529345
   type: select
 rules:
