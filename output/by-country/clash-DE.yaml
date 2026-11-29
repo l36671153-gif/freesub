@@ -4,8 +4,42 @@ mode: rule
 port: 7890
 proxies:
 - client-fingerprint: chrome
+  name: 🆔v2ray1_ng 🔒 VL-WS-N/A ❔ XX 253ms
+  network: ws
+  port: 993
+  server: ifi1.modemjibi.com
+  servername: ifi1.modemjibi.com.
+  tls: true
+  type: vless
+  udp: true
+  uuid: 17ead557-8407-42ae-b9a1-f11a869f99c6
+  ws-opts:
+    headers: {}
+    path: /
+- client-fingerprint: chrome
+  name: 🔒 VL-WS-TLS 🇩🇪 DE-37.120.222.70 8082
+  network: ws
+  port: 8082
+  server: 37.120.222.70
+  servername: c6dbx99g6stb418qeo.t3jmlj0r152zji4htdkm9.workers.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: 59c3c1c7-62d0-4707-9d67-5ff9c008591c
+  ws-opts:
+    headers:
+      Host: c6dbx99g6stb418qeo.t3jmlj0r152zji4htdkm9.workers.dev
+    path: /@Marisa_kristi
+- cipher: aes-256-gcm
+  name: 🏳️ ShatakVPN 487782
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 185.176.204.18
+  type: ss
+  udp: true
+- client-fingerprint: random
   flow: xtls-rprx-vision
-  name: vless-1841767889
+  name: vless-1853464460
   port: 443
   reality-opts:
     public-key: vnjp7zIK2H3CGdjSis_79KXqS6IG-opmpbETPUD-EC8
@@ -16,41 +50,13 @@ proxies:
   type: vless
   udp: true
   uuid: bc058e69-0444-4c7b-98da-bd67f0b143da
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🆔ar14n24b 🔒 VL-TCP- ❔ XX 154ms
-  port: 443
-  reality-opts:
-    public-key: FWitre1jinQR7qz5HQ0q2Q4Gg9xA9B0SyizCziN7Ch0
-    short-id: 457fab2ac885dbe0
-  server: 48.103.231.2
-  servername: ee1-r.bankai.party
-  tls: true
-  type: vless
-  udp: true
-  uuid: a346c521-7a7f-452b-9356-a4893feb5982
-- alterId: 0
-  cipher: auto
-  name: '🇩🇪 德国 | DEU #9'
-  port: 2080
-  server: Ir.wbzo.ir
-  type: vmess
-  udp: true
-  uuid: b7e3e8af-d1ca-45da-a95f-8b9ad77398b1
-- cipher: 2022-blake3-chacha20-poly1305
-  name: 🇩🇪[www.v2nodes.com] ss-DE-1608...
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  port: 443
-  server: 8.211.56.98
-  type: ss
-  udp: true
 proxy-groups:
 - name: PROXY
   proxies:
-  - vless-1841767889
-  - 🆔ar14n24b 🔒 VL-TCP- ❔ XX 154ms
-  - '🇩🇪 德国 | DEU #9'
-  - 🇩🇪[www.v2nodes.com] ss-DE-1608...
+  - 🆔v2ray1_ng 🔒 VL-WS-N/A ❔ XX 253ms
+  - 🔒 VL-WS-TLS 🇩🇪 DE-37.120.222.70 8082
+  - 🏳️ ShatakVPN 487782
+  - vless-1853464460
   type: select
 rules:
 - MATCH,PROXY

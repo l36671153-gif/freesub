@@ -3,30 +3,24 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
-- client-fingerprint: chrome
+- client-fingerprint: firefox
   grpc-opts:
-    grpc-service-name: mobile.api.Event
-  name: 🔒 VL-GRPC-TLS 🇷🇺 RU-200.169.179.233 443
+    grpc-service-name: grpc
+  name: 🆔ar14n24b 🔒 VL-GRPC- ❔ XX 197ms
   network: grpc
-  port: 443
-  server: 200.169.179.233
-  servername: vps3.nemnogogo.com
+  port: 445
+  reality-opts:
+    public-key: VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA
+  server: 78.159.240.11
+  servername: passport.yandex.ru
   tls: true
   type: vless
   udp: true
-  uuid: 38308ff1-5aa9-494f-a25a-0f2870d56b3e
-- name: '@OutlineReleasedKey #4'
-  password: 87bb2ac4-b7a1-0001-b11d-2107709ea6cb
-  port: 443
-  server: 136.148.83.69
-  skip-cert-verify: true
-  sni: szqbx-ru-77dc.my-fade.cloud
-  type: hysteria2
+  uuid: 37af0181-5598-4aad-a040-d926bcb65757
 proxy-groups:
 - name: PROXY
   proxies:
-  - 🔒 VL-GRPC-TLS 🇷🇺 RU-200.169.179.233 443
-  - '@OutlineReleasedKey #4'
+  - 🆔ar14n24b 🔒 VL-GRPC- ❔ XX 197ms
   type: select
 rules:
 - MATCH,PROXY
