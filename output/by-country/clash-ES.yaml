@@ -1,0 +1,20 @@
+allow-lan: false
+log-level: info
+mode: rule
+port: 7890
+proxies:
+- cipher: aes-128-gcm
+  name: 🏳️ ShatakVPN 127620
+  password: 9nuIW2JNgI3NGCl6rrVSIFd2ygog+KNB
+  port: 15996
+  server: 108.181.71.154
+  type: ss
+  udp: true
+proxy-groups:
+- name: PROXY
+  proxies:
+  - 🏳️ ShatakVPN 127620
+  type: select
+rules:
+- MATCH,PROXY
+socks-port: 7891

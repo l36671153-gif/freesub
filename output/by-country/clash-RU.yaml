@@ -12,10 +12,31 @@ proxies:
   type: vless
   udp: true
   uuid: 00000000-0000-0001-0000-000000000000
+- client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: mobile.api.Event
+  name: 🔒 VL-GRPC-TLS 🇷🇺 RU-201.51.12.98 443
+  network: grpc
+  port: 443
+  server: 201.51.12.98
+  servername: vps3.nemnogogo.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 38308ff1-5aa9-494f-a25a-0f2870d56b3e
+- name: 🏳️ ShatakVPN 873441
+  password: 87bb2ac4-b7a1-0001-b11d-2107709ea6cb
+  port: 443
+  server: 136.148.83.69
+  skip-cert-verify: false
+  sni: szqbx-ru-77dc.my-fade.cloud
+  type: hysteria2
 proxy-groups:
 - name: PROXY
   proxies:
   - 🔒 VL-TCP-TLS 🇷🇺 RU-136.148.83.71 443
+  - 🔒 VL-GRPC-TLS 🇷🇺 RU-201.51.12.98 443
+  - 🏳️ ShatakVPN 873441
   type: select
 rules:
 - MATCH,PROXY
