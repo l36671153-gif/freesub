@@ -3,17 +3,33 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
-- name: hysteria2-1854030136
+- name: hysteria2-1827534250
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   port: 443
   server: vpn-tw-002.fastervpn.world
   skip-cert-verify: true
-  sni: 'off'
+  sni: 127.0.0.1
+  type: hysteria2
+- name: hysteria2-1828371613
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  port: 443
+  server: 160.187.100.109
+  skip-cert-verify: true
+  sni: 160.187.100.109
+  type: hysteria2
+- name: hysteria2-2076273625
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  port: 443
+  server: vpn-tw-002.fastervpn.world
+  skip-cert-verify: true
+  sni: vpn-tw-002.fastervpn.world%255cu0026insecure%253d1%255cu0026allowinsecure%253d1
   type: hysteria2
 proxy-groups:
 - name: PROXY
   proxies:
-  - hysteria2-1854030136
+  - hysteria2-1827534250
+  - hysteria2-1828371613
+  - hysteria2-2076273625
   type: select
 rules:
 - MATCH,PROXY

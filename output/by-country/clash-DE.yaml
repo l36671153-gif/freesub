@@ -3,25 +3,137 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
-- cipher: aes-256-gcm
-  name: 🏳️ ShatakVPN 435228
-  password: XKFKl2rULjIp74
-  port: 8008
-  server: 185.226.172.8
+- client-fingerprint: chrome
+  grpc-opts:
+    grpc-service-name: bfd166a20fa7
+  name: vless-2076314116
+  network: grpc
+  port: 443
+  reality-opts:
+    public-key: IE35f4CTpVGZp0m_ulemR13lp6K6-Qe2bAxkj7WFzDs
+    short-id: 15854ed0d1f67b5f
+  server: 193.148.253.188
+  servername: faa1edg.de13.h1clayd.click
+  tls: true
+  type: vless
+  udp: true
+  uuid: 8216b67f-d464-43d9-a8d1-d2a9e0d95c63
+- cipher: chacha20-ietf-poly1305
+  name: 🆔ar14n24b 🔒 SS-TCP-TLS ❔ XX 191ms
+  password: BHxDn8Z67zuaoQsjHqSAMQQs8Dz1CGqJ
+  port: 32
+  server: 85.155.226.232
   type: ss
   udp: true
+- client-fingerprint: chrome
+  name: 🔒 VL-WS-TLS 🏴‍☠️ NA-172.67.153.64 2053
+  network: ws
+  port: 2053
+  server: 172.67.153.64
+  servername: demsnp.welnax.ir
+  tls: true
+  type: vless
+  udp: true
+  uuid: cc05513b-39fb-2d7c-4adb-9235906eedb8
+  ws-opts:
+    headers:
+      Host: demsnp.welnax.ir
+    path: /d0420e4972
+- client-fingerprint: random
+  name: vless-2074044698
+  port: 16893
+  reality-opts:
+    public-key: dpmXAfLC6-Sf6cPjkQKGx_NliRQRFZ_oUiiPA5ALW0I
+    short-id: 849711f2b99d1176
+  server: 91.107.185.86
+  servername: play.google.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 80256d6f-7cd3-4a3a-8df6-2981e52551dc
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🆔ar14n24b 🔒 VL-TCP- ❔ XX 293ms
+  port: 443
+  reality-opts:
+    public-key: 9-1h5QIACA5yQlzJDGh5ag_n4cvNhH4n6Ca2y3HDBjc
+    short-id: b07db271aacb7c23
+  server: leviko-de6079.shopingggg.ir
+  servername: node-de.webstealing.cc
+  tls: true
+  type: vless
+  udp: true
+  uuid: 8c0676ea-ac9f-4de5-9c6f-b0de31e38704
 - cipher: aes-256-gcm
-  name: shadowsocks-1875023013
+  name: 🏳️ ShatakVPN 121253
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 185.176.204.18
+  server: 57.129.76.233
   type: ss
   udp: true
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: vless-2074047763
+  port: 443
+  reality-opts:
+    public-key: 9-1h5QIACA5yQlzJDGh5ag_n4cvNhH4n6Ca2y3HDBjc
+    short-id: b07db271aacb7c23
+  server: 191.44.118.152
+  servername: node-de.webstealing.cc
+  tls: true
+  type: vless
+  udp: true
+  uuid: 8c0676ea-ac9f-4de5-9c6f-b0de31e38704
+- client-fingerprint: random
+  name: vless-2074130143
+  port: 16893
+  reality-opts:
+    public-key: dpmXAfLC6-Sf6cPjkQKGx_NliRQRFZ_oUiiPA5ALW0I
+    short-id: 849711f2b99d1176
+  server: 91.107.185.86
+  servername: play.google.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 80256d6f-7cd3-4a3a-8df6-2981e52551dc
+- cipher: chacha20-ietf-poly1305
+  name: 🇩🇪 德国 | DEU
+  password: BHxDn8Z67zuaoQsjHqSAMQQs8Dz1CGqJ
+  port: 32
+  server: 85.155.226.232
+  type: ss
+  udp: true
+- cipher: 2022-blake3-chacha20-poly1305
+  name: 🆔ar14n24b 🔒 SS-TCP-TLS ❔ XX 150ms
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  port: 443
+  server: 8.220.81.25
+  type: ss
+  udp: true
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 🇷🇺 俄罗斯 | RUS
+  port: 8504
+  server: 188.130.233.145
+  servername: fasile.karzino-connected.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: cfa3db8f-198c-49d4-94ef-ac778c34879c
 proxy-groups:
 - name: PROXY
   proxies:
-  - 🏳️ ShatakVPN 435228
-  - shadowsocks-1875023013
+  - vless-2076314116
+  - 🆔ar14n24b 🔒 SS-TCP-TLS ❔ XX 191ms
+  - 🔒 VL-WS-TLS 🏴‍☠️ NA-172.67.153.64 2053
+  - vless-2074044698
+  - 🆔ar14n24b 🔒 VL-TCP- ❔ XX 293ms
+  - 🏳️ ShatakVPN 121253
+  - vless-2074047763
+  - vless-2074130143
+  - 🇩🇪 德国 | DEU
+  - 🆔ar14n24b 🔒 SS-TCP-TLS ❔ XX 150ms
+  - 🇷🇺 俄罗斯 | RUS
   type: select
 rules:
 - MATCH,PROXY

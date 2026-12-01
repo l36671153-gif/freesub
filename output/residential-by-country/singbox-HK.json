@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "outbounds": [
+    {
+      "type": "hysteria2",
+      "tag": "hysteria2-2075998993",
+      "server": "515f6e39-tpneo0-u1dafb-1ro8s.hk3.hyhuawei.com",
+      "server_port": 443,
+      "password": "a18ef18e-293a-11ef-b76e-f23c91cfbbc9",
+      "tls": {
+        "enabled": true,
+        "server_name": "515f6e39-tpneo0-u1dafb-1ro8s.hk3.hyhuawei.com",
+        "insecure": true
+      }
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    },
+    {
+      "type": "dns",
+      "tag": "dns-out"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+allow-lan: false
+log-level: info
+mode: rule
+port: 7890
+proxies:
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: vless-2074020396
+  port: 8443
+  reality-opts:
+    public-key: wnFfa53eVYfaa1v98XRqL69tON4bzHRjTN0lA0w50BM
+    short-id: 8c5d1aac44870976
+  server: 31.58.212.76
+  servername: frames.larchstatic.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
+proxy-groups:
+- name: PROXY
+  proxies:
+  - vless-2074020396
+  type: select
+rules:
+- MATCH,PROXY
+socks-port: 7891

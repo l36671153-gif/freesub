@@ -1,0 +1,54 @@
+allow-lan: false
+log-level: info
+mode: rule
+port: 7890
+proxies:
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: vless-2074021803
+  port: 443
+  reality-opts:
+    public-key: AdOl7XVxVk4Yb_tBxjrG-FP5elV_V2MeI_6WVC4H41s
+    short-id: d14566fcec627162
+  server: 201.58.178.236
+  servername: lesson1.schoolpizorbz.xyz
+  tls: true
+  type: vless
+  udp: true
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: vless-2075344144
+  port: 443
+  reality-opts:
+    public-key: 57eW6nb0tDjR7IdxW689ovrBwKDjOsy7aXjYA4RdNWU
+    short-id: 9735c9b8cc6b0277
+  server: 85.117.240.238
+  servername: 0d0f87t.pl9.h1clayd.click
+  tls: true
+  type: vless
+  udp: true
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: vless-2074142942
+  port: 443
+  reality-opts:
+    public-key: 57eW6nb0tDjR7IdxW689ovrBwKDjOsy7aXjYA4RdNWU
+    short-id: 9735c9b8cc6b0277
+  server: 0d0f87t.pl9.h1clayd.click
+  servername: 0d0f87t.pl9.h1clayd.click
+  tls: true
+  type: vless
+  udp: true
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+proxy-groups:
+- name: PROXY
+  proxies:
+  - vless-2074021803
+  - vless-2075344144
+  - vless-2074142942
+  type: select
+rules:
+- MATCH,PROXY
+socks-port: 7891

@@ -3,33 +3,33 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
-- client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: grpc_common3
-  name: vless-1831093772
-  network: grpc
-  port: 51671
-  reality-opts:
-    public-key: -5PowNUY37Pi01YKO9fjRTrum1m_9n6XauaPDpmOJzU
-    short-id: 2fed44d8c59f7e71
-  server: 152.228.139.33
-  servername: www.sony.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 75cc7568-abb0-46a8-88be-8137d3c647d4
 - cipher: aes-256-gcm
-  name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #2'
+  name: shadowsocks-1959020492
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 172.99.189.142
+  server: 23.162.152.22
+  type: ss
+  udp: true
+- cipher: chacha20-ietf-poly1305
+  name: shadowsocks-2072372957
+  password: ySGkGhr2sKHV
+  port: 443
+  server: 23.162.152.245
+  type: ss
+  udp: true
+- cipher: chacha20-ietf-poly1305
+  name: 🆔ar14n24b 🔒 SS-TCP-TLS ❔ XX 177ms
+  password: BHxDn8Z67zuaoQsjHqSAMQQs8Dz1CGqJ
+  port: 30
+  server: 85.155.226.232
   type: ss
   udp: true
 proxy-groups:
 - name: PROXY
   proxies:
-  - vless-1831093772
-  - '🇫🇷[www.v2nodes.com] ss-FR-1615... #2'
+  - shadowsocks-1959020492
+  - shadowsocks-2072372957
+  - 🆔ar14n24b 🔒 SS-TCP-TLS ❔ XX 177ms
   type: select
 rules:
 - MATCH,PROXY

@@ -5,21 +5,21 @@ port: 7890
 proxies:
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 🏳️ ShatakVPN 830888
+  name: vless-2074370502
   port: 443
   reality-opts:
-    public-key: NMgy1XgCSXExOg6Tg8xG9lCWttMF6sjdpB41lZy6FWo
-    short-id: 5c256336e3b673fa
-  server: 195.123.213.28
-  servername: www.cloudflare.com
+    public-key: LkXRut71yrHguNpmKfCrLITrAxk7amJiI2npZ4jRYx8
+    short-id: 06df4d3e93672c24
+  server: 201.58.176.19
+  servername: lesson9.schoolpizorbz.xyz
   tls: true
   type: vless
   udp: true
-  uuid: 02fcc1a4-ee90-4970-8bbb-4ffaa8109d24
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
 proxy-groups:
 - name: PROXY
   proxies:
-  - 🏳️ ShatakVPN 830888
+  - vless-2074370502
   type: select
 rules:
 - MATCH,PROXY

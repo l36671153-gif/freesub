@@ -3,22 +3,33 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
-- name: hysteria2-1832881372
+- name: hysteria2-1832880226
+  password: 3d7634af8cb2c6cb4bac1c0efad8b43d
+  port: 50160
+  server: 152.67.200.82
+  skip-cert-verify: true
+  sni: whatsapp.com
+  type: hysteria2
+- name: hysteria2-1828529345
   password: maintell
   port: 2053
   server: 152.70.237.123
   skip-cert-verify: true
-  sni: bing.com
+  sni: 152.70.237.123
   type: hysteria2
-- name: socks_59.11.209.162_1080
-  port: 1080
-  server: 59.11.209.162
-  type: socks5
+- cipher: aes-256-gcm
+  name: shadowsocks-2073051627
+  password: qpowi_vip_tunnel_2026_secure
+  port: 8388
+  server: 211.233.33.228
+  type: ss
+  udp: true
 proxy-groups:
 - name: PROXY
   proxies:
-  - hysteria2-1832881372
-  - socks_59.11.209.162_1080
+  - hysteria2-1832880226
+  - hysteria2-1828529345
+  - shadowsocks-2073051627
   type: select
 rules:
 - MATCH,PROXY
