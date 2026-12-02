@@ -3,10 +3,34 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
-- client-fingerprint: firefox
+- client-fingerprint: safari
   grpc-opts:
     grpc-service-name: mobile.api.Event
-  name: 🔒 VL-GRPC-TLS 🇷🇺 RU-201.51.12.98 443
+  name: vless-2011537804
+  network: grpc
+  port: 443
+  server: vps3.nemnogogo.com
+  servername: vps3.nemnogogo.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 38308ff1-5aa9-494f-a25a-0f2870d56b3e
+- client-fingerprint: ios
+  grpc-opts:
+    grpc-service-name: mobile.api.Event
+  name: vless-2021763238
+  network: grpc
+  port: 443
+  server: vps3.nemnogogo.com
+  servername: vps3.nemnogogo.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 38308ff1-5aa9-494f-a25a-0f2870d56b3e
+- client-fingerprint: random
+  grpc-opts:
+    grpc-service-name: mobile.api.Event
+  name: vless-2047298807
   network: grpc
   port: 443
   server: 201.51.12.98
@@ -15,36 +39,39 @@ proxies:
   type: vless
   udp: true
   uuid: 38308ff1-5aa9-494f-a25a-0f2870d56b3e
+- client-fingerprint: edge
+  grpc-opts:
+    grpc-service-name: mobile.api.Event
+  name: vless-2077966803
+  network: grpc
+  port: 443
+  server: 201.24.116.192
+  servername: vps3.nemnogogo.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 38308ff1-5aa9-494f-a25a-0f2870d56b3e
 - client-fingerprint: firefox
-  name: 🆔soskeynet 🔒 VL-TCP- 🇳🇱 NL 141ms
+  flow: xtls-rprx-vision
+  name: vless-2078452387
   port: 443
   reality-opts:
-    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
-    short-id: 361d0dd59c70516f
-  server: 164.37.224.51
-  servername: 5d0319t.nl7.h1clayd.click
+    public-key: gM_rANbedeIHB3Y1ltLG60xS1i2TuYt0PKgAgC1TzR4
+    short-id: 29455a3a790acbd0
+  server: 145.249.109.248
+  servername: mcsp.67resserv67.info
   tls: true
   type: vless
   udp: true
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-- client-fingerprint: chrome
-  grpc-opts:
-    grpc-service-name: mobile.api.Event
-  name: vless-2027220728
-  network: grpc
-  port: 443
-  server: 201.51.12.98
-  servername: vps3.nemnogogo.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 38308ff1-5aa9-494f-a25a-0f2870d56b3e
+  uuid: 85efb161-05b3-4329-a061-4a9acf11cd0c
 proxy-groups:
 - name: PROXY
   proxies:
-  - 🔒 VL-GRPC-TLS 🇷🇺 RU-201.51.12.98 443
-  - 🆔soskeynet 🔒 VL-TCP- 🇳🇱 NL 141ms
-  - vless-2027220728
+  - vless-2011537804
+  - vless-2021763238
+  - vless-2047298807
+  - vless-2077966803
+  - vless-2078452387
   type: select
 rules:
 - MATCH,PROXY

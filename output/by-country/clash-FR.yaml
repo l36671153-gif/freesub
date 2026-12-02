@@ -3,6 +3,26 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🆔surfboardv2ray 🔒 VL-TCP- ❔ XX 147ms
+  port: 23576
+  reality-opts:
+    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
+    short-id: '01'
+  server: 62.210.91.2
+  servername: fuck.rkn
+  tls: true
+  type: vless
+  udp: true
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+- cipher: aes-256-gcm
+  name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #4'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 167.17.64.22
+  type: ss
+  udp: true
 - cipher: aes-256-gcm
   name: shadowsocks-1959020492
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -10,26 +30,86 @@ proxies:
   server: 23.162.152.22
   type: ss
   udp: true
-- cipher: chacha20-ietf-poly1305
-  name: shadowsocks-2072372957
-  password: ySGkGhr2sKHV
+- cipher: aes-128-gcm
+  name: shadowsocks-2079514827
+  password: RA8GRAWvNldIys+CmDluhEdSZKSFk0IQ
+  port: 19327
+  server: 62.210.101.87
+  type: ss
+  udp: true
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🏳️ ShatakVPN 113803
+  port: 23576
+  reality-opts:
+    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
+    short-id: '01'
+  server: 62.210.91.2
+  servername: fuck.rkn
+  tls: true
+  type: vless
+  udp: true
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🏳️ ShatakVPN 622687
+  port: 23576
+  reality-opts:
+    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
+    short-id: '01'
+  server: 62.210.91.10
+  servername: fuck.rkn
+  tls: true
+  type: vless
+  udp: true
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🆔surfboardv2ray 🔒 VL-TCP- ❔ XX 146ms
+  port: 23576
+  reality-opts:
+    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
+    short-id: '01'
+  server: 62.210.91.2
+  servername: fuck.rkn
+  tls: true
+  type: vless
+  udp: true
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+- client-fingerprint: chrome
+  name: vless-2074279492
   port: 443
-  server: 23.162.152.245
-  type: ss
+  server: 45.80.215.8
+  servername: kuruish.org
+  tls: true
+  type: vless
   udp: true
-- cipher: chacha20-ietf-poly1305
-  name: 🆔ar14n24b 🔒 SS-TCP-TLS ❔ XX 177ms
-  password: BHxDn8Z67zuaoQsjHqSAMQQs8Dz1CGqJ
-  port: 30
-  server: 85.155.226.232
-  type: ss
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: vless-2079257518
+  port: 61060
+  reality-opts:
+    public-key: U7t4RFE9MSMtC-o1DoJ8pYzKMfgVpTg6ZhTTknBrVkU
+    short-id: 1f2519bb96e5589c
+  server: 129.151.226.28
+  servername: www.cloudflare.com
+  tls: true
+  type: vless
   udp: true
+  uuid: 3bf51e55-7260-47b3-9536-964a92012e03
 proxy-groups:
 - name: PROXY
   proxies:
+  - 🆔surfboardv2ray 🔒 VL-TCP- ❔ XX 147ms
+  - '🇫🇷[www.v2nodes.com] ss-FR-1615... #4'
   - shadowsocks-1959020492
-  - shadowsocks-2072372957
-  - 🆔ar14n24b 🔒 SS-TCP-TLS ❔ XX 177ms
+  - shadowsocks-2079514827
+  - 🏳️ ShatakVPN 113803
+  - 🏳️ ShatakVPN 622687
+  - 🆔surfboardv2ray 🔒 VL-TCP- ❔ XX 146ms
+  - vless-2074279492
+  - vless-2079257518
   type: select
 rules:
 - MATCH,PROXY

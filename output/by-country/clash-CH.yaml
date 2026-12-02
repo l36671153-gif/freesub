@@ -3,25 +3,22 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
-- client-fingerprint: firefox
+- client-fingerprint: edge
   grpc-opts:
-    grpc-service-name: e5095a920705
-  name: vless-2075683941
+    grpc-service-name: 138-124-86-230-sslip-io
+  name: vless-2077967442
   network: grpc
-  port: 443
-  reality-opts:
-    public-key: 4-wFukWF_9gseyS__CzzRXpnMDXFQUVUGoMVzipFQjk
-    short-id: 382b3627f689eb99
-  server: fcbda2g.ch1.h1clayd.click
-  servername: fcbda2g.ch1.h1clayd.click
+  port: 48115
+  server: 138.124.86.230
+  servername: 138-124-86-230.sslip.io
   tls: true
   type: vless
   udp: true
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
 proxy-groups:
 - name: PROXY
   proxies:
-  - vless-2075683941
+  - vless-2077967442
   type: select
 rules:
 - MATCH,PROXY

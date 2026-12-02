@@ -3,51 +3,31 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: vless-2074021803
-  port: 443
-  reality-opts:
-    public-key: AdOl7XVxVk4Yb_tBxjrG-FP5elV_V2MeI_6WVC4H41s
-    short-id: d14566fcec627162
-  server: 201.58.178.236
-  servername: lesson1.schoolpizorbz.xyz
-  tls: true
-  type: vless
-  udp: true
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: vless-2075344144
+  name: vless-2074046698
   port: 443
-  reality-opts:
-    public-key: 57eW6nb0tDjR7IdxW689ovrBwKDjOsy7aXjYA4RdNWU
-    short-id: 9735c9b8cc6b0277
-  server: 85.117.240.238
-  servername: 0d0f87t.pl9.h1clayd.click
+  server: 45.194.66.177
+  servername: 31tawwo0.virtual-network.lol
   tls: true
   type: vless
   udp: true
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-- client-fingerprint: firefox
+  uuid: 352a250d-080b-47b5-b7db-f9f8fa31c551
+- client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: vless-2074142942
+  name: 🔒 VL-TCP-TLS 🇵🇱 PL-45.194.66.177 443
   port: 443
-  reality-opts:
-    public-key: 57eW6nb0tDjR7IdxW689ovrBwKDjOsy7aXjYA4RdNWU
-    short-id: 9735c9b8cc6b0277
-  server: 0d0f87t.pl9.h1clayd.click
-  servername: 0d0f87t.pl9.h1clayd.click
+  server: 45.194.66.177
+  servername: 31tawwo0.virtual-network.lol
   tls: true
   type: vless
   udp: true
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  uuid: 352a250d-080b-47b5-b7db-f9f8fa31c551
 proxy-groups:
 - name: PROXY
   proxies:
-  - vless-2074021803
-  - vless-2075344144
-  - vless-2074142942
+  - vless-2074046698
+  - 🔒 VL-TCP-TLS 🇵🇱 PL-45.194.66.177 443
   type: select
 rules:
 - MATCH,PROXY

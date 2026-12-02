@@ -3,15 +3,28 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
-- client-fingerprint: chrome
+- client-fingerprint: edge
   flow: xtls-rprx-vision
-  name: vless-2074370502
+  name: vless-2074415283
+  port: 4443
+  reality-opts:
+    public-key: s4PV1QA4WKqHma7AKJDTzzv5fJLg3b2BtmPVdk_0Qyg
+    short-id: b6e0c5d0f2d5f45d
+  server: 144.31.119.115
+  servername: bobaibiba.site
+  tls: true
+  type: vless
+  udp: true
+  uuid: a7c34591-cc3c-49fb-a270-6f4ef8e12de3
+- client-fingerprint: safari
+  flow: xtls-rprx-vision
+  name: vless-2078101827
   port: 443
   reality-opts:
-    public-key: LkXRut71yrHguNpmKfCrLITrAxk7amJiI2npZ4jRYx8
-    short-id: 06df4d3e93672c24
-  server: 201.58.176.19
-  servername: lesson9.schoolpizorbz.xyz
+    public-key: bkgMxOi6NnagiY8Cc8PzW9skQSk9LDKmFtjGfqrlXHE
+    short-id: a16c828fc2b70207
+  server: 48.102.201.124
+  servername: lesson11.schoolpizorbz.xyz
   tls: true
   type: vless
   udp: true
@@ -19,7 +32,8 @@ proxies:
 proxy-groups:
 - name: PROXY
   proxies:
-  - vless-2074370502
+  - vless-2074415283
+  - vless-2078101827
   type: select
 rules:
 - MATCH,PROXY
