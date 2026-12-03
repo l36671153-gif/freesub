@@ -3,25 +3,6 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
-- alterId: 0
-  cipher: auto
-  name: vmess-2069650335
-  network: ws
-  port: 8880
-  server: 161.33.20.255
-  type: vmess
-  udp: true
-  uuid: e0856508-d693-450a-a099-455091dc4f25
-  ws-opts:
-    headers: {}
-    path: e0856508-d693-450a-a099-455091dc4f25-vm
-- cipher: aes-256-gcm
-  name: shadowsocks-2072887522
-  password: '123456'
-  port: 5555
-  server: 8.216.8.185
-  type: ss
-  udp: true
 - cipher: aes-256-gcm
   name: shadowsocks-2072887501
   password: '123456'
@@ -30,35 +11,55 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: shadowsocks-2072887563
+  name: shadowsocks-2072887511
   password: '123456'
   port: 5555
-  server: 8.216.17.52
+  server: 8.216.18.170
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 🏳️ ShatakVPN 710582
+  name: shadowsocks-2072887548
   password: '123456'
   port: 5555
-  server: 47.91.31.150
+  server: 47.74.18.249
   type: ss
   udp: true
-- cipher: aes-128-gcm
-  name: shadowsocks-1827146287
-  password: shadowsocks
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: vless-2074160617
   port: 443
-  server: 149.22.87.241
+  reality-opts:
+    public-key: 99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8
+    short-id: 684c7531e599dec0
+  server: 158.101.151.157
+  servername: www.microsoft.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 66171cbe-0b4b-4b24-99f6-d5a822f4dc9a
+- cipher: aes-256-gcm
+  name: shadowsocks-2072887559
+  password: '123456'
+  port: 5555
+  server: 8.216.5.89
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: shadowsocks-2072966359
+  password: '123456'
+  port: 5555
+  server: 8.209.196.11
   type: ss
   udp: true
 proxy-groups:
 - name: PROXY
   proxies:
-  - vmess-2069650335
-  - shadowsocks-2072887522
   - shadowsocks-2072887501
-  - shadowsocks-2072887563
-  - 🏳️ ShatakVPN 710582
-  - shadowsocks-1827146287
+  - shadowsocks-2072887511
+  - shadowsocks-2072887548
+  - vless-2074160617
+  - shadowsocks-2072887559
+  - shadowsocks-2072966359
   type: select
 rules:
 - MATCH,PROXY

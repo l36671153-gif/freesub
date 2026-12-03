@@ -3,40 +3,6 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
-- client-fingerprint: edge
-  grpc-opts:
-    grpc-service-name: mobile.api.Event
-  name: vless-2074964694
-  network: grpc
-  port: 443
-  server: 2.27.244.54
-  servername: pl4.mediacorp.fyi
-  tls: true
-  type: vless
-  udp: true
-  uuid: 0bd8c571-79e9-413a-8d82-e59ee8654834
-- name: vless-1827153402
-  network: ws
-  port: 14430
-  server: 95.174.68.188
-  type: vless
-  udp: true
-  uuid: 965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0
-  ws-opts:
-    headers:
-      Host: 95.174.68.188
-    path: /vless
-- name: vless-1853352837
-  network: ws
-  port: 14430
-  server: 95.174.68.188
-  type: vless
-  udp: true
-  uuid: 965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0
-  ws-opts:
-    headers:
-      Host: 95.174.68.188
-    path: /vless
 - cipher: aes-256-gcm
   name: 🇳🇱[www.v2nodes.com] ss-NL-1614...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -47,9 +13,6 @@ proxies:
 proxy-groups:
 - name: PROXY
   proxies:
-  - vless-2074964694
-  - vless-1827153402
-  - vless-1853352837
   - 🇳🇱[www.v2nodes.com] ss-NL-1614...
   type: select
 rules:

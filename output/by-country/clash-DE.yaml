@@ -3,37 +3,17 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🆔ar14n24b 🔒 VL-TCP- ❔ XX 293ms
-  port: 443
-  reality-opts:
-    public-key: 9-1h5QIACA5yQlzJDGh5ag_n4cvNhH4n6Ca2y3HDBjc
-    short-id: b07db271aacb7c23
-  server: leviko-de6079.shopingggg.ir
-  servername: node-de.webstealing.cc
-  tls: true
-  type: vless
+- cipher: aes-256-gcm
+  name: shadowsocks-1959022476
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 193.108.116.98
+  type: ss
   udp: true
-  uuid: 8c0676ea-ac9f-4de5-9c6f-b0de31e38704
-- client-fingerprint: edge
-  flow: xtls-rprx-vision
-  name: vless-2078010829
-  port: 8443
-  reality-opts:
-    public-key: KUQhgWGcF7u_dkKk4O4gULb6yydXNfooDq13yiTtbFU
-    short-id: 10e6b484e4ec
-  server: 152.53.182.222
-  servername: www.github.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 9e42c913-9d18-46ba-8017-93bcd6fce6c2
 proxy-groups:
 - name: PROXY
   proxies:
-  - 🆔ar14n24b 🔒 VL-TCP- ❔ XX 293ms
-  - vless-2078010829
+  - shadowsocks-1959022476
   type: select
 rules:
 - MATCH,PROXY

@@ -3,73 +3,17 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
-- name: hysteria2-2077290736
-  password: 5c02ab88-7b9c-11ea-8fc9-f23c913c8d2b
+- name: hysteria2-2088914498
+  password: 8e0f8ef2-5fe3-11ec-a8bf-f23c91cfbbc9
   port: 443
-  server: 4e3949c1-tpp9c0-tvvhcz-tl32.hk3.hyhuawei.com
-  skip-cert-verify: true
-  sni: 4e3949c1-tpp9c0-tvvhcz-tl32.hk3.hyhuawei.com
-  type: hysteria2
-- name: hysteria2-2079187298
-  password: a305ac08-d136-11ee-b6db-f23c91cfbbc9
-  port: 443
-  server: 116.48.34.227
+  server: ccfc3b1d-tpneo0-u5ip77-duku.nw4.hyhuawei.com
   skip-cert-verify: false
-  sni: e456acd5-tpneo0-tujecz-1qkeg.hk3.hyhuawei.com
-  type: hysteria2
-- name: hysteria2-2079187303
-  password: 1cce7df2-251c-11ee-9409-f23c9164ca5d
-  port: 443
-  server: 116.48.34.227
-  skip-cert-verify: false
-  sni: 19b31441-tpneo0-ttx5yr-1j0y6.hk3.hyhuawei.com
-  type: hysteria2
-- name: hysteria2-2078453198
-  password: 20f87b02-0eaa-11eb-8684-f23c913c8d2b
-  port: 443
-  server: 7bc65a80-tpneo0-tphvvu-gacy.hk3.hyhuawei.com
-  skip-cert-verify: false
-  sni: 7bc65a80-tpneo0-tphvvu-gacy.hk3.hyhuawei.com
-  type: hysteria2
-- name: hysteria2-2075998564
-  password: 19dd9c70-e4a5-11ed-8347-f23c9164ca5d
-  port: 443
-  server: 0c808228-tpneo0-tug19l-1go3q.hk3.hyhuawei.com
-  skip-cert-verify: true
-  sni: 0c808228-tpneo0-tug19l-1go3q.hk3.hyhuawei.com
-  type: hysteria2
-- name: hysteria2-2079278243
-  password: 40fb1315-191a-11ed-b0ca-f23c91cfbbc9
-  port: 443
-  server: 116.48.34.227
-  skip-cert-verify: false
-  sni: f675b7ac-tmeqo0-0-1imi4.hk3.hyhuawei.com
-  type: hysteria2
-- name: hysteria2-2075998993
-  password: a18ef18e-293a-11ef-b76e-f23c91cfbbc9
-  port: 443
-  server: 515f6e39-tpneo0-u1dafb-1ro8s.hk3.hyhuawei.com
-  skip-cert-verify: true
-  sni: 515f6e39-tpneo0-u1dafb-1ro8s.hk3.hyhuawei.com
-  type: hysteria2
-- name: hysteria2-2078455158
-  password: 6ddb6a68-d5f5-ca30-3943-cf0c9876d50c
-  port: 443
-  server: 116.48.34.227
-  skip-cert-verify: false
-  sni: 1749fd7b-tnlc00-u6l8xy-g43g.hk3.hyhuawei.com
+  sni: ccfc3b1d-tpneo0-u5ip77-duku.nw4.hyhuawei.com
   type: hysteria2
 proxy-groups:
 - name: PROXY
   proxies:
-  - hysteria2-2077290736
-  - hysteria2-2079187298
-  - hysteria2-2079187303
-  - hysteria2-2078453198
-  - hysteria2-2075998564
-  - hysteria2-2079278243
-  - hysteria2-2075998993
-  - hysteria2-2078455158
+  - hysteria2-2088914498
   type: select
 rules:
 - MATCH,PROXY
