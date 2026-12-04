@@ -3,17 +3,30 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
+- client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
+  name: 🇩🇪 德国 | DEU 11
+  network: grpc
+  port: 443
+  server: 179.254.166.6
+  servername: voucherportal.cleanfoodshop.org
+  tls: true
+  type: vless
+  udp: true
+  uuid: adbd32cd-5086-413b-bb93-66b01ac33f7c
 - cipher: aes-256-gcm
-  name: shadowsocks-1959022476
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 193.108.116.98
+  name: 🏳️ ShatakVPN 266427
+  password: XKFKl2rULjIp74
+  port: 8008
+  server: 185.226.172.8
   type: ss
   udp: true
 proxy-groups:
 - name: PROXY
   proxies:
-  - shadowsocks-1959022476
+  - 🇩🇪 德国 | DEU 11
+  - 🏳️ ShatakVPN 266427
   type: select
 rules:
 - MATCH,PROXY

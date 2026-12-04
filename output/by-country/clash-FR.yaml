@@ -5,70 +5,51 @@ port: 7890
 proxies:
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 🏳️ ShatakVPN 323555
+  name: 🏳️ ShatakVPN 859213
   port: 23576
   reality-opts:
     public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
     short-id: '01'
-  server: 62.210.91.10
+  server: 62.210.91.2
+  servername: fuck.rkn
+  tls: true
+  type: vless
+  udp: true
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 🆔ar14n24b 🔒 VL-TCP- ❔ XX 162ms
+  port: 23576
+  reality-opts:
+    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
+    short-id: '01'
+  server: 62.210.91.2
   servername: fuck.rkn
   tls: true
   type: vless
   udp: true
   uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
 - cipher: aes-256-gcm
-  name: shadowsocks-1959019489
+  name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #1'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 167.17.64.22
   type: ss
   udp: true
-- name: vless-2082660917
-  port: 20302
-  server: 83.136.209.155
-  type: vless
-  udp: true
-  uuid: ae1c12b0-df98-5f76-9adc-bd3380a3dbbd
-- name: '🇫🇷[www.v2nodes.com] vless-FR-1... #1'
-  network: ws
-  port: 14430
-  server: 138.124.70.41
-  type: vless
-  udp: true
-  uuid: 6cc745e3-4eb9-46c8-a4a1-85dee7b87edc
-  ws-opts:
-    headers:
-      Host: 138.124.70.41
-    path: /vless
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: vless-2086048671
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 167.17.64.176
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- cipher: aes-128-gcm
-  name: shadowsocks-2079514827
-  password: RA8GRAWvNldIys+CmDluhEdSZKSFk0IQ
-  port: 19327
-  server: 62.210.101.87
+- cipher: aes-256-gcm
+  name: shadowsocks-1959023478
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 167.17.64.175
   type: ss
   udp: true
 proxy-groups:
 - name: PROXY
   proxies:
-  - 🏳️ ShatakVPN 323555
-  - shadowsocks-1959019489
-  - vless-2082660917
-  - '🇫🇷[www.v2nodes.com] vless-FR-1... #1'
-  - vless-2086048671
-  - shadowsocks-2079514827
+  - 🏳️ ShatakVPN 859213
+  - 🆔ar14n24b 🔒 VL-TCP- ❔ XX 162ms
+  - '🇫🇷[www.v2nodes.com] ss-FR-1615... #1'
+  - shadowsocks-1959023478
   type: select
 rules:
 - MATCH,PROXY

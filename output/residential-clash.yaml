@@ -3,17 +3,25 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
-- name: hysteria2-2088914498
-  password: 8e0f8ef2-5fe3-11ec-a8bf-f23c91cfbbc9
+- name: 🇭🇰 香港 | HKG
+  password: 5c02ab88-7b9c-11ea-8fc9-f23c913c8d2b
   port: 443
-  server: ccfc3b1d-tpneo0-u5ip77-duku.nw4.hyhuawei.com
+  server: 03c584c0-tlsio0-tvvhcz-tl32.hk3.hyhuawei.com
+  skip-cert-verify: true
+  sni: 03c584c0-tlsio0-tvvhcz-tl32.hk3.hyhuawei.com
+  type: hysteria2
+- name: hysteria2-2098014112
+  password: 31676725-b0fd-fed2-c857-2da8ce5a6e4f
+  port: 443
+  server: 203.198.86.142
   skip-cert-verify: false
-  sni: ccfc3b1d-tpneo0-u5ip77-duku.nw4.hyhuawei.com
+  sni: 54fbc9a9-tpp9c0-tuu6ec-jjv2.nw4.hyhuawei.com
   type: hysteria2
 proxy-groups:
 - name: PROXY
   proxies:
-  - hysteria2-2088914498
+  - 🇭🇰 香港 | HKG
+  - hysteria2-2098014112
   type: select
 rules:
 - MATCH,PROXY

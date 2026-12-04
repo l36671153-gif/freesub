@@ -1,0 +1,28 @@
+allow-lan: false
+log-level: info
+mode: rule
+port: 7890
+proxies:
+- client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: 7ca71fc7a469
+  name: vless-2095547246
+  network: grpc
+  port: 443
+  reality-opts:
+    public-key: LPqRbhd020-u9Lm1VtknigsaXl9NDG8a9JMzIM-VTw8
+    short-id: c38562fdef3aacd2
+  server: 93.152.207.129
+  servername: eb8169g.fi21.hopnode.icu
+  tls: true
+  type: vless
+  udp: true
+  uuid: a3b65e6f-da5e-408b-ad9a-e3f648e6ccec
+proxy-groups:
+- name: PROXY
+  proxies:
+  - vless-2095547246
+  type: select
+rules:
+- MATCH,PROXY
+socks-port: 7891

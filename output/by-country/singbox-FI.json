@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "outbounds": [
+    {
+      "type": "vless",
+      "tag": "vless-2095547246",
+      "server": "93.152.207.129",
+      "server_port": 443,
+      "uuid": "a3b65e6f-da5e-408b-ad9a-e3f648e6ccec",
+      "tls": {
+        "enabled": true,
+        "server_name": "eb8169g.fi21.hopnode.icu",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "LPqRbhd020-u9Lm1VtknigsaXl9NDG8a9JMzIM-VTw8",
+          "short_id": "c38562fdef3aacd2"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "7ca71fc7a469"
+      }
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    },
+    {
+      "type": "dns",
+      "tag": "dns-out"
+    }
+  ]
+}

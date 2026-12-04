@@ -3,49 +3,57 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
-- name: hysteria2-1832880248
+- name: 🇭🇰 香港 | HKG
+  password: 5c02ab88-7b9c-11ea-8fc9-f23c913c8d2b
+  port: 443
+  server: 03c584c0-tlsio0-tvvhcz-tl32.hk3.hyhuawei.com
+  skip-cert-verify: true
+  sni: 03c584c0-tlsio0-tvvhcz-tl32.hk3.hyhuawei.com
+  type: hysteria2
+- name: hysteria2-1853488298
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  port: 443
+  server: 202.146.222.174
+  skip-cert-verify: true
+  sni: https%3a%2f%2ft.me%2fwangcai2
+  type: hysteria2
+- name: hysteria2-1828371606
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   port: 443
   server: 202.146.222.29
   skip-cert-verify: true
-  sni: whatsapp.com
+  sni: "https://t.me/wangcai2ð\x9F\x87¨ð\x9F\x87³"
   type: hysteria2
-- name: hysteria2-2074641994
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+- name: hysteria2-2098014112
+  password: 31676725-b0fd-fed2-c857-2da8ce5a6e4f
   port: 443
-  server: 202.146.222.29
-  skip-cert-verify: true
-  sni: https%253a%252f%252ft.me%252fwangcai2%25d1%2580%25d2%25b9%25d2%25af%25d1%2580%25d2%25b9%25d2%25af
-  type: hysteria2
-- name: hysteria2-1828371651
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  port: 443
-  server: 202.146.222.29
-  skip-cert-verify: true
-  sni: vk.com
-  type: hysteria2
-- name: hysteria2-1853331593
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  port: 443
-  server: 202.146.222.29
-  skip-cert-verify: true
-  sni: https%3a%2f%2ft.me%2fwangcai2%ef%a3%bf%c3%bc%c3%a1
-  type: hysteria2
-- name: hysteria2-2088914498
-  password: 8e0f8ef2-5fe3-11ec-a8bf-f23c91cfbbc9
-  port: 443
-  server: ccfc3b1d-tpneo0-u5ip77-duku.nw4.hyhuawei.com
+  server: 203.198.86.142
   skip-cert-verify: false
-  sni: ccfc3b1d-tpneo0-u5ip77-duku.nw4.hyhuawei.com
+  sni: 54fbc9a9-tpp9c0-tuu6ec-jjv2.nw4.hyhuawei.com
+  type: hysteria2
+- name: hysteria2-2074641989
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  port: 443
+  server: 202.146.222.29
+  skip-cert-verify: true
+  sni: https%253a%252f%252ft.me%252fwangcai2%25ef%25a3%25bf%25c3%25bc%25c3%25a1%25ef%25a3%25bf%25c3%25bc%25c3%25a1
+  type: hysteria2
+- name: hysteria2-2074642031
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  port: 443
+  server: 202.146.222.29
+  skip-cert-verify: true
+  sni: https%3a%2f%2ft.me%2fwangcai2%ef%bf%bd
   type: hysteria2
 proxy-groups:
 - name: PROXY
   proxies:
-  - hysteria2-1832880248
-  - hysteria2-2074641994
-  - hysteria2-1828371651
-  - hysteria2-1853331593
-  - hysteria2-2088914498
+  - 🇭🇰 香港 | HKG
+  - hysteria2-1853488298
+  - hysteria2-1828371606
+  - hysteria2-2098014112
+  - hysteria2-2074641989
+  - hysteria2-2074642031
   type: select
 rules:
 - MATCH,PROXY

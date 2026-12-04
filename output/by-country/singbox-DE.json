@@ -2,12 +2,31 @@
   "version": 1,
   "outbounds": [
     {
+      "type": "vless",
+      "tag": "🇩🇪 德国 | DEU 11",
+      "server": "179.254.166.6",
+      "server_port": 443,
+      "uuid": "adbd32cd-5086-413b-bb93-66b01ac33f7c",
+      "tls": {
+        "enabled": true,
+        "server_name": "voucherportal.cleanfoodshop.org",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "/grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/"
+      }
+    },
+    {
       "type": "shadowsocks",
-      "tag": "shadowsocks-1959022476",
-      "server": "193.108.116.98",
-      "server_port": 19999,
+      "tag": "🏳️ ShatakVPN 266427",
+      "server": "185.226.172.8",
+      "server_port": 8008,
       "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+      "password": "XKFKl2rULjIp74"
     },
     {
       "type": "direct",
