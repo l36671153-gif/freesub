@@ -3,34 +3,19 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
-- cipher: aes-256-gcm
-  name: shadowsocks-2072887495
-  password: '123456'
-  port: 5555
-  server: 8.216.9.15
-  type: ss
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🏳️ ShatakVPN 599740
+  port: 443
+  reality-opts:
+    public-key: 99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8
+    short-id: 684c7531e599dec0
+  server: 158.101.151.157
+  servername: www.microsoft.com
+  tls: true
+  type: vless
   udp: true
-- cipher: aes-256-gcm
-  name: 🏳️ ShatakVPN 826657
-  password: '123456'
-  port: 5555
-  server: 8.209.221.90
-  type: ss
-  udp: true
-- name: hysteria2-2076600409
-  password: oracle_hy2_pass_2026
-  port: 8443
-  server: 129.225.181.46
-  skip-cert-verify: true
-  sni: 'off'
-  type: hysteria2
-- cipher: aes-256-gcm
-  name: shadowsocks-2072887559
-  password: '123456'
-  port: 5555
-  server: 8.216.5.89
-  type: ss
-  udp: true
+  uuid: 66171cbe-0b4b-4b24-99f6-d5a822f4dc9a
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: vless-2056837088
@@ -44,44 +29,71 @@ proxies:
   type: vless
   udp: true
   uuid: 66171cbe-0b4b-4b24-99f6-d5a822f4dc9a
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: vless-2071204411
+  port: 443
+  reality-opts:
+    public-key: 99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8
+    short-id: 684c7531e599dec0
+  server: 158.101.151.157
+  servername: www.microsoft.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 66171cbe-0b4b-4b24-99f6-d5a822f4dc9a
 - cipher: aes-256-gcm
-  name: 🏳️ ShatakVPN 436215
+  name: shadowsocks-2072887523
   password: '123456'
   port: 5555
-  server: 47.74.41.139
+  server: 8.211.131.30
   type: ss
   udp: true
-- alterId: 0
-  cipher: auto
-  name: vmess-2075662569
-  network: ws
-  port: 8880
-  server: 161.33.20.255
-  type: vmess
-  udp: true
-  uuid: e0856508-d693-450a-a099-455091dc4f25
-  ws-opts:
-    headers:
-      Host: 161.33.20.255
-    path: e0856508-d693-450a-a099-455091dc4f25-vm
 - cipher: aes-256-gcm
-  name: 🆔ar14n24b 🔒 SS-TCP-TLS ❔ XX 115ms
+  name: 🏳️ ShatakVPN 345805
   password: '123456'
   port: 5555
-  server: 8.211.132.94
+  server: 47.74.18.249
   type: ss
   udp: true
+- name: trojan-2097575682
+  password: gfVP588mN_WKDUVTnHq18uO7fCdlDW76Wu0Zbd7vtzs
+  port: 9443
+  server: jpk.wentibuxiaobuda.xyz
+  sni: jpk.wentibuxiaobuda.xyz
+  type: trojan
+  udp: true
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: vless-2076631912
+  port: 443
+  reality-opts:
+    public-key: 99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8
+    short-id: 684c7531e599dec0
+  server: 158.101.151.157
+  servername: www.microsoft.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 66171cbe-0b4b-4b24-99f6-d5a822f4dc9a
+- name: hysteria2-1853341683
+  password: u63SxILNwtrQZ7Y1ZrFaZfsA
+  port: 8443
+  server: 8.211.175.236
+  skip-cert-verify: true
+  sni: bing.com
+  type: hysteria2
 proxy-groups:
 - name: PROXY
   proxies:
-  - shadowsocks-2072887495
-  - 🏳️ ShatakVPN 826657
-  - hysteria2-2076600409
-  - shadowsocks-2072887559
+  - 🏳️ ShatakVPN 599740
   - vless-2056837088
-  - 🏳️ ShatakVPN 436215
-  - vmess-2075662569
-  - 🆔ar14n24b 🔒 SS-TCP-TLS ❔ XX 115ms
+  - vless-2071204411
+  - shadowsocks-2072887523
+  - 🏳️ ShatakVPN 345805
+  - trojan-2097575682
+  - vless-2076631912
+  - hysteria2-1853341683
   type: select
 rules:
 - MATCH,PROXY

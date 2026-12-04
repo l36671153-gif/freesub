@@ -3,28 +3,25 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
-- name: 🏳️ ShatakVPN 597903
+- name: hysteria2-2076273602
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  port: 443
+  server: 103.115.109.49
+  skip-cert-verify: true
+  sni: https%25253a
+  type: hysteria2
+- name: hysteria2-1827145501
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   port: 443
   server: 160.187.100.109
   skip-cert-verify: true
-  sni: 127.0.0.1
+  sni: vpn-tw-002.fastervpn.world
   type: hysteria2
-- name: vless-2074021712
-  network: ws
-  port: 59317
-  server: 156.245.236.104
-  type: vless
-  udp: true
-  uuid: adac6223-170c-4f1c-8f52-88e5b4020673
-  ws-opts:
-    headers: {}
-    path: /adac6223
 proxy-groups:
 - name: PROXY
   proxies:
-  - 🏳️ ShatakVPN 597903
-  - vless-2074021712
+  - hysteria2-2076273602
+  - hysteria2-1827145501
   type: select
 rules:
 - MATCH,PROXY

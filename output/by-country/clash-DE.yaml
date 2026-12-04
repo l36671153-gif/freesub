@@ -3,30 +3,51 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
-- client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
-  name: 🇩🇪 德国 | DEU 11
-  network: grpc
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🆔ar14n24b 🔒 VL-TCP- ❔ XX 98ms
   port: 443
-  server: 179.254.166.6
-  servername: voucherportal.cleanfoodshop.org
+  reality-opts:
+    public-key: yr_opKG6DGTppNDXkk-DhGSYJZXbb9o-caexk2FZO38
+    short-id: 8f3c6e2a1b5d4f09
+  server: 177.3.216.57
+  servername: tradingview.com
   tls: true
   type: vless
   udp: true
-  uuid: adbd32cd-5086-413b-bb93-66b01ac33f7c
-- cipher: aes-256-gcm
-  name: 🏳️ ShatakVPN 266427
-  password: XKFKl2rULjIp74
-  port: 8008
-  server: 185.226.172.8
-  type: ss
+  uuid: 1d1eda2e-0bd7-4478-877b-1c5425c6c4dd
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: vless-2077564816
+  port: 443
+  reality-opts:
+    public-key: 9-1h5QIACA5yQlzJDGh5ag_n4cvNhH4n6Ca2y3HDBjc
+    short-id: b07db271aacb7c23
+  server: 191.44.118.152
+  servername: node-de.webstealing.cc
+  tls: true
+  type: vless
   udp: true
+  uuid: 8c0676ea-ac9f-4de5-9c6f-b0de31e38704
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: vless-2079109867
+  port: 443
+  reality-opts:
+    public-key: 9-1h5QIACA5yQlzJDGh5ag_n4cvNhH4n6Ca2y3HDBjc
+    short-id: b07db271aacb7c23
+  server: 191.44.118.152
+  servername: node-de.webstealing.cc
+  tls: true
+  type: vless
+  udp: true
+  uuid: 8c0676ea-ac9f-4de5-9c6f-b0de31e38704
 proxy-groups:
 - name: PROXY
   proxies:
-  - 🇩🇪 德国 | DEU 11
-  - 🏳️ ShatakVPN 266427
+  - 🆔ar14n24b 🔒 VL-TCP- ❔ XX 98ms
+  - vless-2077564816
+  - vless-2079109867
   type: select
 rules:
 - MATCH,PROXY

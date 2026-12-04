@@ -3,25 +3,31 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
-- name: 🇭🇰 香港 | HKG
-  password: 5c02ab88-7b9c-11ea-8fc9-f23c913c8d2b
-  port: 443
-  server: 03c584c0-tlsio0-tvvhcz-tl32.hk3.hyhuawei.com
-  skip-cert-verify: true
-  sni: 03c584c0-tlsio0-tvvhcz-tl32.hk3.hyhuawei.com
-  type: hysteria2
-- name: hysteria2-2098014112
-  password: 31676725-b0fd-fed2-c857-2da8ce5a6e4f
+- name: 🏳️ ShatakVPN 508196
+  password: 3be8cba8-b721-11ec-8b04-f23c91cfbbc9
   port: 443
   server: 203.198.86.142
   skip-cert-verify: false
-  sni: 54fbc9a9-tpp9c0-tuu6ec-jjv2.nw4.hyhuawei.com
+  sni: 9d4994ed-tpneo0-twuk0i-1hzyr.nw4.hyhuawei.com
   type: hysteria2
+- client-fingerprint: ios
+  flow: xtls-rprx-vision
+  name: vless-2099610901
+  port: 50022
+  reality-opts:
+    public-key: o6_4HHC06qJ9MF1Yzion8DfUR61ssZHD1OfQ0vIfPGs
+    short-id: 0e27c135
+  server: my-kajang-01.822997.xyz
+  servername: apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 31860780-52e5-4778-883f-899b6a478a0e
 proxy-groups:
 - name: PROXY
   proxies:
-  - 🇭🇰 香港 | HKG
-  - hysteria2-2098014112
+  - 🏳️ ShatakVPN 508196
+  - vless-2099610901
   type: select
 rules:
 - MATCH,PROXY
