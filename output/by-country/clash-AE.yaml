@@ -3,17 +3,21 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
-- cipher: aes-256-gcm
-  name: 🏳️ ShatakVPN 417184
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 151.241.19.29
-  type: ss
+- name: vless-1827402980
+  network: ws
+  port: 14430
+  server: 95.174.68.188
+  type: vless
   udp: true
+  uuid: 965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0
+  ws-opts:
+    headers:
+      Host: 95.174.68.188
+    path: /vless
 proxy-groups:
 - name: PROXY
   proxies:
-  - 🏳️ ShatakVPN 417184
+  - vless-1827402980
   type: select
 rules:
 - MATCH,PROXY

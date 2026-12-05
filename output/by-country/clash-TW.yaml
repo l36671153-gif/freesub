@@ -3,25 +3,39 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
-- name: hysteria2-2076273602
+- name: hysteria2-1830467063
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   port: 443
   server: 103.115.109.49
   skip-cert-verify: true
-  sni: https%25253a
+  sni: https%3a%2f%2ft.me%2fwangcai2
   type: hysteria2
-- name: hysteria2-1827145501
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: vless-2105177608
+  port: 51121
+  reality-opts:
+    public-key: m4-SEGMumgfL6cwukmKZsJDg4EGRJfh4I6ZOJ3BL-zg
+    short-id: 8a27f139
+  server: 202.160.76.247
+  servername: apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 027b3aee-845e-4885-a213-f4b3dedf2635
+- name: hysteria2-1828372812
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   port: 443
-  server: 160.187.100.109
+  server: vpn-tw-002.fastervpn.world
   skip-cert-verify: true
-  sni: vpn-tw-002.fastervpn.world
+  sni: speedtest.tinkoff.ru
   type: hysteria2
 proxy-groups:
 - name: PROXY
   proxies:
-  - hysteria2-2076273602
-  - hysteria2-1827145501
+  - hysteria2-1830467063
+  - vless-2105177608
+  - hysteria2-1828372812
   type: select
 rules:
 - MATCH,PROXY

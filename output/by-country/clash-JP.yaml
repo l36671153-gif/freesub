@@ -3,69 +3,23 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🏳️ ShatakVPN 599740
+- client-fingerprint: unsafe
+  name: 🆔conectvpn10 🔒 VL-WS-N/A ❔ XX 2ms
+  network: ws
   port: 443
-  reality-opts:
-    public-key: 99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8
-    short-id: 684c7531e599dec0
-  server: 158.101.151.157
-  servername: www.microsoft.com
+  server: 172.64.190.13
+  servername: jp3.yohototo.top
   tls: true
   type: vless
   udp: true
-  uuid: 66171cbe-0b4b-4b24-99f6-d5a822f4dc9a
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: vless-2056837088
-  port: 443
-  reality-opts:
-    public-key: 99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8
-    short-id: 684c7531e599dec0
-  server: 158.101.151.157
-  servername: www.microsoft.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 66171cbe-0b4b-4b24-99f6-d5a822f4dc9a
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: vless-2071204411
-  port: 443
-  reality-opts:
-    public-key: 99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8
-    short-id: 684c7531e599dec0
-  server: 158.101.151.157
-  servername: www.microsoft.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 66171cbe-0b4b-4b24-99f6-d5a822f4dc9a
-- cipher: aes-256-gcm
-  name: shadowsocks-2072887523
-  password: '123456'
-  port: 5555
-  server: 8.211.131.30
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🏳️ ShatakVPN 345805
-  password: '123456'
-  port: 5555
-  server: 47.74.18.249
-  type: ss
-  udp: true
-- name: trojan-2097575682
-  password: gfVP588mN_WKDUVTnHq18uO7fCdlDW76Wu0Zbd7vtzs
-  port: 9443
-  server: jpk.wentibuxiaobuda.xyz
-  sni: jpk.wentibuxiaobuda.xyz
-  type: trojan
-  udp: true
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  ws-opts:
+    headers:
+      Host: jp3.yohototo.top
+    path: /tyxyws
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: vless-2076631912
+  name: vless-2023179322
   port: 443
   reality-opts:
     public-key: 99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8
@@ -76,24 +30,85 @@ proxies:
   type: vless
   udp: true
   uuid: 66171cbe-0b4b-4b24-99f6-d5a822f4dc9a
-- name: hysteria2-1853341683
-  password: u63SxILNwtrQZ7Y1ZrFaZfsA
+- cipher: aes-256-gcm
+  name: shadowsocks-2072887506
+  password: '123456'
+  port: 5555
+  server: 8.216.4.158
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🏳️ ShatakVPN 620190
+  password: '123456'
+  port: 5555
+  server: 8.216.6.223
+  type: ss
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: 🏳️ ShatakVPN 522571
+  network: ws
+  port: 8081
+  server: 168.110.63.247
+  type: vmess
+  udp: true
+  uuid: c3bde296-8e44-4b8c-a325-577d5b3cc7c8
+  ws-opts:
+    headers: {}
+    path: /vless
+- cipher: aes-256-gcm
+  name: shadowsocks-2072887534
+  password: '123456'
+  port: 5555
+  server: 8.209.198.176
+  type: ss
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: vmess-2076532038
+  network: ws
+  port: 8880
+  server: 161.33.20.255
+  type: vmess
+  udp: true
+  uuid: e0856508-d693-450a-a099-455091dc4f25
+  ws-opts:
+    headers: {}
+    path: /e0856508-d693-450a-a099-455091dc4f25-vm
+- name: hysteria2-2076600409
+  password: oracle_hy2_pass_2026
   port: 8443
-  server: 8.211.175.236
+  server: 129.225.181.46
   skip-cert-verify: true
-  sni: bing.com
+  sni: 'off'
   type: hysteria2
+- cipher: aes-128-gcm
+  name: shadowsocks-2014181277
+  password: Bwlqh7GcFB
+  port: 53758
+  server: jpa.123069.xyz
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🏳️ ShatakVPN 549762
+  password: '123456'
+  port: 6666
+  server: 8.216.7.10
+  type: ss
+  udp: true
 proxy-groups:
 - name: PROXY
   proxies:
-  - 🏳️ ShatakVPN 599740
-  - vless-2056837088
-  - vless-2071204411
-  - shadowsocks-2072887523
-  - 🏳️ ShatakVPN 345805
-  - trojan-2097575682
-  - vless-2076631912
-  - hysteria2-1853341683
+  - 🆔conectvpn10 🔒 VL-WS-N/A ❔ XX 2ms
+  - vless-2023179322
+  - shadowsocks-2072887506
+  - 🏳️ ShatakVPN 620190
+  - 🏳️ ShatakVPN 522571
+  - shadowsocks-2072887534
+  - vmess-2076532038
+  - hysteria2-2076600409
+  - shadowsocks-2014181277
+  - 🏳️ ShatakVPN 549762
   type: select
 rules:
 - MATCH,PROXY
