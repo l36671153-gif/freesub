@@ -9,18 +9,10 @@ proxies:
   type: vless
   udp: true
   uuid: d300b913-0df9-47f9-a3eb-fec6bb879872
-- cipher: aes-128-gcm
-  name: 🏳️ ShatakVPN 508453
-  password: shadowsocks
-  port: 443
-  server: 141.98.101.179
-  type: ss
-  udp: true
 proxy-groups:
 - name: PROXY
   proxies:
   - vless-2074570588
-  - 🏳️ ShatakVPN 508453
   type: select
 rules:
 - MATCH,PROXY

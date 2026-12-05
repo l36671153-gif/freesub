@@ -3,21 +3,45 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
-- name: vless-2102552218
+- name: 🆔ar14n24b 🔓 VL-WS-N/A ❔ XX 12ms
   network: ws
-  port: 80
-  server: support.zoom.us
+  port: 8080
+  server: 104.20.5.134
   type: vless
   udp: true
-  uuid: 674a9b19-5c04-4041-a453-135d41eb8aae
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   ws-opts:
     headers:
-      Host: lk-free.crazyhearthacker.store
-    path: /@Mr_crazy_Heart_Hacker
+      Host: free.nadun.store
+    path: /
+- name: vless-2103418629
+  network: ws
+  port: 8080
+  server: 104.18.37.228
+  type: vless
+  udp: true
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  ws-opts:
+    headers:
+      Host: free.nadun.store
+    path: /
+- name: vless-2108104599
+  network: ws
+  port: 8080
+  server: 104.18.30.133
+  type: vless
+  udp: true
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  ws-opts:
+    headers:
+      Host: free.nadun.store
+    path: /
 proxy-groups:
 - name: PROXY
   proxies:
-  - vless-2102552218
+  - 🆔ar14n24b 🔓 VL-WS-N/A ❔ XX 12ms
+  - vless-2103418629
+  - vless-2108104599
   type: select
 rules:
 - MATCH,PROXY

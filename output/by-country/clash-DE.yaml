@@ -3,38 +3,38 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
+- name: 🆔ar14n24b 🔓 VL-TCP-N/A ❔ XX 239ms
+  port: 48820
+  server: 216.86.71.49
+  type: vless
+  udp: true
+  uuid: a66b77b6-b8dd-46f4-a652-78cdeaa4e73e
 - cipher: aes-256-gcm
-  name: shadowsocks-1959022476
+  name: shadowsocks-1875023013
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 193.108.116.98
+  server: 185.176.204.18
   type: ss
   udp: true
 - client-fingerprint: chrome
-  name: 🏳️ ShatakVPN 547078
+  name: 🆔ar14n24b 🔒 VL-WS-N/A ❔ XX 51ms
   network: ws
-  port: 993
-  server: 89.167.2.185
-  servername: ifi1.modemjibi.com.
+  port: 443
+  server: d2hplu8rn1zhez.cloudfront.net
+  servername: d2hplu8rn1zhez.cloudfront.net
   tls: true
   type: vless
   udp: true
-  uuid: 17ead557-8407-42ae-b9a1-f11a869f99c6
+  uuid: f17a82cc-4b2b-49bc-8875-51c43cc49c36
   ws-opts:
     headers: {}
-    path: /
-- name: '🇩🇪[www.v2nodes.com] vless-DE-1... #5'
-  port: 49313
-  server: 159.195.207.238
-  type: vless
-  udp: true
-  uuid: 855c7aaa-e7d6-463e-971e-d36032744428
+    path: /api/v3/ws/events
 proxy-groups:
 - name: PROXY
   proxies:
-  - shadowsocks-1959022476
-  - 🏳️ ShatakVPN 547078
-  - '🇩🇪[www.v2nodes.com] vless-DE-1... #5'
+  - 🆔ar14n24b 🔓 VL-TCP-N/A ❔ XX 239ms
+  - shadowsocks-1875023013
+  - 🆔ar14n24b 🔒 VL-WS-N/A ❔ XX 51ms
   type: select
 rules:
 - MATCH,PROXY

@@ -2,22 +2,29 @@
   "version": 1,
   "outbounds": [
     {
+      "type": "vless",
+      "tag": "🆔ar14n24b 🔓 VL-TCP-N/A ❔ XX 239ms",
+      "server": "216.86.71.49",
+      "server_port": 48820,
+      "uuid": "a66b77b6-b8dd-46f4-a652-78cdeaa4e73e"
+    },
+    {
       "type": "shadowsocks",
-      "tag": "shadowsocks-1959022476",
-      "server": "193.108.116.98",
+      "tag": "shadowsocks-1875023013",
+      "server": "185.176.204.18",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "type": "vless",
-      "tag": "🏳️ ShatakVPN 547078",
-      "server": "89.167.2.185",
-      "server_port": 993,
-      "uuid": "17ead557-8407-42ae-b9a1-f11a869f99c6",
+      "tag": "🆔ar14n24b 🔒 VL-WS-N/A ❔ XX 51ms",
+      "server": "d2hplu8rn1zhez.cloudfront.net",
+      "server_port": 443,
+      "uuid": "f17a82cc-4b2b-49bc-8875-51c43cc49c36",
       "tls": {
         "enabled": true,
-        "server_name": "ifi1.modemjibi.com.",
+        "server_name": "d2hplu8rn1zhez.cloudfront.net",
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
@@ -25,16 +32,9 @@
       },
       "transport": {
         "type": "ws",
-        "path": "/",
+        "path": "/api/v3/ws/events",
         "headers": {}
       }
-    },
-    {
-      "type": "vless",
-      "tag": "🇩🇪[www.v2nodes.com] vless-DE-1... #5",
-      "server": "159.195.207.238",
-      "server_port": 49313,
-      "uuid": "855c7aaa-e7d6-463e-971e-d36032744428"
     },
     {
       "type": "direct",

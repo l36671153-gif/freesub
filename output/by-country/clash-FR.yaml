@@ -3,34 +3,21 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
-- alterId: 0
-  cipher: auto
-  name: 🏳️ ShatakVPN 495298
-  port: 1270
-  server: 46.105.222.155
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🏳️ ShatakVPN 233056
-  port: 23576
-  reality-opts:
-    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
-    short-id: '01'
-  server: 62.210.91.10
-  servername: fuck.rkn
-  tls: true
+- name: 🇫🇷[www.v2nodes.com] vless-FR-1...
+  network: ws
+  port: 14430
+  server: 138.124.70.41
   type: vless
   udp: true
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+  uuid: 6cc745e3-4eb9-46c8-a4a1-85dee7b87edc
+  ws-opts:
+    headers:
+      Host: 138.124.70.41
+    path: /vless
 proxy-groups:
 - name: PROXY
   proxies:
-  - 🏳️ ShatakVPN 495298
-  - 🏳️ ShatakVPN 233056
+  - 🇫🇷[www.v2nodes.com] vless-FR-1...
   type: select
 rules:
 - MATCH,PROXY

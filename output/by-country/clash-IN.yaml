@@ -15,18 +15,6 @@ proxies:
   type: vless
   udp: true
   uuid: 6bdc8320-7eae-46fc-be08-f5f54e65dfc8
-- client-fingerprint: random
-  name: 🏳️ ShatakVPN 409676
-  port: 443
-  reality-opts:
-    public-key: 3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q
-    short-id: 6bdc8320
-  server: 178.212.35.198
-  servername: www.cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 6bdc8320-7eae-46fc-be08-f5f54e65dfc8
 - client-fingerprint: firefox
   name: vless-2068133695
   port: 443
@@ -43,7 +31,6 @@ proxy-groups:
 - name: PROXY
   proxies:
   - vless-2056810221
-  - 🏳️ ShatakVPN 409676
   - vless-2068133695
   type: select
 rules:
