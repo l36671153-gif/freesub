@@ -3,61 +3,25 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
-- client-fingerprint: safari
-  name: vless-2078010983
+- name: hysteria2-1853341738
+  password: maintell
   port: 2053
-  reality-opts:
-    public-key: x5_irOppHeO29eglqk9Nia4vHuYNEtzl6hSaSJlG_nY
-    short-id: c78cf8492031bfb0
-  server: 151.245.106.49
-  servername: www.cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 97b915bb-f536-4565-8044-8c11b6cf8fd7
-- name: vless-1948436652
-  network: ws
-  port: 25555
-  server: 152.69.226.63
-  type: vless
-  udp: true
-  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
-  ws-opts:
-    headers: {}
-    path: /
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: vless-2115060726
-  port: 443
-  reality-opts:
-    public-key: Xfj9bft2aZL8ZzwehQOpdIQUhSn46141CoEi2P5oG3U
-    short-id: 0a8811f9c2090394
-  server: kd1.kr.fastline0927.com
-  servername: erp.earsheen.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 3904fbb9-6981-4269-9ee3-a05ca187f964
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: vless-2110083256
-  port: 443
-  reality-opts:
-    public-key: Xfj9bft2aZL8ZzwehQOpdIQUhSn46141CoEi2P5oG3U
-    short-id: 0a8811f9c2090394
-  server: kd1.kr.fastline0927.com
-  servername: erp.earsheen.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 3904fbb9-6981-4269-9ee3-a05ca187f964
+  server: 152.70.237.123
+  skip-cert-verify: true
+  sni: 152.70.237.123
+  type: hysteria2
+- name: hysteria2-1828373252
+  password: 3d7634af8cb2c6cb4bac1c0efad8b43d
+  port: 50160
+  server: 152.67.200.82
+  skip-cert-verify: true
+  sni: 152.67.200.82
+  type: hysteria2
 proxy-groups:
 - name: PROXY
   proxies:
-  - vless-2078010983
-  - vless-1948436652
-  - vless-2115060726
-  - vless-2110083256
+  - hysteria2-1853341738
+  - hysteria2-1828373252
   type: select
 rules:
 - MATCH,PROXY
