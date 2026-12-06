@@ -3,33 +3,59 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
-- name: hysteria2-1828372442
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: vless-2107276038
   port: 443
-  server: vpn-tw-002.fastervpn.world
-  skip-cert-verify: true
-  sni: vpn-tw-002.fastervpn.world
-  type: hysteria2
-- name: hysteria2-1854030061
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  reality-opts:
+    public-key: QvpHpeq4FcHS76UCgy4-jldhWGJZOCbAn_Z7aWRCyTg
+    short-id: 5524f861c3b5d537
+  server: sky1.tw.fastline0927.com
+  servername: www.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 6a4fde6c-9cb9-4f5f-a6c2-ce41c61b4a35
+- name: hysteria2-2106693408
+  password: YlijfGmWucFyK7CWFSvhzNw9
   port: 443
-  server: 160.187.100.109
-  skip-cert-verify: true
-  sni: 'off'
+  server: sky1.tw.fastline0927.com
+  skip-cert-verify: false
+  sni: sky1.tw.fastline0927.com
   type: hysteria2
-- name: hysteria2-1828372812
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 🆔ar14n24b 🔒 VL-TCP- ❔ XX 169ms
   port: 443
-  server: vpn-tw-002.fastervpn.world
-  skip-cert-verify: true
-  sni: speedtest.tinkoff.ru
-  type: hysteria2
+  reality-opts:
+    public-key: QvpHpeq4FcHS76UCgy4-jldhWGJZOCbAn_Z7aWRCyTg
+    short-id: 5524f861c3b5d537
+  server: 103.246.219.152
+  servername: www.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 6a4fde6c-9cb9-4f5f-a6c2-ce41c61b4a35
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: vless-2114650129
+  port: 443
+  reality-opts:
+    public-key: YtwDx6ADPfWS2nZ4rfOyhAviKvPhZH5O2znWd-wW-XY
+    short-id: dabd7ab0701e8e66
+  server: xw1.tw.fastline0927.com
+  servername: www.hdtou.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 9770c2ad-b14d-4830-87fd-6032331fdab9
 proxy-groups:
 - name: PROXY
   proxies:
-  - hysteria2-1828372442
-  - hysteria2-1854030061
-  - hysteria2-1828372812
+  - vless-2107276038
+  - hysteria2-2106693408
+  - 🆔ar14n24b 🔒 VL-TCP- ❔ XX 169ms
+  - vless-2114650129
   type: select
 rules:
 - MATCH,PROXY

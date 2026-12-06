@@ -3,28 +3,13 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🆔ar14n24b 🔓 VL-TCP-N/A ❔ XX 239ms",
-      "server": "216.86.71.49",
-      "server_port": 48820,
-      "uuid": "a66b77b6-b8dd-46f4-a652-78cdeaa4e73e"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "shadowsocks-1875023013",
-      "server": "185.176.204.18",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "vless",
-      "tag": "🆔ar14n24b 🔒 VL-WS-N/A ❔ XX 51ms",
-      "server": "d2hplu8rn1zhez.cloudfront.net",
-      "server_port": 443,
-      "uuid": "f17a82cc-4b2b-49bc-8875-51c43cc49c36",
+      "tag": "🔒 VL-WS-TLS 🇩🇪 DE-5.9.117.252 4433",
+      "server": "5.9.117.252",
+      "server_port": 4433,
+      "uuid": "ef286b0e-21ed-4e2b-9110-e2ddc7627892",
       "tls": {
         "enabled": true,
-        "server_name": "d2hplu8rn1zhez.cloudfront.net",
+        "server_name": "9-7u3b6e.wzkija0v0du4yhk6jfyfafml3nh22kne.workers.dev",
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
@@ -32,8 +17,10 @@
       },
       "transport": {
         "type": "ws",
-        "path": "/api/v3/ws/events",
-        "headers": {}
+        "path": "/@Marisa_kristi",
+        "headers": {
+          "Host": "9-7u3b6e.wzkija0v0du4yhk6jfyfafml3nh22kne.workers.dev"
+        }
       }
     },
     {

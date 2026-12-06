@@ -4,19 +4,7 @@ mode: rule
 port: 7890
 proxies:
 - client-fingerprint: chrome
-  name: vless-2056810221
-  port: 443
-  reality-opts:
-    public-key: 3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q
-    short-id: 6bdc8320
-  server: in.smrtai.top
-  servername: www.cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 6bdc8320-7eae-46fc-be08-f5f54e65dfc8
-- client-fingerprint: firefox
-  name: vless-2068133695
+  name: vless-2074696681
   port: 443
   reality-opts:
     public-key: 3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q
@@ -30,8 +18,7 @@ proxies:
 proxy-groups:
 - name: PROXY
   proxies:
-  - vless-2056810221
-  - vless-2068133695
+  - vless-2074696681
   type: select
 rules:
 - MATCH,PROXY
