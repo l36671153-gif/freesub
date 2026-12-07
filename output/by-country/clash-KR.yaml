@@ -3,25 +3,48 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
-- name: hysteria2-1853341738
-  password: maintell
+- client-fingerprint: chrome
+  name: vless-2079111687
   port: 2053
-  server: 152.70.237.123
-  skip-cert-verify: true
-  sni: 152.70.237.123
-  type: hysteria2
-- name: hysteria2-1828373252
-  password: 3d7634af8cb2c6cb4bac1c0efad8b43d
-  port: 50160
-  server: 152.67.200.82
-  skip-cert-verify: true
-  sni: 152.67.200.82
-  type: hysteria2
+  reality-opts:
+    public-key: x5_irOppHeO29eglqk9Nia4vHuYNEtzl6hSaSJlG_nY
+    short-id: c78cf8492031bfb0
+  server: 151.245.106.49
+  servername: www.cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 97b915bb-f536-4565-8044-8c11b6cf8fd7
+- client-fingerprint: firefox
+  name: vless-2076208529
+  port: 2053
+  reality-opts:
+    public-key: x5_irOppHeO29eglqk9Nia4vHuYNEtzl6hSaSJlG_nY
+    short-id: c78cf8492031bfb0
+  server: 151.245.106.49
+  servername: www.cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 97b915bb-f536-4565-8044-8c11b6cf8fd7
+- client-fingerprint: ios
+  name: vless-2078010776
+  port: 2053
+  reality-opts:
+    public-key: x5_irOppHeO29eglqk9Nia4vHuYNEtzl6hSaSJlG_nY
+    short-id: c78cf8492031bfb0
+  server: 151.245.106.49
+  servername: www.cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 97b915bb-f536-4565-8044-8c11b6cf8fd7
 proxy-groups:
 - name: PROXY
   proxies:
-  - hysteria2-1853341738
-  - hysteria2-1828373252
+  - vless-2079111687
+  - vless-2076208529
+  - vless-2078010776
   type: select
 rules:
 - MATCH,PROXY

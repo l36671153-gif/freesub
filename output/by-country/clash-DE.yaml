@@ -3,8 +3,15 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
+- cipher: 2022-blake3-chacha20-poly1305
+  name: '🇩🇪[www.v2nodes.com] ss-DE-1624... #1'
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  port: 443
+  server: 47.254.128.109
+  type: ss
+  udp: true
 - client-fingerprint: edge
-  name: 🆔ar14n24b 🔒 VL-WS-N/A ❔ XX 6ms
+  name: 🔒 VL-WS-TLS 🇺🇸 US-162.159.152.118 2083
   network: ws
   port: 2083
   server: 162.159.152.118
@@ -17,61 +24,19 @@ proxies:
     headers:
       Host: site.check-looks.space
     path: /
-- client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
-  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #6'
-  network: grpc
+- cipher: chacha20-ietf-poly1305
+  name: 🏳️ ShatakVPN 486471
+  password: SWBJ2eOCrLJkAAA
   port: 443
-  server: 179.254.166.8
-  servername: rankbackoff.cleanfoodshop.org
-  tls: true
-  type: vless
-  udp: true
-  uuid: ae63fc82-33cf-4e57-abf1-431067ee54ff
-- alterId: 0
-  cipher: auto
-  name: 🆔v2ray1_ng 🔓 VM-WS-N/A ❔ XX 109ms
-  network: ws
-  port: 8080
-  server: vlesse.fsonwon.tech
-  type: vmess
-  udp: true
-  uuid: 1100b632-d82f-4427-ae6b-608cbeb48d46
-  ws-opts:
-    headers:
-      Host: vlesse.fsonwon.tech
-    path: /vmess
-- alterId: 0
-  cipher: auto
-  name: 🏳️ ShatakVPN 226223
-  network: ws
-  port: 443
-  server: 192.9.250.241
-  servername: avgobeat.org
-  tls: true
-  type: vmess
-  udp: true
-  uuid: ee716238-0808-4db5-a6be-145dab475114
-  ws-opts:
-    headers:
-      Host: avgobeat.org
-    path: /linkvws
-- name: 🏳️ ShatakVPN 951517
-  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
-  port: 20003
-  server: 157.254.38.210
-  sni: hk.catxstar.com
-  type: trojan
+  server: 136.176.66.193
+  type: ss
   udp: true
 proxy-groups:
 - name: PROXY
   proxies:
-  - 🆔ar14n24b 🔒 VL-WS-N/A ❔ XX 6ms
-  - '🇩🇪[www.v2nodes.com] vless-DE-1... #6'
-  - 🆔v2ray1_ng 🔓 VM-WS-N/A ❔ XX 109ms
-  - 🏳️ ShatakVPN 226223
-  - 🏳️ ShatakVPN 951517
+  - '🇩🇪[www.v2nodes.com] ss-DE-1624... #1'
+  - 🔒 VL-WS-TLS 🇺🇸 US-162.159.152.118 2083
+  - 🏳️ ShatakVPN 486471
   type: select
 rules:
 - MATCH,PROXY

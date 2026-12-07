@@ -3,7 +3,41 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "vless-2114635048",
+      "tag": "🇮🇳[www.v2nodes.com] vless-IN-1...",
+      "server": "13.140.56.100",
+      "server_port": 14430,
+      "uuid": "68512eac-cd53-4de3-8d1e-08f6e04af1a9",
+      "transport": {
+        "type": "ws",
+        "path": "/vless",
+        "headers": {
+          "Host": "13.140.56.100"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "vless-2079111598",
+      "server": "194.61.31.126",
+      "server_port": 2053,
+      "uuid": "5417d0d9-ba23-42a1-9425-bba5567a85e3",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.apple.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "5_-ncZs7cENEH51O_uM5YeF3psaKwQLoFNXjj5HztGI",
+          "short_id": "83877c9bc8b1934e"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "vless-2111383888",
       "server": "img2.plumstatic.com",
       "server_port": 443,
       "uuid": "eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf",
@@ -19,28 +53,6 @@
         "type": "ws",
         "path": "/ws",
         "headers": {}
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🆔ar14n24b 🔒 VL-WS-N/A ❔ XX 233ms",
-      "server": "wallweb-f078.shipzo.tech",
-      "server_port": 443,
-      "uuid": "781d1198-acd2-4aa9-a823-6452b469a330",
-      "tls": {
-        "enabled": true,
-        "server_name": "wallweb-f078.shipzo.tech",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/vless",
-        "headers": {
-          "Host": "wallweb-f078.shipzo.tech"
-        }
       }
     },
     {
