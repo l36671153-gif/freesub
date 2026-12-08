@@ -2,12 +2,18 @@
   "version": 1,
   "outbounds": [
     {
-      "type": "socks",
-      "tag": "socks_103.14.164.202_42000",
-      "server": "103.14.164.202",
-      "server_port": 42000,
-      "username": "route164JIa2CBPxfy",
-      "password": "VAwyJQX0iKMJiyCw5UVK9wGH"
+      "type": "vless",
+      "tag": "vless-2119121918",
+      "server": "aisplay.ais.co.th",
+      "server_port": 80,
+      "uuid": "c8c991f5-78b3-4224-918c-3b973fc1b42a",
+      "transport": {
+        "type": "ws",
+        "path": "/zaya",
+        "headers": {
+          "Host": "d18hybc8il36ui.cloudfront.net"
+        }
+      }
     },
     {
       "type": "direct",

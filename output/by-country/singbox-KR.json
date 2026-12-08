@@ -2,49 +2,12 @@
   "version": 1,
   "outbounds": [
     {
-      "type": "vless",
-      "tag": "🇰🇷[www.v2nodes.com] vless-KR-1...",
-      "server": "152.69.226.63",
-      "server_port": 25555,
-      "uuid": "27c5483f-17f4-48ae-9a04-def53d88440d",
-      "transport": {
-        "type": "ws",
-        "path": "/",
-        "headers": {}
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇰🇷 韩国 | KOR",
-      "server": "54.180.133.10",
-      "server_port": 443,
-      "uuid": "7e68e32f-8015-4f37-9082-70e8b0b58043",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "api-as.apivenue.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "DHOrfoin7TeRpnIoU3d6qT5Yrq3QPVFp49kApATA4iE",
-          "short_id": "e04a526b0b09c765"
-        }
-      }
-    },
-    {
-      "type": "hysteria2",
-      "tag": "hysteria2-1828529280",
-      "server": "132.226.226.189",
-      "server_port": 50160,
-      "password": "1671a252e2a97dc2bda4e515475931da",
-      "tls": {
-        "enabled": true,
-        "server_name": "132.226.226.189",
-        "insecure": true
-      }
+      "type": "shadowsocks",
+      "tag": "shadowsocks-2118235944",
+      "server": "203.236.144.48",
+      "server_port": 8388,
+      "method": "aes-256-gcm",
+      "password": "NekoClaudeKorean2026!"
     },
     {
       "type": "direct",

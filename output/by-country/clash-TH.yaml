@@ -3,16 +3,21 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
-- name: socks_103.14.164.202_42000
-  password: VAwyJQX0iKMJiyCw5UVK9wGH
-  port: 42000
-  server: 103.14.164.202
-  type: socks5
-  username: route164JIa2CBPxfy
+- name: vless-2119121918
+  network: ws
+  port: 80
+  server: aisplay.ais.co.th
+  type: vless
+  udp: true
+  uuid: c8c991f5-78b3-4224-918c-3b973fc1b42a
+  ws-opts:
+    headers:
+      Host: d18hybc8il36ui.cloudfront.net
+    path: /zaya
 proxy-groups:
 - name: PROXY
   proxies:
-  - socks_103.14.164.202_42000
+  - vless-2119121918
   type: select
 rules:
 - MATCH,PROXY

@@ -3,35 +3,35 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
-- client-fingerprint: chrome
-  name: vless-1926288618
-  port: 443
+- client-fingerprint: random
+  name: vless-2099870052
+  port: 2053
   reality-opts:
-    public-key: 3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q
-    short-id: 6bdc8320
-  server: in.smrtai.top
-  servername: www.cloudflare.com
+    public-key: 5_-ncZs7cENEH51O_uM5YeF3psaKwQLoFNXjj5HztGI
+    short-id: 83877c9bc8b1934e
+  server: 194.61.31.126
+  servername: www.apple.com
   tls: true
   type: vless
   udp: true
-  uuid: 6bdc8320-7eae-46fc-be08-f5f54e65dfc8
+  uuid: 5417d0d9-ba23-42a1-9425-bba5567a85e3
 - client-fingerprint: chrome
-  name: vless-1947501556
-  port: 443
+  name: vless-2072423677
+  port: 2053
   reality-opts:
-    public-key: 3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q
-    short-id: 6bdc8320
-  server: in.smrtai.top
-  servername: www.cloudflare.com
+    public-key: 5_-ncZs7cENEH51O_uM5YeF3psaKwQLoFNXjj5HztGI
+    short-id: 83877c9bc8b1934e
+  server: 194.61.31.126
+  servername: www.apple.com
   tls: true
   type: vless
   udp: true
-  uuid: 6bdc8320-7eae-46fc-be08-f5f54e65dfc8
+  uuid: 5417d0d9-ba23-42a1-9425-bba5567a85e3
 proxy-groups:
 - name: PROXY
   proxies:
-  - vless-1926288618
-  - vless-1947501556
+  - vless-2099870052
+  - vless-2072423677
   type: select
 rules:
 - MATCH,PROXY

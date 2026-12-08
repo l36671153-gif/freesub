@@ -1,0 +1,28 @@
+allow-lan: false
+log-level: info
+mode: rule
+port: 7890
+proxies:
+- client-fingerprint: chrome
+  grpc-opts:
+    grpc-service-name: df15f9ab7ee1
+  name: 🆔ar14n24b 🔒 VL-GRPC- ❔ XX 269ms
+  network: grpc
+  port: 443
+  reality-opts:
+    public-key: 4nhF89BIEKCqs1qhHMVjYYh-cxtyd1_OlSQ43szlLn0
+    short-id: 36042356472229fd
+  server: 3ac64dg.msk5.hopnode.icu
+  servername: 3ac64dg.msk5.hopnode.icu
+  tls: true
+  type: vless
+  udp: true
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+proxy-groups:
+- name: PROXY
+  proxies:
+  - 🆔ar14n24b 🔒 VL-GRPC- ❔ XX 269ms
+  type: select
+rules:
+- MATCH,PROXY
+socks-port: 7891
