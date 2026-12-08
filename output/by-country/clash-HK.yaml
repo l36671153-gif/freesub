@@ -3,57 +3,115 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
-- name: hysteria2-1828371507
+- name: hysteria2-1853501557
+  password: b0917015b656b3dd2286b5633af0c5c1
+  port: 50160
+  server: 31.57.248.176
+  skip-cert-verify: true
+  sni: www.bing.com
+  type: hysteria2
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: vless-2122736920
+  port: 443
+  reality-opts:
+    public-key: N-fcZsehZk3eIoo3bfjCdtYXsy1luM9Iz6LscVEr33U
+  server: 82.29.36.252
+  servername: www.mtr.com.hk
+  tls: true
+  type: vless
+  udp: true
+  uuid: df0afe5d-4300-43fa-ae10-fece8bc90ee4
+- name: 🏳️ ShatakVPN 276219
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  port: 443
+  server: 202.146.222.29
+  skip-cert-verify: true
+  sni: 202.146.222.29
+  type: hysteria2
+- name: hysteria2-1828371571
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  port: 443
+  server: 202.146.222.29
+  skip-cert-verify: true
+  sni: www.bing.com
+  type: hysteria2
+- name: hysteria2-2074641981
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  port: 443
+  server: 202.146.222.29
+  skip-cert-verify: true
+  sni: https%3a%2f%2ft.me%2fwangcai2%ef%bf%bd%ef%bf%bd%ef%bf%bd%ef%bf%bd
+  type: hysteria2
+- name: hysteria2-2074642008
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  port: 443
+  server: 202.146.222.29
+  skip-cert-verify: true
+  sni: https%3a%2f%2ft.me%2fwangcai2%ef%a3%bf%c3%bc%c3%a1%c2%ae%ef%a3%bf%c3%bc%c3%a1%e2%89%a5
+  type: hysteria2
+- name: hysteria2-1853489171
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   port: 443
   server: 202.146.222.174
   skip-cert-verify: true
-  sni: https://t.me/oneclickvpnkeys
+  sni: https%3a%2f%2ft.me%2foneclickvpnkeys
   type: hysteria2
-- name: ✅96@oneclickvpnkeys
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  port: 443
-  server: 202.146.222.54
-  skip-cert-verify: true
-  sni: vpn-hk-004.fastervpn.world
-  type: hysteria2
-- name: hysteria2-2074641995
+- name: hysteria2-1853331593
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   port: 443
   server: 202.146.222.29
   skip-cert-verify: true
-  sni: https%3a%2f%2ft.me%2fwangcai2%c3%b0%5cx9f%5cx87%c2%a8%c3%b0%5cx9f%5cx87%c2%b3
+  sni: https%3a%2f%2ft.me%2fwangcai2%ef%a3%bf%c3%bc%c3%a1
   type: hysteria2
-- name: hysteria2-1828371598
+- alterId: 0
+  cipher: auto
+  name: 🇭🇰 香港 | HKG
+  network: ws
+  port: 443
+  server: 47.86.90.31
+  servername: bywxdhirqkjj8xaz.v.3dns.vip
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 234a8041-2b4d-44a3-a8d8-523cbfd58dc4
+  ws-opts:
+    headers:
+      Host: bywxdhirqkjj8xaz.v.3dns.vip
+    path: /ws-vmess
+- alterId: 0
+  cipher: auto
+  name: 🏳️ ShatakVPN 290736
+  network: ws
+  port: 35043
+  server: 156.245.232.239
+  type: vmess
+  udp: true
+  uuid: b15e481d-17e4-41a8-84c2-23d4f0514d9a
+  ws-opts:
+    headers: {}
+    path: /
+- name: hysteria2-1991166023
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   port: 443
   server: 202.146.222.29
   skip-cert-verify: true
-  sni: https://t.me/wangcai2üá
-  type: hysteria2
-- name: hysteria2-2074642014
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  port: 443
-  server: 202.146.222.29
-  skip-cert-verify: true
-  sni: https%3a%2f%2ft.me%2fwangcai2%d1%80%d2%b9%d2%af%d2%b9%d2%af
-  type: hysteria2
-- name: hysteria2-1874927573
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  port: 443
-  server: 202.146.222.29
-  skip-cert-verify: true
-  sni: https://t.me/wangcai2üá®üá
+  sni: https%253a%252f%252ft.me%252fwangcai2%25ef%25a3%25bf%25c3%25bc%25c3%25a1
   type: hysteria2
 proxy-groups:
 - name: PROXY
   proxies:
-  - hysteria2-1828371507
-  - ✅96@oneclickvpnkeys
-  - hysteria2-2074641995
-  - hysteria2-1828371598
-  - hysteria2-2074642014
-  - hysteria2-1874927573
+  - hysteria2-1853501557
+  - vless-2122736920
+  - 🏳️ ShatakVPN 276219
+  - hysteria2-1828371571
+  - hysteria2-2074641981
+  - hysteria2-2074642008
+  - hysteria2-1853489171
+  - hysteria2-1853331593
+  - 🇭🇰 香港 | HKG
+  - 🏳️ ShatakVPN 290736
+  - hysteria2-1991166023
   type: select
 rules:
 - MATCH,PROXY

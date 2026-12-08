@@ -1,0 +1,33 @@
+allow-lan: false
+log-level: info
+mode: rule
+port: 7890
+proxies:
+- client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: 138-124-86-230-sslip-io
+  name: '🇸🇪[www.v2nodes.com] vless-SE-1... #1'
+  network: grpc
+  port: 48115
+  server: 138.124.86.230
+  servername: 138-124-86-230.sslip.io
+  tls: true
+  type: vless
+  udp: true
+  uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
+- cipher: chacha20-ietf-poly1305
+  name: shadowsocks-2072423676
+  password: ncIkubmoDGslAA
+  port: 443
+  server: 208.69.78.133
+  type: ss
+  udp: true
+proxy-groups:
+- name: PROXY
+  proxies:
+  - '🇸🇪[www.v2nodes.com] vless-SE-1... #1'
+  - shadowsocks-2072423676
+  type: select
+rules:
+- MATCH,PROXY
+socks-port: 7891

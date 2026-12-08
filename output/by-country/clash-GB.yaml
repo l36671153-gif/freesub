@@ -3,22 +3,66 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
-- client-fingerprint: firefox
-  name: vless-2082311937
-  port: 2053
+- name: '@OutlineReleasedKey #3'
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  port: 13337
+  server: 128.254.186.38
+  skip-cert-verify: false
+  sni: mother-earth.fyi
+  type: hysteria2
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🆔ar14n24b 🔒 VL-TCP- ❔ XX 69ms
+  port: 443
   reality-opts:
-    public-key: zitRNbwTR9MOToLwIhWjBsSfPD1h4ZJqOXLaLq_anGE
-    short-id: 1ae3e2a180b2e0f8
-  server: 46.250.250.149
-  servername: www.cloudflare.com
+    public-key: sgtRcZvxxrP1uoF_5nYyz4C_hTwemsil4MRR0CUljwg
+    short-id: 34d522eb873ccc55
+  server: 82.148.230.250
+  servername: www.apple.com
   tls: true
   type: vless
   udp: true
-  uuid: e7109e79-7211-445a-a8e5-8a2c914bee9c
+  uuid: bc912911-ebd1-4df7-85aa-8173ff03637c
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: vless-2000296620
+  port: 443
+  reality-opts:
+    public-key: Jcm0TjP_kw-KmJoiG5EGyY5sQ9RGeqlX9Ajd3ZCnSAo
+    short-id: a6040129ad7f4b74
+  server: 136.176.68.34
+  servername: www.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: dbf3f074-3b18-43f3-b82a-debd8c879c69
+- cipher: chacha20-ietf-poly1305
+  name: 🏳️ ShatakVPN 822504
+  password: n87cM0Lv7Y3T
+  port: 443
+  server: 66.163.117.245
+  type: ss
+  udp: true
+- client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: assets0949de8b9829
+  name: 🏳️ ShatakVPN 241711
+  network: grpc
+  port: 443
+  server: 45.61.138.145
+  servername: lond-1.turbo-tunnel.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: afaa13a7-f578-4d29-9396-caf1cc7fe49b
 proxy-groups:
 - name: PROXY
   proxies:
-  - vless-2082311937
+  - '@OutlineReleasedKey #3'
+  - 🆔ar14n24b 🔒 VL-TCP- ❔ XX 69ms
+  - vless-2000296620
+  - 🏳️ ShatakVPN 822504
+  - 🏳️ ShatakVPN 241711
   type: select
 rules:
 - MATCH,PROXY
