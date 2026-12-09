@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "outbounds": [
+    {
+      "type": "vless",
+      "tag": "vless-2118973269",
+      "server": "aisplay.ais.co.th",
+      "server_port": 80,
+      "uuid": "fdc365c0-74bf-4b7e-960c-21f5975127be",
+      "transport": {
+        "type": "ws",
+        "path": "/atm",
+        "headers": {
+          "Host": "d3saayob5cvi7l.cloudfront.net"
+        }
+      }
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    },
+    {
+      "type": "dns",
+      "tag": "dns-out"
+    }
+  ]
+}

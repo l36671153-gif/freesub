@@ -1,0 +1,24 @@
+allow-lan: false
+log-level: info
+mode: rule
+port: 7890
+proxies:
+- name: vless-2118973269
+  network: ws
+  port: 80
+  server: aisplay.ais.co.th
+  type: vless
+  udp: true
+  uuid: fdc365c0-74bf-4b7e-960c-21f5975127be
+  ws-opts:
+    headers:
+      Host: d3saayob5cvi7l.cloudfront.net
+    path: /atm
+proxy-groups:
+- name: PROXY
+  proxies:
+  - vless-2118973269
+  type: select
+rules:
+- MATCH,PROXY
+socks-port: 7891

@@ -3,31 +3,17 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
-- client-fingerprint: ios
-  flow: xtls-rprx-vision
-  name: vless-2131682611
-  port: 443
-  reality-opts:
-    public-key: qcVtiURELFeaLP4eenkrgcRSeT55_JdMC0sxIJfH1wo
-    short-id: c30f48f551c0b88d
-  server: gsqsjwwszgbkfgdybf.jiedddym.com
-  servername: fastcdn.hoyoverse.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: b59b6535-5309-4646-b2ee-b57ed5519c56
-- name: hysteria2-1827534209
+- name: 🏳️ ShatakVPN 353840
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   port: 443
-  server: 103.115.109.49
+  server: 160.187.100.109
   skip-cert-verify: true
-  sni: https://t.me/oneclickvpnkeys
+  sni: 127.0.0.1
   type: hysteria2
 proxy-groups:
 - name: PROXY
   proxies:
-  - vless-2131682611
-  - hysteria2-1827534209
+  - 🏳️ ShatakVPN 353840
   type: select
 rules:
 - MATCH,PROXY
