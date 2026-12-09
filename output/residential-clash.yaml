@@ -2,10 +2,24 @@ allow-lan: false
 log-level: info
 mode: rule
 port: 7890
-proxies: []
+proxies:
+- client-fingerprint: ios
+  flow: xtls-rprx-vision
+  name: vless-2131682611
+  port: 443
+  reality-opts:
+    public-key: qcVtiURELFeaLP4eenkrgcRSeT55_JdMC0sxIJfH1wo
+    short-id: c30f48f551c0b88d
+  server: gsqsjwwszgbkfgdybf.jiedddym.com
+  servername: fastcdn.hoyoverse.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: b59b6535-5309-4646-b2ee-b57ed5519c56
 proxy-groups:
 - name: PROXY
-  proxies: []
+  proxies:
+  - vless-2131682611
   type: select
 rules:
 - MATCH,PROXY

@@ -3,33 +3,31 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
-- name: hysteria2-2076273606
+- client-fingerprint: ios
+  flow: xtls-rprx-vision
+  name: vless-2131682611
+  port: 443
+  reality-opts:
+    public-key: qcVtiURELFeaLP4eenkrgcRSeT55_JdMC0sxIJfH1wo
+    short-id: c30f48f551c0b88d
+  server: gsqsjwwszgbkfgdybf.jiedddym.com
+  servername: fastcdn.hoyoverse.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: b59b6535-5309-4646-b2ee-b57ed5519c56
+- name: hysteria2-1827534209
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   port: 443
   server: 103.115.109.49
   skip-cert-verify: true
-  sni: https%253a%252f%252ft.me%252fwangcai2%25f0%259f%2587%25a8%25f0%259f%2587%25b3
-  type: hysteria2
-- name: hysteria2-1832880276
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  port: 443
-  server: vpn-tw-002.fastervpn.world
-  skip-cert-verify: true
-  sni: google.com
-  type: hysteria2
-- name: hysteria2-2063831137
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  port: 443
-  server: 103.115.109.49
-  skip-cert-verify: true
-  sni: 'off'
+  sni: https://t.me/oneclickvpnkeys
   type: hysteria2
 proxy-groups:
 - name: PROXY
   proxies:
-  - hysteria2-2076273606
-  - hysteria2-1832880276
-  - hysteria2-2063831137
+  - vless-2131682611
+  - hysteria2-1827534209
   type: select
 rules:
 - MATCH,PROXY

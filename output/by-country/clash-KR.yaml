@@ -3,17 +3,65 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
+- client-fingerprint: chrome
+  name: vless-2066778690
+  port: 2053
+  reality-opts:
+    public-key: x5_irOppHeO29eglqk9Nia4vHuYNEtzl6hSaSJlG_nY
+    short-id: c78cf8492031bfb0
+  server: 151.245.106.49
+  servername: www.cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 97b915bb-f536-4565-8044-8c11b6cf8fd7
 - cipher: aes-256-gcm
-  name: shadowsocks-2118235944
+  name: 🆔ar14n24b 🔒 SS-TCP-TLS ❔ XX 178ms
   password: NekoClaudeKorean2026!
   port: 8388
   server: 203.236.144.48
   type: ss
   udp: true
+- client-fingerprint: firefox
+  name: vless-2091748501
+  port: 2053
+  reality-opts:
+    public-key: x5_irOppHeO29eglqk9Nia4vHuYNEtzl6hSaSJlG_nY
+    short-id: c78cf8492031bfb0
+  server: 151.245.106.49
+  servername: www.cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 97b915bb-f536-4565-8044-8c11b6cf8fd7
+- alterId: 0
+  cipher: auto
+  name: 🏳️ ShatakVPN 824827
+  port: 800
+  server: 129.154.61.196
+  type: vmess
+  udp: true
+  uuid: a915b1d6-cf28-4dc8-e4b4-e09c48c37ec0
+- client-fingerprint: safari
+  name: vless-2122755745
+  port: 2053
+  reality-opts:
+    public-key: x5_irOppHeO29eglqk9Nia4vHuYNEtzl6hSaSJlG_nY
+    short-id: c78cf8492031bfb0
+  server: 151.245.106.49
+  servername: www.cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 97b915bb-f536-4565-8044-8c11b6cf8fd7
 proxy-groups:
 - name: PROXY
   proxies:
-  - shadowsocks-2118235944
+  - vless-2066778690
+  - 🆔ar14n24b 🔒 SS-TCP-TLS ❔ XX 178ms
+  - vless-2091748501
+  - 🏳️ ShatakVPN 824827
+  - vless-2122755745
   type: select
 rules:
 - MATCH,PROXY

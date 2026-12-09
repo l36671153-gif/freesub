@@ -1,0 +1,19 @@
+allow-lan: false
+log-level: info
+mode: rule
+port: 7890
+proxies:
+- name: socks_202.155.99.212_62000
+  password: APJ7RmY9
+  port: 62000
+  server: 202.155.99.212
+  type: socks5
+  username: gebHTLF6
+proxy-groups:
+- name: PROXY
+  proxies:
+  - socks_202.155.99.212_62000
+  type: select
+rules:
+- MATCH,PROXY
+socks-port: 7891

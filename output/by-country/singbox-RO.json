@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "outbounds": [
+    {
+      "type": "hysteria2",
+      "tag": "🇷🇴 罗马尼亚 | ROU #1",
+      "server": "72.5.43.195",
+      "server_port": 443,
+      "password": "9f1c560b-441f-40a4-a5fd-14b81b53838e",
+      "tls": {
+        "enabled": true,
+        "server_name": "buch-3.turbo-tunnel.com",
+        "insecure": true
+      }
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    },
+    {
+      "type": "dns",
+      "tag": "dns-out"
+    }
+  ]
+}

@@ -2,16 +2,47 @@
   "version": 1,
   "outbounds": [
     {
-      "type": "shadowsocks",
-      "tag": "🏳️ ShatakVPN 338673",
-      "server": "198.244.202.215",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+      "type": "vless",
+      "tag": "vless-2099870055",
+      "server": "46.250.250.149",
+      "server_port": 2053,
+      "uuid": "e7109e79-7211-445a-a8e5-8a2c914bee9c",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "zitRNbwTR9MOToLwIhWjBsSfPD1h4ZJqOXLaLq_anGE",
+          "short_id": "1ae3e2a180b2e0f8"
+        }
+      }
     },
     {
       "type": "vless",
-      "tag": "vless-2078102670",
+      "tag": "vless-2128630769",
+      "server": "45.61.138.145",
+      "server_port": 443,
+      "uuid": "afaa13a7-f578-4d29-9396-caf1cc7fe49b",
+      "tls": {
+        "enabled": true,
+        "server_name": "lond-1.turbo-tunnel.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "assets0949de8b9829"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "vless-2074696691",
       "server": "46.250.240.80",
       "server_port": 2053,
       "uuid": "f7fa5a16-1279-46ba-ac18-001b41884080",
@@ -20,7 +51,7 @@
         "server_name": "www.cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "safari"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
@@ -28,25 +59,6 @@
           "short_id": "3611e663b53177f2"
         }
       }
-    },
-    {
-      "type": "hysteria2",
-      "tag": "@OutlineReleasedKey #4",
-      "server": "128.254.186.38",
-      "server_port": 13337,
-      "password": "900c8c92-1979-4c7c-8f2f-63e87d53d8fe",
-      "tls": {
-        "enabled": true,
-        "server_name": "mother-earth.fyi",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "vless-2074198984",
-      "server": "57.129.131.200",
-      "server_port": 4443,
-      "uuid": "d300b913-0df9-47f9-a3eb-fec6bb879872"
     },
     {
       "type": "direct",

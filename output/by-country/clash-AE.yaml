@@ -4,16 +4,30 @@ mode: rule
 port: 7890
 proxies:
 - cipher: aes-256-gcm
-  name: 🇳🇱[www.v2nodes.com] ss-NL-1614...
+  name: shadowsocks-1958985778
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 151.241.19.36
+  server: 151.241.19.29
   type: ss
   udp: true
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🆔ar14n24b 🔒 VL-TCP- ❔ XX 145ms
+  port: 443
+  reality-opts:
+    public-key: nvdzu8ldQpQG4mvSQO9qOaePyHmaezdqB7VI80y4sFo
+    short-id: eda3fdbedf69a6a3
+  server: 144.31.130.140
+  servername: ae1.nfnpx.online
+  tls: true
+  type: vless
+  udp: true
+  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
 proxy-groups:
 - name: PROXY
   proxies:
-  - 🇳🇱[www.v2nodes.com] ss-NL-1614...
+  - shadowsocks-1958985778
+  - 🆔ar14n24b 🔒 VL-TCP- ❔ XX 145ms
   type: select
 rules:
 - MATCH,PROXY

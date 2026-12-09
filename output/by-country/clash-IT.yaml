@@ -4,32 +4,30 @@ mode: rule
 port: 7890
 proxies:
 - cipher: aes-256-gcm
-  name: shadowsocks-1875022929
+  name: 🆔soskeynet 🔒 SS-TCP-TLS 🇮🇹 IT 136ms
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 202.50.253.90
+  server: 202.50.253.72
   type: ss
   udp: true
-- cipher: aes-256-gcm
-  name: shadowsocks-1827147481
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 185.164.175.81
-  type: ss
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 🏳️ ShatakVPN 922845
+  port: 443
+  reality-opts:
+    public-key: zmo2VkZkfjh2kWjaRghXUs39ImQo87LmPhjvzbX3yB4
+    short-id: 1e9a49dd374c1191
+  server: 82.118.16.189
+  servername: www.cloudflare.com
+  tls: true
+  type: vless
   udp: true
-- cipher: aes-256-gcm
-  name: 🏳️ ShatakVPN 176363
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 185.164.175.81
-  type: ss
-  udp: true
+  uuid: 29f178f7-f96f-46ba-8fc0-bbcd690ba788
 proxy-groups:
 - name: PROXY
   proxies:
-  - shadowsocks-1875022929
-  - shadowsocks-1827147481
-  - 🏳️ ShatakVPN 176363
+  - 🆔soskeynet 🔒 SS-TCP-TLS 🇮🇹 IT 136ms
+  - 🏳️ ShatakVPN 922845
   type: select
 rules:
 - MATCH,PROXY
