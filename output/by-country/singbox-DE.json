@@ -3,11 +3,123 @@
   "outbounds": [
     {
       "type": "shadowsocks",
-      "tag": "🇳🇱[www.v2nodes.com] ss-NL-1618...",
-      "server": "156.67.120.205",
-      "server_port": 51628,
+      "tag": "shadowsocks-2134499195",
+      "server": "13.38.64.168",
+      "server_port": 443,
+      "method": "2022-blake3-chacha20-poly1305",
+      "password": "+Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg="
+    },
+    {
+      "type": "vless",
+      "tag": "vless-2129089909",
+      "server": "n-eu-kdcs.cedarloopsync.com",
+      "server_port": 3444,
+      "uuid": "ec55cce3-9349-42a5-a90e-75755f636a4a",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cdn.jsdelivr.net",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "-pP_Mp8kCBEGi61JzGMBpoibEHT8DM2OdYfduztguRc",
+          "short_id": "ee51be1a0a1a8ca7"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🆔ar14n24b 🔒 VL-TCP- ❔ XX 288ms",
+      "server": "mcde.67resserv67.info",
+      "server_port": 443,
+      "uuid": "5cc1ab60-c507-4dc8-ab31-83b5c2ee5a92",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "mcde.67resserv67.info",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "4hvjCaGIMlFeWxMYoAWTNHQOaZkGvGQREOjB3Unn7iE",
+          "short_id": "29455a3a790acbd0"
+        }
+      }
+    },
+    {
+      "type": "trojan",
+      "tag": "🆔v2ray1_ng 🔒 TR-TCP-N/A ❔ XX 77ms",
+      "server": "sclass-c2.catcat321.com",
+      "server_port": 20003,
+      "password": "ca71cf46-cebd-42f1-8c1f-42f60dac6246",
+      "tls": {
+        "enabled": true,
+        "server_name": "hk.catxstar.com"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🔒 VL-TCP-TLS 🇫🇮 FI-46.62.152.237 8009",
+      "server": "46.62.152.237",
+      "server_port": 8009,
+      "uuid": "d5d738da-85e7-5ed0-fad0-491488c77ccf",
+      "tls": {
+        "enabled": true,
+        "server_name": "hy.cksurge.ir",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "edge"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🏳️ ShatakVPN 443834",
+      "server": "46.62.152.237",
+      "server_port": 8009,
+      "uuid": "d5d738da-85e7-5ed0-fad0-491488c77ccf",
+      "tls": {
+        "enabled": true,
+        "server_name": "hy.cksurge.ir",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "shadowsocks-2072423681",
+      "server": "136.176.66.193",
+      "server_port": 443,
       "method": "chacha20-ietf-poly1305",
-      "password": "29ZZXVa34x7sC48w9FKQ54UKHiJJGTVgKFppBRgviLrVCAYVVyKZdD3obbpjCyk31V5b2G2d7xzqmaPBFdcheCVB9UQ4ZghF"
+      "password": "SWBJ2eOCrLJkAAA"
+    },
+    {
+      "type": "vless",
+      "tag": "vless-2129219461",
+      "server": "179.254.148.55",
+      "server_port": 443,
+      "uuid": "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "ger4.nfnpx.online",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4",
+          "short_id": "c47eebaddf019503"
+        }
+      }
     },
     {
       "type": "direct",
