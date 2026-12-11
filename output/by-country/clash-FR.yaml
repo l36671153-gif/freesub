@@ -3,37 +3,31 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🏳️ ShatakVPN 483458
-  port: 23576
-  reality-opts:
-    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
-    short-id: '01'
-  server: 62.210.91.10
-  servername: fuck.rkn
+- alterId: 0
+  cipher: auto
+  name: 🏳️ ShatakVPN 119905
+  port: 1270
+  server: 23.162.152.127
+  servername: xmfhlpy.com
   tls: true
-  type: vless
+  type: vmess
   udp: true
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 🆔v2ray1_ng 🔒 VL-TCP- ❔ XX 88ms
-  port: 23576
-  reality-opts:
-    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
-    short-id: '01'
-  server: 62.210.91.10
-  servername: fuck.rkn
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: vmess-1998630273
+  port: 1270
+  server: 46.105.222.157
+  servername: xmfhlpy.com
   tls: true
-  type: vless
+  type: vmess
   udp: true
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 proxy-groups:
 - name: PROXY
   proxies:
-  - 🏳️ ShatakVPN 483458
-  - 🆔v2ray1_ng 🔒 VL-TCP- ❔ XX 88ms
+  - 🏳️ ShatakVPN 119905
+  - vmess-1998630273
   type: select
 rules:
 - MATCH,PROXY

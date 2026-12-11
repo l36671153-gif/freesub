@@ -3,47 +3,7 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
-- cipher: 2022-blake3-chacha20-poly1305
-  name: shadowsocks-2134499195
-  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
-  port: 443
-  server: 13.38.64.168
-  type: ss
-  udp: true
 - client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: vless-2129089909
-  port: 3444
-  reality-opts:
-    public-key: -pP_Mp8kCBEGi61JzGMBpoibEHT8DM2OdYfduztguRc
-    short-id: ee51be1a0a1a8ca7
-  server: n-eu-kdcs.cedarloopsync.com
-  servername: cdn.jsdelivr.net
-  tls: true
-  type: vless
-  udp: true
-  uuid: ec55cce3-9349-42a5-a90e-75755f636a4a
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 🆔ar14n24b 🔒 VL-TCP- ❔ XX 288ms
-  port: 443
-  reality-opts:
-    public-key: 4hvjCaGIMlFeWxMYoAWTNHQOaZkGvGQREOjB3Unn7iE
-    short-id: 29455a3a790acbd0
-  server: mcde.67resserv67.info
-  servername: mcde.67resserv67.info
-  tls: true
-  type: vless
-  udp: true
-  uuid: 5cc1ab60-c507-4dc8-ab31-83b5c2ee5a92
-- name: 🆔v2ray1_ng 🔒 TR-TCP-N/A ❔ XX 77ms
-  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
-  port: 20003
-  server: sclass-c2.catcat321.com
-  sni: hk.catxstar.com
-  type: trojan
-  udp: true
-- client-fingerprint: edge
   name: 🔒 VL-TCP-TLS 🇫🇮 FI-46.62.152.237 8009
   port: 8009
   server: 46.62.152.237
@@ -53,24 +13,31 @@ proxies:
   udp: true
   uuid: d5d738da-85e7-5ed0-fad0-491488c77ccf
 - client-fingerprint: chrome
-  name: 🏳️ ShatakVPN 443834
-  port: 8009
-  server: 46.62.152.237
-  servername: hy.cksurge.ir
+  flow: xtls-rprx-vision
+  name: 🆔v2ray1_ng 🔒 VL-TCP-N/A ❔ XX 152ms
+  port: 8080
+  server: 2.31.216.133
+  servername: direct.tkteam-shop.com
   tls: true
   type: vless
   udp: true
-  uuid: d5d738da-85e7-5ed0-fad0-491488c77ccf
-- cipher: chacha20-ietf-poly1305
-  name: shadowsocks-2072423681
-  password: SWBJ2eOCrLJkAAA
-  port: 443
-  server: 136.176.66.193
-  type: ss
-  udp: true
+  uuid: d10ea503-b527-4b00-8636-bdf5d44845af
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: vless-2129219461
+  name: vless-1855707064
+  port: 443
+  reality-opts:
+    public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
+    short-id: c39cc7310a
+  server: 82.39.171.12
+  servername: yahoo.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: vless-2128478811
   port: 443
   reality-opts:
     public-key: LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4
@@ -81,17 +48,78 @@ proxies:
   type: vless
   udp: true
   uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: vless-1896118862
+  port: 443
+  reality-opts:
+    public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
+    short-id: c39cc7310a
+  server: 82.39.171.12
+  servername: yahoo.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
+- name: 🔒 HYSTERIA-UDP 🇩🇪 DE-45.139.196.56 443
+  password: 409d337a-0b96-44a4-a034-ff0febbbd2a5
+  port: 443
+  server: 45.139.196.56
+  skip-cert-verify: false
+  sni: edge1.oneokser.com
+  type: hysteria2
+- name: hysteria2-2127632622
+  password: 409d337a-0b96-44a4-a034-ff0febbbd2a5
+  port: 443
+  server: 45.139.196.59
+  skip-cert-verify: false
+  sni: proxy.oneokser.com
+  type: hysteria2
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: vless-2135960414
+  port: 8080
+  server: 2.31.216.133
+  servername: direct.tkteam-shop.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: d10ea503-b527-4b00-8636-bdf5d44845af
+- client-fingerprint: chrome
+  name: vless-2138169630
+  port: 8009
+  server: leviko-fi8504.shopingggg.ir
+  servername: hy.cksurge.ir
+  tls: true
+  type: vless
+  udp: true
+  uuid: d5d738da-85e7-5ed0-fad0-491488c77ccf
+- client-fingerprint: qq
+  flow: xtls-rprx-vision
+  name: vless-2141129477
+  port: 2083
+  reality-opts:
+    public-key: 7hRu7YMiWOLpuGFZlfvkxHzjYWlykKdlWeW6R3fo8RY
+    short-id: e17a4b39c5853660
+  server: dr.lezzatflow.ir
+  servername: tgju.org
+  tls: true
+  type: vless
+  udp: true
+  uuid: d10ea503-b527-4b00-8636-bdf5d44845af
 proxy-groups:
 - name: PROXY
   proxies:
-  - shadowsocks-2134499195
-  - vless-2129089909
-  - 🆔ar14n24b 🔒 VL-TCP- ❔ XX 288ms
-  - 🆔v2ray1_ng 🔒 TR-TCP-N/A ❔ XX 77ms
   - 🔒 VL-TCP-TLS 🇫🇮 FI-46.62.152.237 8009
-  - 🏳️ ShatakVPN 443834
-  - shadowsocks-2072423681
-  - vless-2129219461
+  - 🆔v2ray1_ng 🔒 VL-TCP-N/A ❔ XX 152ms
+  - vless-1855707064
+  - vless-2128478811
+  - vless-1896118862
+  - 🔒 HYSTERIA-UDP 🇩🇪 DE-45.139.196.56 443
+  - hysteria2-2127632622
+  - vless-2135960414
+  - vless-2138169630
+  - vless-2141129477
   type: select
 rules:
 - MATCH,PROXY

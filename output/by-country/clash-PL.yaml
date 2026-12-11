@@ -1,0 +1,33 @@
+allow-lan: false
+log-level: info
+mode: rule
+port: 7890
+proxies:
+- client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: grpc
+  name: 🆔ar14n24b 🔒 VL-GRPC-N/A ❔ XX 178ms
+  network: grpc
+  port: 15297
+  server: 87.242.127.127
+  servername: it.amplik.net
+  tls: true
+  type: vless
+  udp: true
+  uuid: 5b1501f6-e7a5-4a36-b9bc-ee7c883d5c84
+- name: trojan-2139457979
+  password: 2wVh7zEyoTHQ6VXyzWq_2spKGsGaXhKh
+  port: 443
+  server: 151.115.101.137
+  sni: static.24ip.me
+  type: trojan
+  udp: true
+proxy-groups:
+- name: PROXY
+  proxies:
+  - 🆔ar14n24b 🔒 VL-GRPC-N/A ❔ XX 178ms
+  - trojan-2139457979
+  type: select
+rules:
+- MATCH,PROXY
+socks-port: 7891

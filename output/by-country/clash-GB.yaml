@@ -3,18 +3,13 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
-- client-fingerprint: chrome
-  name: vless-2109456122
-  port: 2053
-  reality-opts:
-    public-key: OZR8SI6JUFl7nNcJHJb9gMFs_l9so3FRoYVHGNE9MFA
-    short-id: c36042c276917a43
-  server: 51.89.194.151
-  servername: www.apple.com
-  tls: true
-  type: vless
+- cipher: aes-128-gcm
+  name: 🏳️ ShatakVPN 324043
+  password: shadowsocks
+  port: 443
+  server: 141.98.101.182
+  type: ss
   udp: true
-  uuid: 7a321450-69a3-4fe5-b347-ad2169e5d284
 - client-fingerprint: ios
   name: vless-2078101869
   port: 2053
@@ -27,11 +22,18 @@ proxies:
   type: vless
   udp: true
   uuid: e7109e79-7211-445a-a8e5-8a2c914bee9c
+- name: vless-2103630533
+  port: 4443
+  server: 57.129.131.200
+  type: vless
+  udp: true
+  uuid: d300b913-0df9-47f9-a3eb-fec6bb879872
 proxy-groups:
 - name: PROXY
   proxies:
-  - vless-2109456122
+  - 🏳️ ShatakVPN 324043
   - vless-2078101869
+  - vless-2103630533
   type: select
 rules:
 - MATCH,PROXY
