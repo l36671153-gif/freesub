@@ -4,36 +4,29 @@ mode: rule
 port: 7890
 proxies:
 - cipher: aes-128-gcm
-  name: 🏳️ ShatakVPN 324043
+  name: 🏳️ ShatakVPN 350993
   password: shadowsocks
   port: 443
   server: 141.98.101.182
   type: ss
   udp: true
-- client-fingerprint: ios
-  name: vless-2078101869
-  port: 2053
-  reality-opts:
-    public-key: zitRNbwTR9MOToLwIhWjBsSfPD1h4ZJqOXLaLq_anGE
-    short-id: 1ae3e2a180b2e0f8
-  server: 46.250.250.149
-  servername: www.cloudflare.com
+- client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: vosk-grpc
+  name: 🆔ar14n24b 🔒 VL-GRPC-N/A ❔ XX 116ms
+  network: grpc
+  port: 20115
+  server: 82.26.79.192
+  servername: multilocation.voskvpn.ru
   tls: true
   type: vless
   udp: true
-  uuid: e7109e79-7211-445a-a8e5-8a2c914bee9c
-- name: vless-2103630533
-  port: 4443
-  server: 57.129.131.200
-  type: vless
-  udp: true
-  uuid: d300b913-0df9-47f9-a3eb-fec6bb879872
+  uuid: 92af69e0-1739-4149-a175-727276186064
 proxy-groups:
 - name: PROXY
   proxies:
-  - 🏳️ ShatakVPN 324043
-  - vless-2078101869
-  - vless-2103630533
+  - 🏳️ ShatakVPN 350993
+  - 🆔ar14n24b 🔒 VL-GRPC-N/A ❔ XX 116ms
   type: select
 rules:
 - MATCH,PROXY

@@ -3,18 +3,23 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
-- client-fingerprint: chrome
-  name: 🔒 VL-TCP-TLS 🇫🇮 FI-46.62.152.237 8009
-  port: 8009
-  server: 46.62.152.237
-  servername: hy.cksurge.ir
+- client-fingerprint: firefox
+  name: 🆔anty_filter 🔒 VL-WS-N/A ❔ XX 121ms
+  network: ws
+  port: 2096
+  server: 191.217.215.228
+  servername: st3b6e5.rumedia-cdn.com
   tls: true
   type: vless
   udp: true
-  uuid: d5d738da-85e7-5ed0-fad0-491488c77ccf
+  uuid: fbe22815-0718-4eae-816f-e91c67d15b54
+  ws-opts:
+    headers:
+      Host: st3b6e5.rumedia-cdn.com
+    path: /cdn/v3/live
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 🆔v2ray1_ng 🔒 VL-TCP-N/A ❔ XX 152ms
+  name: 🆔lrnbymaa 🔒 VL-TCP-N/A ❔ XX 118ms
   port: 8080
   server: 2.31.216.133
   servername: direct.tkteam-shop.com
@@ -22,104 +27,76 @@ proxies:
   type: vless
   udp: true
   uuid: d10ea503-b527-4b00-8636-bdf5d44845af
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: vless-1855707064
-  port: 443
-  reality-opts:
-    public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
-    short-id: c39cc7310a
-  server: 82.39.171.12
-  servername: yahoo.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: vless-2128478811
-  port: 443
-  reality-opts:
-    public-key: LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4
-    short-id: c47eebaddf019503
-  server: 179.254.148.55
-  servername: ger4.nfnpx.online
-  tls: true
-  type: vless
-  udp: true
-  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: vless-1896118862
-  port: 443
-  reality-opts:
-    public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
-    short-id: c39cc7310a
-  server: 82.39.171.12
-  servername: yahoo.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
-- name: 🔒 HYSTERIA-UDP 🇩🇪 DE-45.139.196.56 443
-  password: 409d337a-0b96-44a4-a034-ff0febbbd2a5
-  port: 443
-  server: 45.139.196.56
-  skip-cert-verify: false
-  sni: edge1.oneokser.com
-  type: hysteria2
-- name: hysteria2-2127632622
-  password: 409d337a-0b96-44a4-a034-ff0febbbd2a5
-  port: 443
-  server: 45.139.196.59
-  skip-cert-verify: false
-  sni: proxy.oneokser.com
-  type: hysteria2
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: vless-2135960414
-  port: 8080
-  server: 2.31.216.133
-  servername: direct.tkteam-shop.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: d10ea503-b527-4b00-8636-bdf5d44845af
-- client-fingerprint: chrome
-  name: vless-2138169630
-  port: 8009
-  server: leviko-fi8504.shopingggg.ir
-  servername: hy.cksurge.ir
-  tls: true
-  type: vless
-  udp: true
-  uuid: d5d738da-85e7-5ed0-fad0-491488c77ccf
-- client-fingerprint: qq
-  flow: xtls-rprx-vision
-  name: vless-2141129477
+- client-fingerprint: edge
+  name: vless-2149355362
+  network: ws
   port: 2083
-  reality-opts:
-    public-key: 7hRu7YMiWOLpuGFZlfvkxHzjYWlykKdlWeW6R3fo8RY
-    short-id: e17a4b39c5853660
-  server: dr.lezzatflow.ir
-  servername: tgju.org
+  server: 188.114.99.137
+  servername: site.check-looks.space
   tls: true
   type: vless
   udp: true
-  uuid: d10ea503-b527-4b00-8636-bdf5d44845af
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  ws-opts:
+    headers:
+      Host: site.check-looks.space
+    path: /
+- name: vless-2094875787
+  port: 49313
+  server: 159.195.207.238
+  type: vless
+  udp: true
+  uuid: 855c7aaa-e7d6-463e-971e-d36032744428
+- client-fingerprint: ios
+  flow: xtls-rprx-vision
+  name: vless-1916679472
+  port: 443
+  reality-opts:
+    public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
+    short-id: c39cc7310a
+  server: 82.39.171.12
+  servername: yahoo.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
+- client-fingerprint: chrome
+  name: 🔒 VL-WS-TLS 🇳🇱 NL-45.131.4.255 2083
+  network: ws
+  port: 2083
+  server: 45.131.4.255
+  servername: site.check-looks.space
+  tls: true
+  type: vless
+  udp: true
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  ws-opts:
+    headers:
+      Host: site.check-looks.space
+    path: /
+- client-fingerprint: safari
+  name: vless-2077968388
+  network: ws
+  port: 2096
+  server: 191.217.215.228
+  servername: st3b6e5.rumedia-cdn.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: fbe22815-0718-4eae-816f-e91c67d15b54
+  ws-opts:
+    headers: {}
+    path: /cdn/v3/live
 proxy-groups:
 - name: PROXY
   proxies:
-  - 🔒 VL-TCP-TLS 🇫🇮 FI-46.62.152.237 8009
-  - 🆔v2ray1_ng 🔒 VL-TCP-N/A ❔ XX 152ms
-  - vless-1855707064
-  - vless-2128478811
-  - vless-1896118862
-  - 🔒 HYSTERIA-UDP 🇩🇪 DE-45.139.196.56 443
-  - hysteria2-2127632622
-  - vless-2135960414
-  - vless-2138169630
-  - vless-2141129477
+  - 🆔anty_filter 🔒 VL-WS-N/A ❔ XX 121ms
+  - 🆔lrnbymaa 🔒 VL-TCP-N/A ❔ XX 118ms
+  - vless-2149355362
+  - vless-2094875787
+  - vless-1916679472
+  - 🔒 VL-WS-TLS 🇳🇱 NL-45.131.4.255 2083
+  - vless-2077968388
   type: select
 rules:
 - MATCH,PROXY

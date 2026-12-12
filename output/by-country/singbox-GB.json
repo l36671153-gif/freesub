@@ -3,7 +3,7 @@
   "outbounds": [
     {
       "type": "shadowsocks",
-      "tag": "🏳️ ShatakVPN 324043",
+      "tag": "🏳️ ShatakVPN 350993",
       "server": "141.98.101.182",
       "server_port": 443,
       "method": "aes-128-gcm",
@@ -11,30 +11,22 @@
     },
     {
       "type": "vless",
-      "tag": "vless-2078101869",
-      "server": "46.250.250.149",
-      "server_port": 2053,
-      "uuid": "e7109e79-7211-445a-a8e5-8a2c914bee9c",
+      "tag": "🆔ar14n24b 🔒 VL-GRPC-N/A ❔ XX 116ms",
+      "server": "82.26.79.192",
+      "server_port": 20115,
+      "uuid": "92af69e0-1739-4149-a175-727276186064",
       "tls": {
         "enabled": true,
-        "server_name": "www.cloudflare.com",
+        "server_name": "multilocation.voskvpn.ru",
         "utls": {
           "enabled": true,
-          "fingerprint": "ios"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "zitRNbwTR9MOToLwIhWjBsSfPD1h4ZJqOXLaLq_anGE",
-          "short_id": "1ae3e2a180b2e0f8"
+          "fingerprint": "firefox"
         }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "vosk-grpc"
       }
-    },
-    {
-      "type": "vless",
-      "tag": "vless-2103630533",
-      "server": "57.129.131.200",
-      "server_port": 4443,
-      "uuid": "d300b913-0df9-47f9-a3eb-fec6bb879872"
     },
     {
       "type": "direct",

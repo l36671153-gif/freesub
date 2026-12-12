@@ -3,26 +3,11 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
-- client-fingerprint: chrome
-  grpc-opts:
-    grpc-service-name: sync.v1.RelayService
-  name: 🏳️ ShatakVPN 189602
-  network: grpc
-  port: 443
-  reality-opts:
-    public-key: YbYk6IadxlJdeIXtZdTiMYqy1rSXUpUYcKzZJKzVjRg
-    short-id: 1ffa7edc68cbee82
-  server: 88.216.130.35
-  servername: store.shiftsforge.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 8b557c27-da14-4947-92d5-bbb75283c1b4
 - alterId: 0
   cipher: auto
-  name: vmess-2069756930
+  name: 🆔surfboardv2ray 🔒 VM-TCP-TLS ❔ XX 135ms
   port: 1270
-  server: 138.199.55.230
+  server: 62.93.166.184
   servername: xmfhlpy.com
   tls: true
   type: vmess
@@ -31,8 +16,7 @@ proxies:
 proxy-groups:
 - name: PROXY
   proxies:
-  - 🏳️ ShatakVPN 189602
-  - vmess-2069756930
+  - 🆔surfboardv2ray 🔒 VM-TCP-TLS ❔ XX 135ms
   type: select
 rules:
 - MATCH,PROXY
