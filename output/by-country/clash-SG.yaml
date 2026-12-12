@@ -3,22 +3,66 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
-- client-fingerprint: firefox
+- client-fingerprint: random
   flow: xtls-rprx-vision
-  name: vless-2149356368
+  name: vless-2132355361
   port: 443
   reality-opts:
-    public-key: Htx9Re2gBblCZqaCrR1JRhoF8Rrb65Sr55mv1tvtLk8
-    short-id: 9e55e3e90b846539
-  server: 38.180.107.86
-  servername: sg1.nfnpx.online
+    public-key: 2dvgcrQcd_fUuwvazFFZDi-MfTApR90cxoWlNooJl3I
+    short-id: e148f71a25c7f167
+  server: 66.90.116.78
+  servername: www.apple.com
   tls: true
   type: vless
   udp: true
-  uuid: 2c503dae-01ce-48f3-9cca-2bfd360d0e5a
-- client-fingerprint: random
+  uuid: 29fa207c-e157-4aac-b0fb-1eda28031788
+- alterId: 0
+  cipher: auto
+  name: vmess-2051806150
+  port: 18000
+  server: 149.88.23.207
+  type: vmess
+  udp: true
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+- alterId: 0
+  cipher: auto
+  name: vmess-2078106121
+  port: 18000
+  server: 149.88.23.207
+  type: vmess
+  udp: true
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+- client-fingerprint: safari
   flow: xtls-rprx-vision
-  name: 🏳️ ShatakVPN 919878
+  name: vless-2130064230
+  port: 443
+  reality-opts:
+    public-key: ttU-Vneu-8G5Msy0QXGSfzwRILjC-bdAKAzkqZQjZVM
+    short-id: f85930b7b7fd1b57
+  server: 163.128.98.245
+  servername: www.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 999ccd5a-7f5d-4cd2-8686-176bb0dc507b
+- alterId: 0
+  cipher: auto
+  name: vmess-1828150763
+  port: 18000
+  server: 149.88.23.207
+  type: vmess
+  udp: true
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+- name: hysteria2-1854030130
+  password: f87376e17da040ed04c9665ce8972930
+  port: 50160
+  server: 138.2.73.238
+  skip-cert-verify: true
+  sni: 'off'
+  type: hysteria2
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: vless-2100110731
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
@@ -32,8 +76,13 @@ proxies:
 proxy-groups:
 - name: PROXY
   proxies:
-  - vless-2149356368
-  - 🏳️ ShatakVPN 919878
+  - vless-2132355361
+  - vmess-2051806150
+  - vmess-2078106121
+  - vless-2130064230
+  - vmess-1828150763
+  - hysteria2-1854030130
+  - vless-2100110731
   type: select
 rules:
 - MATCH,PROXY

@@ -2,31 +2,59 @@
   "version": 1,
   "outbounds": [
     {
+      "type": "hysteria2",
+      "tag": "🏳️ ShatakVPN 689706",
+      "server": "128.254.186.146",
+      "server_port": 13337,
+      "password": "900c8c92-1979-4c7c-8f2f-63e87d53d8fe",
+      "tls": {
+        "enabled": true,
+        "server_name": "off",
+        "insecure": true
+      }
+    },
+    {
       "type": "shadowsocks",
-      "tag": "🏳️ ShatakVPN 350993",
-      "server": "141.98.101.182",
+      "tag": "🏳️ ShatakVPN 253934",
+      "server": "66.163.117.245",
       "server_port": 443,
-      "method": "aes-128-gcm",
-      "password": "shadowsocks"
+      "method": "chacha20-ietf-poly1305",
+      "password": "n87cM0Lv7Y3T"
     },
     {
       "type": "vless",
-      "tag": "🆔ar14n24b 🔒 VL-GRPC-N/A ❔ XX 116ms",
-      "server": "82.26.79.192",
-      "server_port": 20115,
-      "uuid": "92af69e0-1739-4149-a175-727276186064",
+      "tag": "vless-2111471739",
+      "server": "57.129.131.200",
+      "server_port": 4443,
+      "uuid": "d300b913-0df9-47f9-a3eb-fec6bb879872"
+    },
+    {
+      "type": "vless",
+      "tag": "vless-2060950067",
+      "server": "46.250.240.80",
+      "server_port": 2053,
+      "uuid": "f7fa5a16-1279-46ba-ac18-001b41884080",
       "tls": {
         "enabled": true,
-        "server_name": "multilocation.voskvpn.ru",
+        "server_name": "www.cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "nrG0dLD2wazG9wHwqCDb7sF6UNRophzBmCX3hDxuqAE",
+          "short_id": "3611e663b53177f2"
         }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "vosk-grpc"
       }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🆔ar14n24b 🔒 SS-TCP-TLS ❔ XX 112ms",
+      "server": "38.114.120.221",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "type": "direct",

@@ -1,0 +1,26 @@
+allow-lan: false
+log-level: info
+mode: rule
+port: 7890
+proxies:
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: vless-2149465255
+  port: 25330
+  reality-opts:
+    public-key: -F6NAsel9IcUOersJdLwRnQ8C-nQaae9lsFofHkfOE8
+    short-id: d5ecb7f638c7d229
+  server: 35752dr.es1.hopnode.icu
+  servername: 35752dr.es1.hopnode.icu
+  tls: true
+  type: vless
+  udp: true
+  uuid: 53a44f0c-a480-4042-802c-92e796ed77c9
+proxy-groups:
+- name: PROXY
+  proxies:
+  - vless-2149465255
+  type: select
+rules:
+- MATCH,PROXY
+socks-port: 7891

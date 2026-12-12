@@ -5,21 +5,21 @@ port: 7890
 proxies:
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: vless-2125351263
+  name: vless-2150583103
   port: 443
   reality-opts:
-    public-key: vKicZlVpd7651wM2KZDhGiltH0Hip9US32q83VQYMiA
-    short-id: c8ac2d3510a3907b
-  server: 170.168.43.28
-  servername: betmenvpn.store
+    public-key: vihCsS0IvXMalJr3bUn2f85Y598_IVXfYSV7OFG6Pz0
+    short-id: 2d68a3ea032368b8
+  server: 45.15.165.61
+  servername: fi.nepulsed.org
   tls: true
   type: vless
   udp: true
-  uuid: cc84e386-b814-4cc8-bef1-a0732da9a6b3
+  uuid: fab71197-5598-4a76-bbae-2fa987aee399
 proxy-groups:
 - name: PROXY
   proxies:
-  - vless-2125351263
+  - vless-2150583103
   type: select
 rules:
 - MATCH,PROXY

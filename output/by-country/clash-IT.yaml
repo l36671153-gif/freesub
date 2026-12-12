@@ -4,6 +4,20 @@ mode: rule
 port: 7890
 proxies:
 - cipher: aes-256-gcm
+  name: shadowsocks-2149358454
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: leviko-it5253.shopingggg.ir
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: shadowsocks-1875023007
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.45
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
   name: 🆔lrnbymaa 🔒 SS-TCP-TLS ❔ XX 130ms
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
@@ -11,17 +25,19 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: shadowsocks-1875023048
+  name: 🆔ar14n24b 🔒 SS-TCP-TLS ❔ XX 140ms
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 202.50.253.72
+  server: 202.50.253.45
   type: ss
   udp: true
 proxy-groups:
 - name: PROXY
   proxies:
+  - shadowsocks-2149358454
+  - shadowsocks-1875023007
   - 🆔lrnbymaa 🔒 SS-TCP-TLS ❔ XX 130ms
-  - shadowsocks-1875023048
+  - 🆔ar14n24b 🔒 SS-TCP-TLS ❔ XX 140ms
   type: select
 rules:
 - MATCH,PROXY
