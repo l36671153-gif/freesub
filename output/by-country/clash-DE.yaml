@@ -3,6 +3,26 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
+- cipher: 2022-blake3-chacha20-poly1305
+  name: shadowsocks-2152744308
+  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
+  port: 443
+  server: 54.194.37.36
+  type: ss
+  udp: true
+- client-fingerprint: firefox
+  name: 🔒 VL-WS-TLS 🇩🇪 DE-191.217.215.228 2096
+  network: ws
+  port: 2096
+  server: 191.217.215.228
+  servername: st3b6e5.rumedia-cdn.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: fbe22815-0718-4eae-816f-e91c67d15b54
+  ws-opts:
+    headers: {}
+    path: /cdn/v3/live
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: vless-1829908775
@@ -16,33 +36,76 @@ proxies:
   type: vless
   udp: true
   uuid: d65cc14c-f53f-4fe2-b262-97856601319c
-- cipher: aes-256-gcm
-  name: shadowsocks-1827147685
-  password: Y6R9pAtvxxzmGC
-  port: 5000
-  server: 213.202.208.199
-  type: ss
-  udp: true
-- client-fingerprint: edge
-  name: 🔒 VL-WS-TLS 🏴‍☠️ NA-188.114.99.137 2083
-  network: ws
-  port: 2083
-  server: 188.114.99.137
-  servername: site.check-looks.space
+- client-fingerprint: chrome
+  name: vless-2074356045
+  port: 443
+  reality-opts:
+    public-key: jfPQXsfvAIZNCDFvW_W3n3Akt6HJv1GD6XaWSApmPGk
+    short-id: 3d6eb45b18abfd6a
+  server: 83.243.86.189
+  servername: www.tradingview.com
   tls: true
   type: vless
   udp: true
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  uuid: cd78f948-69a7-43e6-b1b3-fa09eba50d5d
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: vless-2156481746
+  port: 443
+  reality-opts:
+    public-key: z2iQILvRZy1tKmZcpgxDIl8re0M6NikdeJxyGEdUTAU
+    short-id: e868a1491c7bbafe
+  server: 151.241.173.174
+  servername: www.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 188d6799-e350-489d-929a-9a598fdf187f
+- cipher: aes-256-gcm
+  name: 🏳️ ShatakVPN 217855
+  password: itzvpn@321
+  port: 8388
+  server: 145.79.177.201
+  type: ss
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: 🏳️ ShatakVPN 539342
+  network: ws
+  port: 7777
+  server: 62.60.217.179
+  type: vmess
+  udp: true
+  uuid: 27848739-7e62-4138-9fd3-938a63964b6b
   ws-opts:
-    headers:
-      Host: site.check-looks.space
-    path: /
+    headers: {}
+    path: /Q61sS17DDeoyPIpT8hezRjnHxXeQobbfiuuolOY
+- cipher: 2022-blake3-chacha20-poly1305
+  name: shadowsocks-2156777353
+  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
+  port: 443
+  server: 18.170.74.192
+  type: ss
+  udp: true
+- name: 🏳️ ShatakVPN 804437
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  port: 20003
+  server: 157.254.38.210
+  sni: hk.catxstar.com
+  type: trojan
+  udp: true
 proxy-groups:
 - name: PROXY
   proxies:
+  - shadowsocks-2152744308
+  - 🔒 VL-WS-TLS 🇩🇪 DE-191.217.215.228 2096
   - vless-1829908775
-  - shadowsocks-1827147685
-  - 🔒 VL-WS-TLS 🏴‍☠️ NA-188.114.99.137 2083
+  - vless-2074356045
+  - vless-2156481746
+  - 🏳️ ShatakVPN 217855
+  - 🏳️ ShatakVPN 539342
+  - shadowsocks-2156777353
+  - 🏳️ ShatakVPN 804437
   type: select
 rules:
 - MATCH,PROXY

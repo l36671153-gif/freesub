@@ -3,6 +3,16 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
+- client-fingerprint: edge
+  flow: xtls-rprx-vision-udp443
+  name: 🔒 VL-TCP-TLS 🇰🇿 KZ-196.198.111.198 8443
+  port: 8443
+  server: 196.198.111.198
+  servername: 6b128932-v4.cervantes.org.uk
+  tls: true
+  type: vless
+  udp: true
+  uuid: adef9c8a-7d40-45c6-86a5-83aa26990e25
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: 🔒 VL-TCP-TLS 🇰🇿 KZ-196.198.111.205 8443
@@ -13,10 +23,22 @@ proxies:
   type: vless
   udp: true
   uuid: adef9c8a-7d40-45c6-86a5-83aa26990e25
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: vless-2150685371
+  port: 8443
+  server: 196.198.111.206
+  servername: 6b128932-v4.cervantes.org.uk
+  tls: true
+  type: vless
+  udp: true
+  uuid: adef9c8a-7d40-45c6-86a5-83aa26990e25
 proxy-groups:
 - name: PROXY
   proxies:
+  - 🔒 VL-TCP-TLS 🇰🇿 KZ-196.198.111.198 8443
   - 🔒 VL-TCP-TLS 🇰🇿 KZ-196.198.111.205 8443
+  - vless-2150685371
   type: select
 rules:
 - MATCH,PROXY

@@ -4,40 +4,32 @@ mode: rule
 port: 7890
 proxies:
 - cipher: aes-256-gcm
-  name: shadowsocks-2149358454
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: leviko-it5253.shopingggg.ir
+  name: 🇮🇹[www.v2nodes.com] ss-IT-1623...
+  password: itzvpn@321
+  port: 8388
+  server: 57.131.27.21
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: shadowsocks-1875023007
+  name: '🇮🇹 意大利 | ITA #7'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 202.50.253.45
+  server: 202.50.253.72
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 🆔lrnbymaa 🔒 SS-TCP-TLS ❔ XX 130ms
+  name: 🇮🇹 意大利 | ITA
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 202.50.253.54
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🆔ar14n24b 🔒 SS-TCP-TLS ❔ XX 140ms
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.45
+  server: 202.50.253.81
   type: ss
   udp: true
 proxy-groups:
 - name: PROXY
   proxies:
-  - shadowsocks-2149358454
-  - shadowsocks-1875023007
-  - 🆔lrnbymaa 🔒 SS-TCP-TLS ❔ XX 130ms
-  - 🆔ar14n24b 🔒 SS-TCP-TLS ❔ XX 140ms
+  - 🇮🇹[www.v2nodes.com] ss-IT-1623...
+  - '🇮🇹 意大利 | ITA #7'
+  - 🇮🇹 意大利 | ITA
   type: select
 rules:
 - MATCH,PROXY

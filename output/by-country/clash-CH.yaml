@@ -3,17 +3,36 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
-- name: hysteria2-1853331477
-  password: 84a506ca5aca505696a454d828420b3f
-  port: 50160
-  server: 140.238.213.114
-  skip-cert-verify: true
-  sni: 140.238.213.114
-  type: hysteria2
+- cipher: aes-256-gcm
+  name: 🏳️ ShatakVPN 676622
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 79.127.184.104
+  type: ss
+  udp: true
+- client-fingerprint: chrome
+  name: vless-2079818386
+  port: 2053
+  reality-opts:
+    public-key: Axg7f-wXfe0YQq6KnaJtVEdDzuJo5IMbFA_vIPi-XTU
+    short-id: e5bf7369f94cab43
+  server: 208.69.78.217
+  servername: www.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: d29d7c7e-3dc0-4f21-9861-501ffbf936ae
+- cipher: chacha20-ietf-poly1305
+  name: 🏳️ ShatakVPN 289447
+  password: ncIkubmoDGslAA
+  port: 443
+  server: 208.69.78.133
+  type: ss
+  udp: true
 - client-fingerprint: chrome
   grpc-opts:
     grpc-service-name: 138-124-86-230-sslip-io
-  name: vless-2092013899
+  name: vless-1966447596
   network: grpc
   port: 48115
   server: 138.124.86.230
@@ -22,19 +41,13 @@ proxies:
   type: vless
   udp: true
   uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
-- name: hysteria2-1828373530
-  password: 84a506ca5aca505696a454d828420b3f
-  port: 50160
-  server: 140.238.213.114
-  skip-cert-verify: true
-  sni: www.bing.com
-  type: hysteria2
 proxy-groups:
 - name: PROXY
   proxies:
-  - hysteria2-1853331477
-  - vless-2092013899
-  - hysteria2-1828373530
+  - 🏳️ ShatakVPN 676622
+  - vless-2079818386
+  - 🏳️ ShatakVPN 289447
+  - vless-1966447596
   type: select
 rules:
 - MATCH,PROXY
