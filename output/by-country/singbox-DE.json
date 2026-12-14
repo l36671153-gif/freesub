@@ -2,135 +2,107 @@
   "version": 1,
   "outbounds": [
     {
-      "type": "shadowsocks",
-      "tag": "shadowsocks-2152744308",
-      "server": "54.194.37.36",
-      "server_port": 443,
-      "method": "2022-blake3-chacha20-poly1305",
-      "password": "0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE="
-    },
-    {
       "type": "vless",
-      "tag": "🔒 VL-WS-TLS 🇩🇪 DE-191.217.215.228 2096",
-      "server": "191.217.215.228",
-      "server_port": 2096,
-      "uuid": "fbe22815-0718-4eae-816f-e91c67d15b54",
+      "tag": "vless-2161886225",
+      "server": "brookhaven.moltex.click",
+      "server_port": 443,
+      "uuid": "55d94e9d-f4d7-4aa7-a5c5-3119df1f5bf8",
       "tls": {
         "enabled": true,
-        "server_name": "st3b6e5.rumedia-cdn.com",
+        "server_name": "brookhaven.moltex.click",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
         }
       },
       "transport": {
-        "type": "ws",
-        "path": "/cdn/v3/live",
-        "headers": {}
+        "type": "grpc",
+        "service_name": "glush.wifi.v1"
       }
     },
     {
       "type": "vless",
-      "tag": "vless-1829908775",
-      "server": "82.39.171.12",
+      "tag": "vless-2151056814",
+      "server": "91.107.246.183",
       "server_port": 443,
-      "uuid": "d65cc14c-f53f-4fe2-b262-97856601319c",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "yahoo.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg",
-          "short_id": "c39cc7310a"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "vless-2074356045",
-      "server": "83.243.86.189",
-      "server_port": 443,
-      "uuid": "cd78f948-69a7-43e6-b1b3-fa09eba50d5d",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.tradingview.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "jfPQXsfvAIZNCDFvW_W3n3Akt6HJv1GD6XaWSApmPGk",
-          "short_id": "3d6eb45b18abfd6a"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "vless-2156481746",
-      "server": "151.241.173.174",
-      "server_port": 443,
-      "uuid": "188d6799-e350-489d-929a-9a598fdf187f",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.apple.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "z2iQILvRZy1tKmZcpgxDIl8re0M6NikdeJxyGEdUTAU",
-          "short_id": "e868a1491c7bbafe"
-        }
-      }
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🏳️ ShatakVPN 217855",
-      "server": "145.79.177.201",
-      "server_port": 8388,
-      "method": "aes-256-gcm",
-      "password": "itzvpn@321"
-    },
-    {
-      "type": "vmess",
-      "tag": "🏳️ ShatakVPN 539342",
-      "server": "62.60.217.179",
-      "server_port": 7777,
-      "uuid": "27848739-7e62-4138-9fd3-938a63964b6b",
-      "security": "auto",
-      "alter_id": 0,
+      "uuid": "05c1e0ae-20b2-497e-b3fb-4ec61d80c005",
       "transport": {
         "type": "ws",
-        "path": "/Q61sS17DDeoyPIpT8hezRjnHxXeQobbfiuuolOY",
+        "path": "/",
         "headers": {}
       }
     },
     {
       "type": "shadowsocks",
-      "tag": "shadowsocks-2156777353",
-      "server": "18.170.74.192",
-      "server_port": 443,
-      "method": "2022-blake3-chacha20-poly1305",
-      "password": "Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4="
+      "tag": "🇩🇪[www.v2nodes.com] ss-DE-1602...",
+      "server": "185.176.204.18",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "trojan",
-      "tag": "🏳️ ShatakVPN 804437",
-      "server": "157.254.38.210",
-      "server_port": 20003,
-      "password": "ca71cf46-cebd-42f1-8c1f-42f60dac6246",
+      "type": "hysteria2",
+      "tag": "@OutlineReleasedKey #6",
+      "server": "217.60.94.247",
+      "server_port": 443,
+      "password": "cf4bb54a-7b88-4edf-962b-8068c7ecfffa",
       "tls": {
         "enabled": true,
-        "server_name": "hk.catxstar.com"
+        "server_name": "dc1.evilnet.lat",
+        "insecure": false
       }
+    },
+    {
+      "type": "vless",
+      "tag": "vless-2162392562",
+      "server": "assets.sosun4ik.top",
+      "server_port": 443,
+      "uuid": "107f9488-11b1-4b69-b57a-f8c6fbc9a7b2",
+      "tls": {
+        "enabled": true,
+        "server_name": "assets.sosun4ik.top",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "mLdPAy9YYHWYCd0p8tNjc84qZn6QVfIQ1klcZMjHxFY",
+          "short_id": "c8df58dd5062193b"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "grpc-matryoshka-entry-9x4q"
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🏳️ ShatakVPN 383457",
+      "server": "185.176.204.18",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "vless",
+      "tag": "vless-2151487300",
+      "server": "91.107.246.183",
+      "server_port": 443,
+      "uuid": "05c1e0ae-20b2-497e-b3fb-4ec61d80c005",
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {}
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "shadowsocks-2158066704",
+      "server": "54.247.223.133",
+      "server_port": 443,
+      "method": "2022-blake3-chacha20-poly1305",
+      "password": "0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE="
     },
     {
       "type": "direct",
