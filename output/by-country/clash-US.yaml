@@ -5,358 +5,148 @@ port: 7890
 proxies:
 - alterId: 0
   cipher: auto
-  name: 🆔v2ray1_ng 🔓 VM-TCP-N/A ❔ XX 82ms
+  name: vmess-1973560062
+  port: 1270
+  server: 162.251.62.35
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: vmess-2086636217
+  port: 1270
+  server: 162.251.62.35
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: aes-256-gcm
+  name: shadowsocks-1959021485
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 137.184.89.151
+  type: ss
+  udp: true
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: vless-2155569593
+  port: 8443
+  server: 196.198.111.222
+  servername: 6b128932-v4.cervantes.org.uk
+  tls: true
+  type: vless
+  udp: true
+  uuid: adef9c8a-7d40-45c6-86a5-83aa26990e25
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: vless-2085041295
+  port: 443
+  reality-opts:
+    public-key: q49v36UVMNsNION3nn-cQU6_8VwgM_psm1s5z7XVaWc
+    short-id: e6052385636f0700
+  server: 179.254.94.184
+  servername: www.bing.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2f12e5b5-6ce7-47ab-88b9-6110c1a3fc60
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: vless-2074021753
+  port: 443
+  reality-opts:
+    public-key: GOhYUjECeb39wHy3zMCWD60tuP2cV3cbONurnmo5TQE
+    short-id: 2e3656d5425ca623
+  server: lesson7.schoolpizorbz.xyz
+  servername: lesson7.schoolpizorbz.xyz
+  tls: true
+  type: vless
+  udp: true
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+- alterId: 0
+  cipher: auto
+  name: vmess-1939609088
   port: 18000
-  server: 38.91.107.49
+  server: 38.110.1.246
   type: vmess
   udp: true
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-- alterId: 0
-  cipher: auto
-  name: vmess-2086636215
-  port: 1270
-  server: 142.202.48.87
-  servername: xmfhlpy.com
+- client-fingerprint: safari
+  name: vless-2165921185
+  port: 2053
+  reality-opts:
+    public-key: uJFFIQoLQDAx8qUhwptf0Z1ZyO6qukNTo9b1asj1Wk0
+    short-id: 792f4a18f25a3fdb
+  server: 74.208.55.79
+  servername: www.apple.com
   tls: true
-  type: vmess
+  type: vless
   udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: hysteria2-2001073951
-  password: 4afd4e1b1b0edd429b10d800a1cf64a7
-  port: 8443
-  server: 47.89.232.46
-  skip-cert-verify: true
-  sni: hysteria2.local
-  type: hysteria2
+  uuid: b52f332a-b1d6-4f65-bfd2-3c3568f68ca0
+- cipher: aes-256-gcm
+  name: 🏳️ ShatakVPN 919272
+  password: kDWvXYZoTBcGkC4
+  port: 8881
+  server: 15.204.246.108
+  type: ss
+  udp: true
 - alterId: 0
   cipher: auto
-  name: 🏳️ ShatakVPN 733151
-  port: 1270
-  server: 67.220.74.188
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: vmess-1837386185
+  name: vmess-1958466978
   port: 18000
   server: 67.220.95.3
   type: vmess
   udp: true
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-- alterId: 0
-  cipher: auto
-  name: 🏳️ ShatakVPN 716786
-  port: 18000
-  server: 84.17.41.2
-  type: vmess
-  udp: true
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-- alterId: 0
-  cipher: auto
-  name: vmess-1968790922
-  port: 18000
-  server: 84.17.41.2
-  type: vmess
-  udp: true
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-- alterId: 0
-  cipher: auto
-  name: vmess-1973560006
-  port: 1270
-  server: 38.107.226.5
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 🏳️ ShatakVPN 935455
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 149.40.57.135
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: vless-2074160677
-  port: 443
-  reality-opts:
-    public-key: 7pnL_m6XftDfRH5Lue-2zI1a0XWg-xcQd5F8m5lqChg
-    short-id: d5f348390b201e86
-  server: 207.244.243.12
-  servername: www.cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: a33f9fb8-51bb-46d0-8d3a-6b54fdc15943
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: vless-2113455648
-  port: 443
-  reality-opts:
-    public-key: fAOK1d0KeJUrQI3bhryt--RaNRETe4Zlv0HBMPovF1o
-    short-id: 99d2b87fbd
-  server: 18.144.176.31
-  servername: www.amd.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 8251213a-d8d8-4386-990e-eb278943292d
-- cipher: aes-256-gcm
-  name: 🆔ar14n24b 🔒 SS-TCP-TLS ❔ XX 68ms
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.22.17.219
-  type: ss
-  udp: true
-- alterId: 0
-  cipher: auto
-  name: vmess-2115506599
-  port: 18000
-  server: 84.17.41.2
-  type: vmess
-  udp: true
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🏳️ ShatakVPN 670555
-  port: 443
-  reality-opts:
-    public-key: R8irQvIV58UTtGbhyoIzctvFl9-Q6jW32FjVWffk2CA
-    short-id: b55cf7eaff554a3d
-  server: 38.76.150.25
-  servername: gateway.icloud.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 8d87ed9f-5bca-4414-ad98-34ed9ffc7c21
-- alterId: 0
-  cipher: auto
-  name: vmess-2078387460
-  port: 18000
-  server: 84.17.41.2
-  type: vmess
-  udp: true
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: vless-1853954472
-  port: 28190
-  reality-opts:
-    public-key: ZJRnFU-1s1JOnO8E9uZ7b00l1fPEh63fGRbdBANFRno
-  server: 159.89.87.21
-  servername: aws.amazon.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 14c80e0e-f7ce-4991-94fc-99a1db4a9b1e
-- alterId: 0
-  cipher: auto
-  name: vmess-1853452256
-  port: 18000
-  server: 169.197.142.22
-  type: vmess
-  udp: true
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-- cipher: aes-256-gcm
-  name: shadowsocks-1827147801
-  password: kDWvXYZoTBcGkC4
-  port: 8882
-  server: 15.204.233.41
-  type: ss
-  udp: true
-- alterId: 0
-  cipher: auto
-  name: vmess-2074981253
-  port: 18000
-  server: 84.17.41.2
-  type: vmess
-  udp: true
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-- client-fingerprint: chrome
-  name: 🏳️ ShatakVPN 648865
-  port: 443
-  reality-opts:
-    public-key: QaUDS7LuBlI9nqp38If1qiSgCJDJfnLiaSOGgs3HyWw
-    short-id: 85338d3f6157600a
-  server: 142.111.17.243
-  servername: www.microsoft.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: a0cbcae7-53b0-5972-a140-c896694207c2
-- cipher: aes-256-gcm
-  name: shadowsocks-1959070404
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 172.111.36.123
-  type: ss
-  udp: true
-- alterId: 0
-  cipher: auto
-  name: vmess-1853502124
-  port: 18000
-  server: 169.197.142.22
-  type: vmess
-  udp: true
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-- alterId: 0
-  cipher: auto
-  name: vmess-2078387435
-  port: 18000
-  server: 84.17.41.2
-  type: vmess
-  udp: true
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🔒 VL-TCP-TLS 🇰🇿 KZ-196.198.111.244 8443
+- name: hysteria2-2071711490
+  password: 4afd4e1b1b0edd429b10d800a1cf64a7
   port: 8443
-  server: 196.198.111.244
-  servername: 6b128932-v4.cervantes.org.uk
-  tls: true
-  type: vless
-  udp: true
-  uuid: adef9c8a-7d40-45c6-86a5-83aa26990e25
-- client-fingerprint: chrome
-  name: vless-2150323702
-  port: 443
-  reality-opts:
-    public-key: QaUDS7LuBlI9nqp38If1qiSgCJDJfnLiaSOGgs3HyWw
-    short-id: 85338d3f6157600a
-  server: 142.111.17.243
-  servername: www.microsoft.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: a0cbcae7-53b0-5972-a140-c896694207c2
-- alterId: 0
-  cipher: auto
-  name: vmess-1938767081
-  port: 18000
-  server: 38.91.107.49
-  type: vmess
-  udp: true
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-- alterId: 0
-  cipher: auto
-  name: vmess-2057618987
-  port: 18000
-  server: 38.91.107.49
-  type: vmess
-  udp: true
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🔒 VL-TCP-TLS 🇰🇿 KZ-196.198.111.237 8443
-  port: 8443
-  server: 196.198.111.237
-  servername: 6b128932-v4.cervantes.org.uk
-  tls: true
-  type: vless
-  udp: true
-  uuid: adef9c8a-7d40-45c6-86a5-83aa26990e25
-- name: vless-2150522614
-  port: 58
-  server: 129.146.138.113
-  type: vless
-  udp: true
-  uuid: 9045d71f-4157-4cbd-a129-f7992926f4b6
-- alterId: 0
-  cipher: auto
-  name: vmess-1853332267
-  port: 18000
-  server: 84.17.41.2
-  type: vmess
-  udp: true
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-- alterId: 0
-  cipher: auto
-  name: vmess-1827161912
-  port: 18000
-  server: 67.220.85.46
-  type: vmess
-  udp: true
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: vless-2008695023
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 149.40.57.135
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- alterId: 0
-  cipher: auto
-  name: vmess-1828293980
-  port: 18000
-  server: 67.220.85.46
-  type: vmess
-  udp: true
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  server: 47.89.232.46
+  skip-cert-verify: true
+  sni: 47.89.232.46
+  type: hysteria2
 - cipher: aes-256-gcm
-  name: shadowsocks-1959069397
+  name: shadowsocks-1875023047
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 38.128.66.32
+  server: 185.215.132.18
   type: ss
   udp: true
 - alterId: 0
   cipher: auto
-  name: vmess-2150871484
+  name: vmess-1961244425
   port: 18000
-  server: 84.17.41.2
+  server: 38.110.1.246
   type: vmess
   udp: true
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-- alterId: 0
-  cipher: auto
-  name: vmess-1973560003
-  port: 1270
-  server: 162.251.60.97
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - cipher: aes-256-gcm
-  name: 🏳️ ShatakVPN 781076
+  name: shadowsocks-1959023489
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 38.22.17.219
+  server: 67.220.73.178
   type: ss
   udp: true
 - client-fingerprint: chrome
-  name: vless-2162385652
+  name: 🔒 VL-WS-TLS 🇫🇷 FR-185.16.110.62 443
   network: ws
   port: 443
-  server: 154.197.64.252
-  servername: worker3.reviso4655.workers.dev
+  server: 185.16.110.62
+  servername: shazam.wbciran.com
   tls: true
   type: vless
   udp: true
-  uuid: 0d46fdf1-0dc5-4a71-8dfc-8f68ff6aab66
+  uuid: b538377e-c372-414d-bd02-becfed21852f
   ws-opts:
     headers:
-      Host: worker3.reviso4655.workers.dev
-    path: /
-- client-fingerprint: chrome
+      Host: shazam.wbciran.com
+    path: /usiHjIz
+- client-fingerprint: random
   flow: xtls-rprx-vision
-  name: vless-2158069203
+  name: vless-2125529135
   port: 443
   reality-opts:
     public-key: 7pnL_m6XftDfRH5Lue-2zI1a0XWg-xcQd5F8m5lqChg
@@ -367,48 +157,233 @@ proxies:
   type: vless
   udp: true
   uuid: a33f9fb8-51bb-46d0-8d3a-6b54fdc15943
+- cipher: aes-256-gcm
+  name: 🏳️ ShatakVPN 399427
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 149.40.57.138
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🏳️ ShatakVPN 315563
+  password: itzvpn@321
+  port: 8388
+  server: 135.148.42.13
+  type: ss
+  udp: true
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🔒 VL-TCP-TLS 🇰🇿 KZ-196.198.111.230 8443
+  port: 8443
+  server: 196.198.111.230
+  servername: 6b128932-v4.cervantes.org.uk
+  tls: true
+  type: vless
+  udp: true
+  uuid: adef9c8a-7d40-45c6-86a5-83aa26990e25
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🔒 VL-TCP-TLS 🇰🇿 KZ-196.198.111.222 8443
+  port: 8443
+  server: 196.198.111.222
+  servername: 6b128932-v4.cervantes.org.uk
+  tls: true
+  type: vless
+  udp: true
+  uuid: adef9c8a-7d40-45c6-86a5-83aa26990e25
+- alterId: 0
+  cipher: auto
+  name: vmess-1934952235
+  port: 18000
+  server: 84.17.41.2
+  type: vmess
+  udp: true
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+- alterId: 0
+  cipher: auto
+  name: 🏳️ ShatakVPN 580626
+  port: 1270
+  server: 162.251.62.31
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: vmess-1837386056
+  port: 18000
+  server: 67.220.85.46
+  type: vmess
+  udp: true
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: vless-2089667533
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 38.83.114.83
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- name: hysteria2-2074570585
+  password: dongtaiwang.com
+  port: 23456
+  server: 198.247.124.187
+  skip-cert-verify: true
+  sni: 198.247.124.187
+  type: hysteria2
+- alterId: 0
+  cipher: auto
+  name: vmess-2165425443
+  port: 18000
+  server: 38.91.107.49
+  type: vmess
+  udp: true
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🏳️ ShatakVPN 329789
+  port: 443
+  reality-opts:
+    public-key: vVI2d7f6Kor_qq5G9dj9Mgl3uzN0aN9EVndPbP3y5GY
+    short-id: 446efed1ff571486
+  server: 38.145.220.193
+  servername: www.cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 07a4351f-f5c8-4739-b70a-f76c08c9c9a0
+- alterId: 0
+  cipher: auto
+  name: vmess-1853452252
+  port: 18000
+  server: 84.17.41.2
+  type: vmess
+  udp: true
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+- alterId: 0
+  cipher: auto
+  name: vmess-2032457977
+  port: 18000
+  server: 38.91.107.49
+  type: vmess
+  udp: true
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+- cipher: aes-256-cfb
+  name: shadowsocks-2160351810
+  password: amazonskr05
+  port: 443
+  server: 18.225.77.180
+  type: ss
+  udp: true
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: vless-2074106952
+  port: 443
+  reality-opts:
+    public-key: q49v36UVMNsNION3nn-cQU6_8VwgM_psm1s5z7XVaWc
+    short-id: e6052385636f0700
+  server: 179.254.94.184
+  servername: www.bing.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2f12e5b5-6ce7-47ab-88b9-6110c1a3fc60
+- alterId: 0
+  cipher: auto
+  name: vmess-2094353421
+  port: 1270
+  server: 38.91.106.159
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: vless-2090078890
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 38.121.43.108
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: vless-2108105489
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 38.91.101.196
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- cipher: aes-256-gcm
+  name: shadowsocks-2162067453
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: leviko-us1775.shopingggg.ir
+  type: ss
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: vmess-2075326150
+  port: 18000
+  server: 84.17.41.2
+  type: vmess
+  udp: true
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
 proxy-groups:
 - name: PROXY
   proxies:
-  - 🆔v2ray1_ng 🔓 VM-TCP-N/A ❔ XX 82ms
-  - vmess-2086636215
-  - hysteria2-2001073951
-  - 🏳️ ShatakVPN 733151
-  - vmess-1837386185
-  - 🏳️ ShatakVPN 716786
-  - vmess-1968790922
-  - vmess-1973560006
-  - 🏳️ ShatakVPN 935455
-  - vless-2074160677
-  - vless-2113455648
-  - 🆔ar14n24b 🔒 SS-TCP-TLS ❔ XX 68ms
-  - vmess-2115506599
-  - 🏳️ ShatakVPN 670555
-  - vmess-2078387460
-  - vless-1853954472
-  - vmess-1853452256
-  - shadowsocks-1827147801
-  - vmess-2074981253
-  - 🏳️ ShatakVPN 648865
-  - shadowsocks-1959070404
-  - vmess-1853502124
-  - vmess-2078387435
-  - 🔒 VL-TCP-TLS 🇰🇿 KZ-196.198.111.244 8443
-  - vless-2150323702
-  - vmess-1938767081
-  - vmess-2057618987
-  - 🔒 VL-TCP-TLS 🇰🇿 KZ-196.198.111.237 8443
-  - vless-2150522614
-  - vmess-1853332267
-  - vmess-1827161912
-  - vless-2008695023
-  - vmess-1828293980
-  - shadowsocks-1959069397
-  - vmess-2150871484
-  - vmess-1973560003
-  - 🏳️ ShatakVPN 781076
-  - vless-2162385652
-  - vless-2158069203
+  - vmess-1973560062
+  - vmess-2086636217
+  - shadowsocks-1959021485
+  - vless-2155569593
+  - vless-2085041295
+  - vless-2074021753
+  - vmess-1939609088
+  - vless-2165921185
+  - 🏳️ ShatakVPN 919272
+  - vmess-1958466978
+  - hysteria2-2071711490
+  - shadowsocks-1875023047
+  - vmess-1961244425
+  - shadowsocks-1959023489
+  - 🔒 VL-WS-TLS 🇫🇷 FR-185.16.110.62 443
+  - vless-2125529135
+  - 🏳️ ShatakVPN 399427
+  - 🏳️ ShatakVPN 315563
+  - 🔒 VL-TCP-TLS 🇰🇿 KZ-196.198.111.230 8443
+  - 🔒 VL-TCP-TLS 🇰🇿 KZ-196.198.111.222 8443
+  - vmess-1934952235
+  - 🏳️ ShatakVPN 580626
+  - vmess-1837386056
+  - vless-2089667533
+  - hysteria2-2074570585
+  - vmess-2165425443
+  - 🏳️ ShatakVPN 329789
+  - vmess-1853452252
+  - vmess-2032457977
+  - shadowsocks-2160351810
+  - vless-2074106952
+  - vmess-2094353421
+  - vless-2090078890
+  - vless-2108105489
+  - shadowsocks-2162067453
+  - vmess-2075326150
   type: select
 rules:
 - MATCH,PROXY

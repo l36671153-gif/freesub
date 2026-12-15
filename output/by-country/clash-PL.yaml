@@ -1,0 +1,20 @@
+allow-lan: false
+log-level: info
+mode: rule
+port: 7890
+proxies:
+- name: 🔒 TR-TCP-TLS 🇵🇱 PL-151.115.101.137 443
+  password: 2wVh7zEyoTHQ6VXyzWq_2spKGsGaXhKh
+  port: 443
+  server: 151.115.101.137
+  sni: static.24ip.me
+  type: trojan
+  udp: true
+proxy-groups:
+- name: PROXY
+  proxies:
+  - 🔒 TR-TCP-TLS 🇵🇱 PL-151.115.101.137 443
+  type: select
+rules:
+- MATCH,PROXY
+socks-port: 7891
