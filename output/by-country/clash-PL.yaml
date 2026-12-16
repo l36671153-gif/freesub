@@ -1,0 +1,26 @@
+allow-lan: false
+log-level: info
+mode: rule
+port: 7890
+proxies:
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: vless-2170373038
+  port: 443
+  reality-opts:
+    public-key: DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY
+    short-id: 4fa44664f6a566d3
+  server: 31.59.159.24
+  servername: plk.milas.click
+  tls: true
+  type: vless
+  udp: true
+  uuid: f9817ce9-0df4-4440-b58f-62349e0a2b6c
+proxy-groups:
+- name: PROXY
+  proxies:
+  - vless-2170373038
+  type: select
+rules:
+- MATCH,PROXY
+socks-port: 7891

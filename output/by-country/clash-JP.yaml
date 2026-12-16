@@ -4,91 +4,108 @@ mode: rule
 port: 7890
 proxies:
 - cipher: aes-256-gcm
-  name: 🏳️ ShatakVPN 447541
+  name: 🏳️ ShatakVPN 666060
   password: '123456'
   port: 5555
-  server: 8.216.10.204
+  server: 8.216.17.19
   type: ss
   udp: true
+- name: hysteria2-2170289338
+  password: oracle_hy2_pass_2026
+  port: 8443
+  server: 129.225.181.46
+  skip-cert-verify: true
+  sni: 129.225.181.46%2cjp
+  type: hysteria2
 - cipher: aes-256-gcm
-  name: shadowsocks-2072887547
+  name: shadowsocks-2072887555
   password: '123456'
   port: 5555
-  server: 8.216.15.55
+  server: 8.216.18.139
   type: ss
   udp: true
+- name: hysteria2-2052923665
+  password: oracle_hy2_pass_2026
+  port: 8443
+  server: 129.225.181.46
+  skip-cert-verify: true
+  sni: bing.com
+  type: hysteria2
 - cipher: aes-256-gcm
-  name: 🏳️ ShatakVPN 236425
+  name: 🏳️ ShatakVPN 158880
   password: '123456'
   port: 5555
-  server: 8.216.9.217
+  server: 8.216.9.151
   type: ss
   udp: true
-- client-fingerprint: firefox
+- client-fingerprint: safari
   flow: xtls-rprx-vision
-  name: vless-2126844620
+  name: vless-2117851903
   port: 443
   reality-opts:
-    public-key: QoCCSRIMj631OMBMek7rWkL8MiZgHbhzjqwVObkLPwI
-    short-id: 9b395e284c122848
-  server: 116.206.93.33
+    public-key: Nc7wIydanjj4LtDZvMI6UKR5Tbt1Tl2RmCTPFVbR3EA
+    short-id: 9de0781494911ff3
+  server: 103.137.215.121
   servername: www.apple.com
   tls: true
   type: vless
   udp: true
-  uuid: 6860a77e-bade-46f9-a014-07a9d5403e1f
-- cipher: aes-256-gcm
-  name: 🇯🇵 日本 | JPN
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 163.8.44.9
-  type: ss
-  udp: true
-- name: hysteria2-2112509908
-  password: usqmqUKJFIlCmvkCNSY64L3k
+  uuid: 7d68db13-75fc-4b2f-a2c6-e4923dc3d308
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: vless-2169903509
   port: 443
-  server: 8.209.247.109
+  reality-opts:
+    public-key: qU5Hj4zl68gH-PoXoM8mFW0Ow0HT0xbxsbwgk5aQ0Co
+    short-id: e60808a5876b245d
+  server: 38.207.136.179
+  servername: www.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: aadf7985-9cc4-456b-b8ec-7cdd7d5f11a6
+- name: trojan-2152930221
+  password: UX82473651
+  port: 443
+  server: 94.177.131.173
+  sni: logical-kodiak.otter826.click
+  type: trojan
+  udp: true
+- name: hysteria2-2132840315
+  password: oracle_hy2_pass_2026
+  port: 8443
+  server: 129.225.181.46
   skip-cert-verify: true
-  sni: 8.209.247.109"
+  sni: off,jp
+  type: hysteria2
+- name: hysteria2-2170289341
+  password: oracle_hy2_pass_2026
+  port: 8443
+  server: 129.225.181.46
+  skip-cert-verify: true
+  sni: off%252525252cjp
   type: hysteria2
 - cipher: aes-256-gcm
-  name: 🏳️ ShatakVPN 363505
+  name: '🏳[www.v2nodes.com] ss- #9'
   password: '123456'
   port: 5555
-  server: 8.216.15.55
+  server: 8.216.18.170
   type: ss
   udp: true
-- cipher: aes-256-gcm
-  name: 🏳️ ShatakVPN 274240
-  password: '123456'
-  port: 5555
-  server: 8.216.8.135
-  type: ss
-  udp: true
-- alterId: 0
-  cipher: auto
-  name: vmess-2069650335
-  network: ws
-  port: 8880
-  server: 161.33.20.255
-  type: vmess
-  udp: true
-  uuid: e0856508-d693-450a-a099-455091dc4f25
-  ws-opts:
-    headers: {}
-    path: e0856508-d693-450a-a099-455091dc4f25-vm
 proxy-groups:
 - name: PROXY
   proxies:
-  - 🏳️ ShatakVPN 447541
-  - shadowsocks-2072887547
-  - 🏳️ ShatakVPN 236425
-  - vless-2126844620
-  - 🇯🇵 日本 | JPN
-  - hysteria2-2112509908
-  - 🏳️ ShatakVPN 363505
-  - 🏳️ ShatakVPN 274240
-  - vmess-2069650335
+  - 🏳️ ShatakVPN 666060
+  - hysteria2-2170289338
+  - shadowsocks-2072887555
+  - hysteria2-2052923665
+  - 🏳️ ShatakVPN 158880
+  - vless-2117851903
+  - vless-2169903509
+  - trojan-2152930221
+  - hysteria2-2132840315
+  - hysteria2-2170289341
+  - '🏳[www.v2nodes.com] ss- #9'
   type: select
 rules:
 - MATCH,PROXY

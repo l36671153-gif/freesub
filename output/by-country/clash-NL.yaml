@@ -3,127 +3,104 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
-- cipher: chacha20-ietf-poly1305
-  name: 🏳️ ShatakVPN 491475
-  password: 4a2rfixophdjffa8KVA4Aa
-  port: 8080
-  server: 193.29.139.234
-  type: ss
-  udp: true
-- client-fingerprint: firefox
+- client-fingerprint: random
   flow: xtls-rprx-vision
-  name: vless-2169262611
-  port: 443
+  name: vless-2172650373
+  port: 52014
   reality-opts:
-    public-key: P6dNPopeq41kZ2awgoii8yZ6NcmdB_kP5Es1ySWDKRw
-    short-id: 4fa44664f6a566d3
-  server: 31.59.197.17
-  servername: nld.milas.click
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 217.217.212.52
+  servername: cloudflare.com
   tls: true
   type: vless
   udp: true
-  uuid: 5dc3e613-2c3d-4ddd-884c-1fe738719327
-- client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: 320cf91358c1
-  name: vless-2170268378
-  network: grpc
-  port: 443
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🏳️ ShatakVPN 577863
+  port: 23576
   reality-opts:
-    public-key: Dkot74uZTbKvQ0_NcPHgdb8pq9j_RxigEMZUxeelDFY
-    short-id: b562c58e1a4c8839
-  server: 82.24.145.31
-  servername: 64fcdag.nl28.hopnode.icu
+    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
+    short-id: '01'
+  server: 51.158.206.26
+  servername: fuck.rkn
   tls: true
   type: vless
   udp: true
-  uuid: adeaaf7a-bb8c-48d6-b1cc-0645a3a619b6
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
 - cipher: chacha20-ietf-poly1305
-  name: 🆔v2ray1_ng 🔒 SS-TCP-TLS ❔ XX 123ms
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  port: 8080
-  server: 82.38.31.218
-  type: ss
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: 🆔v2ray1_ng 🔒 SS-TCP-TLS ❔ XX 124ms
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  port: 8080
-  server: 82.38.31.214
-  type: ss
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: 🆔ar14n24b 🔒 SS-TCP-TLS ❔ XX 116ms
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-  port: 8080
-  server: 82.38.31.35
-  type: ss
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: 🆔ar14n24b 🔒 SS-TCP-TLS ❔ XX 123ms
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  port: 8080
-  server: 82.38.31.193
-  type: ss
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: 🆔madshopx 🔒 SS-TCP-TLS ❔ XX 126ms
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-  port: 443
-  server: 193.29.139.235
-  type: ss
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: 🏳️ ShatakVPN 639340
-  password: lPqY7vP1FQ6EN47cUqw2a5tZXA_GAqF_
-  port: 1080
-  server: 213.176.16.147
-  type: ss
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: 🆔ar14n24b 🔒 SS-TCP-TLS ❔ XX 119ms
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-  port: 8080
-  server: 82.38.31.48
-  type: ss
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: 🆔vpnserverrr 🔒 SS-TCP-TLS ❔ XX 122ms
+  name: 🇳🇱[www.v2nodes.com] ss-NL-1564...
   password: oZIoA69Q8yhcQV8ka3Pa3A
   port: 8080
   server: 82.38.31.46
   type: ss
   udp: true
 - cipher: chacha20-ietf-poly1305
-  name: 🏳️ ShatakVPN 684628
+  name: 🆔v2ray1_ng 🔒 SS-TCP-TLS ❔ XX 114ms
   password: k1dBOmOB4oqi7Ump37a1bQ
   port: 8080
-  server: 82.38.31.220
+  server: 82.38.31.187
   type: ss
   udp: true
 - cipher: chacha20-ietf-poly1305
-  name: 🆔madshopx 🔒 SS-TCP-TLS ❔ XX 126ms_1
+  name: 🆔v2ray1_ng 🔒 SS-TCP-TLS ❔ XX 118ms
   password: k1dBOmOB4oqi7Ump37a1bQ
   port: 8080
-  server: 82.38.31.214
+  server: 82.38.31.218
+  type: ss
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: 🏳️ ShatakVPN 473007
+  port: 1270
+  server: 209.38.42.238
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: chacha20-ietf-poly1305
+  name: 🆔lrnbymaa 🔒 SS-TCP-TLS ❔ XX 124ms
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  port: 8080
+  server: 82.38.31.217
+  type: ss
+  udp: true
+- cipher: chacha20-ietf-poly1305
+  name: 🆔v2ray1_ng 🔒 SS-TCP-TLS ❔ XX 115ms
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  port: 8080
+  server: 82.38.31.208
+  type: ss
+  udp: true
+- cipher: chacha20-ietf-poly1305
+  name: 🆔lrnbymaa 🔒 SS-TCP-TLS ❔ XX 128ms
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  port: 8080
+  server: 82.38.31.206
+  type: ss
+  udp: true
+- cipher: chacha20-ietf-poly1305
+  name: 🇳🇱[www.v2nodes.com] ss-NL-1389...
+  password: CJmTCCx7Ltud
+  port: 443
+  server: 108.181.122.170
   type: ss
   udp: true
 proxy-groups:
 - name: PROXY
   proxies:
-  - 🏳️ ShatakVPN 491475
-  - vless-2169262611
-  - vless-2170268378
-  - 🆔v2ray1_ng 🔒 SS-TCP-TLS ❔ XX 123ms
-  - 🆔v2ray1_ng 🔒 SS-TCP-TLS ❔ XX 124ms
-  - 🆔ar14n24b 🔒 SS-TCP-TLS ❔ XX 116ms
-  - 🆔ar14n24b 🔒 SS-TCP-TLS ❔ XX 123ms
-  - 🆔madshopx 🔒 SS-TCP-TLS ❔ XX 126ms
-  - 🏳️ ShatakVPN 639340
-  - 🆔ar14n24b 🔒 SS-TCP-TLS ❔ XX 119ms
-  - 🆔vpnserverrr 🔒 SS-TCP-TLS ❔ XX 122ms
-  - 🏳️ ShatakVPN 684628
-  - 🆔madshopx 🔒 SS-TCP-TLS ❔ XX 126ms_1
+  - vless-2172650373
+  - 🏳️ ShatakVPN 577863
+  - 🇳🇱[www.v2nodes.com] ss-NL-1564...
+  - 🆔v2ray1_ng 🔒 SS-TCP-TLS ❔ XX 114ms
+  - 🆔v2ray1_ng 🔒 SS-TCP-TLS ❔ XX 118ms
+  - 🏳️ ShatakVPN 473007
+  - 🆔lrnbymaa 🔒 SS-TCP-TLS ❔ XX 124ms
+  - 🆔v2ray1_ng 🔒 SS-TCP-TLS ❔ XX 115ms
+  - 🆔lrnbymaa 🔒 SS-TCP-TLS ❔ XX 128ms
+  - 🇳🇱[www.v2nodes.com] ss-NL-1389...
   type: select
 rules:
 - MATCH,PROXY

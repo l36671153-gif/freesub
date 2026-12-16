@@ -3,66 +3,63 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
-- cipher: chacha20-ietf-poly1305
-  name: 🆔ar14n24b 🔒 SS-TCP-TLS ❔ XX 126ms
-  password: NcAXc0UZI6yQJE1p8QmOv8
-  port: 8388
-  server: 57.129.113.16
-  type: ss
-  udp: true
-- cipher: 2022-blake3-aes-256-gcm
-  name: shadowsocks-2169209343
-  password: YrKhjSv++blv3D9kBTmrWORJfPbr3h0Y5a9StHgRIpA=:17l4Z2Qi1a7Fr0FcBwQ7Hk0Ti5+LCCrrlM1gFUY8Bbo=
-  port: 35184
-  server: 88.198.75.112
-  type: ss
-  udp: true
-- client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: glush.de3.v1
-  name: vless-2170066024
-  network: grpc
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: vless-2171253421
   port: 443
-  server: 5.129.253.99
-  servername: rookery.moltex.click
+  reality-opts:
+    public-key: myZ1bQgoznajR6Mb_CDb6X4S3vCAfNPLSt9VRr2Q6SE
+  server: gmb.khinikadze.com
+  servername: gmb.khinikadze.com
   tls: true
   type: vless
   udp: true
-  uuid: 6b93f3e0-39f5-41b6-8acd-f42ebc83ca1d
-- client-fingerprint: unsafe
-  name: 🔒 VL-WS-TLS 🏴‍☠️ NA-172.67.177.146 8443
-  network: ws
-  port: 8443
-  server: 172.67.177.146
-  servername: swzwi9e2ucjs.ofkqzf-g24wjgkhd31.workers.dev
-  tls: true
-  type: vless
-  udp: true
-  uuid: 50414e45-4c5f-5a45-5553-02f655f579ee
-  ws-opts:
-    headers:
-      Host: swzwi9e2ucjs.ofkqzf-g24wjgkhd31.workers.dev
-    path: /stream/PANEL_ZEUS/02f655f579ee
+  uuid: 3a308c69-233d-4f01-95cb-e9a3e394ee5f
 - client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
-  name: 🔒 VL-GRPC-TLS 🇩🇪 DE-179.254.166.6 443
-  network: grpc
+  flow: xtls-rprx-vision
+  name: vless-2169850999
   port: 443
-  server: 179.254.166.6
-  servername: voucherportal.cleanfoodshop.org
+  reality-opts:
+    public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
+    short-id: eb3f70d5c2adb308
+  server: 31.172.71.141
+  servername: anytype.io
   tls: true
   type: vless
   udp: true
-  uuid: adbd32cd-5086-413b-bb93-66b01ac33f7c
+  uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: vless-2169848544
+  port: 443
+  reality-opts:
+    public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
+    short-id: eb3f70d5c2adb308
+  server: 31.172.71.141
+  servername: anytype.io
+  tls: true
+  type: vless
+  udp: true
+  uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
+- client-fingerprint: edge
+  flow: xtls-rprx-vision
+  name: vless-2165422999
+  port: 443
+  reality-opts:
+    public-key: itsS6za7iFNd95yoam90fiLq9zrm80YEP4oKyxyAMHI
+  server: gm.omgcloud.ru
+  servername: gm.omgcloud.ru
+  tls: true
+  type: vless
+  udp: true
+  uuid: b8cd379e-a275-4893-b6ee-4d45f8d36b9d
 proxy-groups:
 - name: PROXY
   proxies:
-  - 🆔ar14n24b 🔒 SS-TCP-TLS ❔ XX 126ms
-  - shadowsocks-2169209343
-  - vless-2170066024
-  - 🔒 VL-WS-TLS 🏴‍☠️ NA-172.67.177.146 8443
-  - 🔒 VL-GRPC-TLS 🇩🇪 DE-179.254.166.6 443
+  - vless-2171253421
+  - vless-2169850999
+  - vless-2169848544
+  - vless-2165422999
   type: select
 rules:
 - MATCH,PROXY

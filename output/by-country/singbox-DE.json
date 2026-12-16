@@ -2,79 +2,85 @@
   "version": 1,
   "outbounds": [
     {
-      "type": "shadowsocks",
-      "tag": "🆔ar14n24b 🔒 SS-TCP-TLS ❔ XX 126ms",
-      "server": "57.129.113.16",
-      "server_port": 8388,
-      "method": "chacha20-ietf-poly1305",
-      "password": "NcAXc0UZI6yQJE1p8QmOv8"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "shadowsocks-2169209343",
-      "server": "88.198.75.112",
-      "server_port": 35184,
-      "method": "2022-blake3-aes-256-gcm",
-      "password": "YrKhjSv++blv3D9kBTmrWORJfPbr3h0Y5a9StHgRIpA=:17l4Z2Qi1a7Fr0FcBwQ7Hk0Ti5+LCCrrlM1gFUY8Bbo="
-    },
-    {
       "type": "vless",
-      "tag": "vless-2170066024",
-      "server": "5.129.253.99",
+      "tag": "vless-2171253421",
+      "server": "gmb.khinikadze.com",
       "server_port": 443,
-      "uuid": "6b93f3e0-39f5-41b6-8acd-f42ebc83ca1d",
+      "uuid": "3a308c69-233d-4f01-95cb-e9a3e394ee5f",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "rookery.moltex.click",
+        "server_name": "gmb.khinikadze.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "glush.de3.v1"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🔒 VL-WS-TLS 🏴‍☠️ NA-172.67.177.146 8443",
-      "server": "172.67.177.146",
-      "server_port": 8443,
-      "uuid": "50414e45-4c5f-5a45-5553-02f655f579ee",
-      "tls": {
-        "enabled": true,
-        "server_name": "swzwi9e2ucjs.ofkqzf-g24wjgkhd31.workers.dev",
-        "utls": {
+          "fingerprint": "chrome"
+        },
+        "reality": {
           "enabled": true,
-          "fingerprint": "unsafe"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/stream/PANEL_ZEUS/02f655f579ee",
-        "headers": {
-          "Host": "swzwi9e2ucjs.ofkqzf-g24wjgkhd31.workers.dev"
+          "public_key": "myZ1bQgoznajR6Mb_CDb6X4S3vCAfNPLSt9VRr2Q6SE"
         }
       }
     },
     {
       "type": "vless",
-      "tag": "🔒 VL-GRPC-TLS 🇩🇪 DE-179.254.166.6 443",
-      "server": "179.254.166.6",
+      "tag": "vless-2169850999",
+      "server": "31.172.71.141",
       "server_port": 443,
-      "uuid": "adbd32cd-5086-413b-bb93-66b01ac33f7c",
+      "uuid": "e9a26cdb-9557-4575-971b-49ce16f905ac",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "voucherportal.cleanfoodshop.org",
+        "server_name": "anytype.io",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A",
+          "short_id": "eb3f70d5c2adb308"
         }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "/grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "vless-2169848544",
+      "server": "31.172.71.141",
+      "server_port": 443,
+      "uuid": "e9a26cdb-9557-4575-971b-49ce16f905ac",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "anytype.io",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A",
+          "short_id": "eb3f70d5c2adb308"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "vless-2165422999",
+      "server": "gm.omgcloud.ru",
+      "server_port": 443,
+      "uuid": "b8cd379e-a275-4893-b6ee-4d45f8d36b9d",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "gm.omgcloud.ru",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "edge"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "itsS6za7iFNd95yoam90fiLq9zrm80YEP4oKyxyAMHI"
+        }
       }
     },
     {
