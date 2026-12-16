@@ -3,21 +3,17 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
-- name: vless-2162309874
-  network: ws
-  port: 80
-  server: aisplay.ais.co.th
-  type: vless
+- cipher: aes-256-gcm
+  name: shadowsocks-2169848532
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 158.173.247.130
+  type: ss
   udp: true
-  uuid: 12a4595e-70f1-4bbe-8ae8-eae3363c4891
-  ws-opts:
-    headers:
-      Host: dz1wsoabehhmc.cloudfront.net
-    path: /ggf
 proxy-groups:
 - name: PROXY
   proxies:
-  - vless-2162309874
+  - shadowsocks-2169848532
   type: select
 rules:
 - MATCH,PROXY

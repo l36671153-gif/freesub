@@ -2,14 +2,30 @@
   "version": 1,
   "outbounds": [
     {
+      "type": "shadowsocks",
+      "tag": "🆔ar14n24b 🔒 SS-TCP-TLS ❔ XX 126ms",
+      "server": "57.129.113.16",
+      "server_port": 8388,
+      "method": "chacha20-ietf-poly1305",
+      "password": "NcAXc0UZI6yQJE1p8QmOv8"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "shadowsocks-2169209343",
+      "server": "88.198.75.112",
+      "server_port": 35184,
+      "method": "2022-blake3-aes-256-gcm",
+      "password": "YrKhjSv++blv3D9kBTmrWORJfPbr3h0Y5a9StHgRIpA=:17l4Z2Qi1a7Fr0FcBwQ7Hk0Ti5+LCCrrlM1gFUY8Bbo="
+    },
+    {
       "type": "vless",
-      "tag": "🔒 VL-GRPC-TLS 🇩🇪 DE-179.254.166.6 443",
-      "server": "179.254.166.6",
+      "tag": "vless-2170066024",
+      "server": "5.129.253.99",
       "server_port": 443,
-      "uuid": "adbd32cd-5086-413b-bb93-66b01ac33f7c",
+      "uuid": "6b93f3e0-39f5-41b6-8acd-f42ebc83ca1d",
       "tls": {
         "enabled": true,
-        "server_name": "voucherportal.cleanfoodshop.org",
+        "server_name": "rookery.moltex.click",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
@@ -17,88 +33,7 @@
       },
       "transport": {
         "type": "grpc",
-        "service_name": "/grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🔒 VL-WS-TLS 🇩🇪 DE-179.254.166.6 443",
-      "server": "179.254.166.6",
-      "server_port": 443,
-      "uuid": "adbd32cd-5086-413b-bb93-66b01ac33f7c",
-      "tls": {
-        "enabled": true,
-        "server_name": "voucherportal.cleanfoodshop.org",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/media/ws/",
-        "headers": {}
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🆔v2ray1_ng 🔒 VL-TCP- ❔ XX 380ms",
-      "server": "c3c488t.de27.hopnode.icu",
-      "server_port": 443,
-      "uuid": "e3a5bf36-5607-4fc7-bd56-a11d335e204b",
-      "tls": {
-        "enabled": true,
-        "server_name": "c3c488t.de27.hopnode.icu",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "Zk12GHYB5_2cNFgJuHRQCN_VGIZfO7qhBuPsRlabalg",
-          "short_id": "755b0495328ac861"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇩🇪 德国 | DEU",
-      "server": "72.56.243.30",
-      "server_port": 25566,
-      "uuid": "ab1cd3b1-db08-4088-9a1a-c4de97a62789",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "kookas.fi",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "qB_eMu3ZO_wGITnyIqJ7Kt39-h9oHFnHlQQEqA-r3VA",
-          "short_id": "43dcff53849b81e6"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇮🇱 以色列 | ISR",
-      "server": "71b840t.de40.hopnode.icu",
-      "server_port": 443,
-      "uuid": "a083b3b6-40b2-4e56-9a3d-dec544126d22",
-      "tls": {
-        "enabled": true,
-        "server_name": "71b840t.de40.hopnode.icu",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "3wFF83gtIA0sXj-6GGCAa--oQbSr0MVUj0FBc-0QmiE",
-          "short_id": "e572b6579ea525d4"
-        }
+        "service_name": "glush.de3.v1"
       }
     },
     {
@@ -125,61 +60,21 @@
     },
     {
       "type": "vless",
-      "tag": "vless-2097910333",
-      "server": "159.195.207.238",
-      "server_port": 49313,
-      "uuid": "855c7aaa-e7d6-463e-971e-d36032744428"
-    },
-    {
-      "type": "vless",
-      "tag": "🔒 VL-WS-TLS 🏴‍☠️ NA-188.114.99.137 2083",
-      "server": "188.114.99.137",
-      "server_port": 2083,
-      "uuid": "bd6c11e0-0233-4fb1-ba97-8d5f16d7155f",
+      "tag": "🔒 VL-GRPC-TLS 🇩🇪 DE-179.254.166.6 443",
+      "server": "179.254.166.6",
+      "server_port": 443,
+      "uuid": "adbd32cd-5086-413b-bb93-66b01ac33f7c",
       "tls": {
         "enabled": true,
-        "server_name": "site.check-looks.space",
+        "server_name": "voucherportal.cleanfoodshop.org",
         "utls": {
           "enabled": true,
-          "fingerprint": "edge"
+          "fingerprint": "firefox"
         }
       },
       "transport": {
-        "type": "ws",
-        "path": "/",
-        "headers": {
-          "Host": "site.check-looks.space"
-        }
-      }
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇩🇪[www.v2nodes.com] ss-DE-1592...",
-      "server": "57.129.113.16",
-      "server_port": 8388,
-      "method": "chacha20-ietf-poly1305",
-      "password": "NcAXc0UZI6yQJE1p8QmOv8"
-    },
-    {
-      "type": "vless",
-      "tag": "vless-2153323337",
-      "server": "188.114.99.137",
-      "server_port": 2083,
-      "uuid": "bd6c11e0-0233-4fb1-ba97-8d5f16d7155f",
-      "tls": {
-        "enabled": true,
-        "server_name": "site.check-looks.space",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "qq"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/",
-        "headers": {
-          "Host": "site.check-looks.space"
-        }
+        "type": "grpc",
+        "service_name": "/grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/"
       }
     },
     {

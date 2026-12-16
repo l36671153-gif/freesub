@@ -3,29 +3,27 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "vless-2165841702",
-      "server": "140.225.209.182",
-      "server_port": 2083,
-      "uuid": "93f27e63-adb4-467f-8586-a8df48c28324",
+      "tag": "vless-2170094361",
+      "server": "pl.onlysima.com",
+      "server_port": 443,
+      "uuid": "5bd05714-568b-49de-a279-e5738c08e7e1",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "speedtestmark.com",
+        "server_name": "pl.onlysima.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/vless-ws",
-        "headers": {
-          "Host": "speedtestmark.com"
+          "fingerprint": "edge"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "avhpG5sM0XxJoIqlU1HFjeS7RmlDUkJ0ctjotrfWuhE"
         }
       }
     },
     {
       "type": "vless",
-      "tag": "vless-2163693793",
+      "tag": "vless-2164177682",
       "server": "217.60.132.11",
       "server_port": 443,
       "uuid": "95967c4e-f3ed-441c-b593-1b1e70f6154a",
@@ -46,23 +44,14 @@
     },
     {
       "type": "vless",
-      "tag": "vless-2163693795",
-      "server": "31.58.212.10",
-      "server_port": 443,
-      "uuid": "95967c4e-f3ed-441c-b593-1b1e70f6154a",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "eng.milas.top",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY",
-          "short_id": "4fa44664f6a566d3"
-        }
+      "tag": "vless-1853499825",
+      "server": "95.174.68.188",
+      "server_port": 14430,
+      "uuid": "965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0",
+      "transport": {
+        "type": "ws",
+        "path": "/vless",
+        "headers": {}
       }
     },
     {

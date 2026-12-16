@@ -4,26 +4,12 @@ mode: rule
 port: 7890
 proxies:
 - cipher: aes-256-gcm
-  name: 🏳️ ShatakVPN 838340
+  name: 🏳️ ShatakVPN 447541
   password: '123456'
   port: 5555
-  server: 8.209.199.75
+  server: 8.216.10.204
   type: ss
   udp: true
-- cipher: aes-256-gcm
-  name: shadowsocks-2072887556
-  password: '123456'
-  port: 5555
-  server: 8.216.4.146
-  type: ss
-  udp: true
-- name: hysteria2-2165241444
-  password: FuxeHy2_2026Pass
-  port: 443
-  server: oracle.fuxe-source.top
-  skip-cert-verify: false
-  sni: oracle.fuxe-source.top
-  type: hysteria2
 - cipher: aes-256-gcm
   name: shadowsocks-2072887547
   password: '123456'
@@ -32,90 +18,56 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 🆔soskeynet 🔒 SS-TCP-TLS 🇯🇵 JP 136ms
+  name: 🏳️ ShatakVPN 236425
   password: '123456'
   port: 5555
-  server: 47.74.40.77
+  server: 8.216.9.217
   type: ss
   udp: true
-- name: trojan-2155404670
-  password: UX82473651
-  port: 443
-  server: 94.177.131.173
-  sni: logical-kodiak.otter826.click
-  type: trojan
-  udp: true
-- client-fingerprint: chrome
+- client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: vless-2166444290
+  name: vless-2126844620
   port: 443
   reality-opts:
-    public-key: Nc7wIydanjj4LtDZvMI6UKR5Tbt1Tl2RmCTPFVbR3EA
-    short-id: 9de0781494911ff3
-  server: 103.137.215.121
+    public-key: QoCCSRIMj631OMBMek7rWkL8MiZgHbhzjqwVObkLPwI
+    short-id: 9b395e284c122848
+  server: 116.206.93.33
   servername: www.apple.com
   tls: true
   type: vless
   udp: true
-  uuid: 7d68db13-75fc-4b2f-a2c6-e4923dc3d308
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: vless-2118637941
+  uuid: 6860a77e-bade-46f9-a014-07a9d5403e1f
+- cipher: aes-256-gcm
+  name: 🇯🇵 日本 | JPN
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 163.8.44.9
+  type: ss
+  udp: true
+- name: hysteria2-2112509908
+  password: usqmqUKJFIlCmvkCNSY64L3k
   port: 443
-  reality-opts:
-    public-key: Nc7wIydanjj4LtDZvMI6UKR5Tbt1Tl2RmCTPFVbR3EA
-    short-id: 9de0781494911ff3
-  server: 103.137.215.121
-  servername: www.apple.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 7d68db13-75fc-4b2f-a2c6-e4923dc3d308
-- cipher: aes-256-cfb
-  name: shadowsocks-2160351808
-  password: amazonskr05
-  port: 443
-  server: 13.231.222.151
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🆔soskeynet 🔒 SS-TCP-TLS ❔ XX 127ms
-  password: '123456'
-  port: 5555
-  server: 47.245.54.15
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: shadowsocks-2072887487
-  password: '123456'
-  port: 5555
-  server: 8.216.14.14
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🆔ar14n24b 🔒 SS-TCP-TLS ❔ XX 120ms
-  password: '123456'
-  port: 5555
-  server: 8.211.131.30
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🏳️ ShatakVPN 813273
-  password: '123456'
-  port: 5555
-  server: 8.216.9.151
-  type: ss
-  udp: true
-- name: hysteria2-1853487432
-  password: u63SxILNwtrQZ7Y1ZrFaZfsA
-  port: 8443
-  server: 8.211.175.236
+  server: 8.209.247.109
   skip-cert-verify: true
-  sni: 8.211.175.236
+  sni: 8.209.247.109"
   type: hysteria2
+- cipher: aes-256-gcm
+  name: 🏳️ ShatakVPN 363505
+  password: '123456'
+  port: 5555
+  server: 8.216.15.55
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🏳️ ShatakVPN 274240
+  password: '123456'
+  port: 5555
+  server: 8.216.8.135
+  type: ss
+  udp: true
 - alterId: 0
   cipher: auto
-  name: vmess-2095953794
+  name: vmess-2069650335
   network: ws
   port: 8880
   server: 161.33.20.255
@@ -123,35 +75,20 @@ proxies:
   udp: true
   uuid: e0856508-d693-450a-a099-455091dc4f25
   ws-opts:
-    headers:
-      Host: 161.33.20.255
-    path: /e0856508-d693-450a-a099-455091dc4f25-vm
-- cipher: aes-128-gcm
-  name: shadowsocks-2014574605
-  password: Bwlqh7GcFB
-  port: 53758
-  server: 168.138.205.100
-  type: ss
-  udp: true
+    headers: {}
+    path: e0856508-d693-450a-a099-455091dc4f25-vm
 proxy-groups:
 - name: PROXY
   proxies:
-  - 🏳️ ShatakVPN 838340
-  - shadowsocks-2072887556
-  - hysteria2-2165241444
+  - 🏳️ ShatakVPN 447541
   - shadowsocks-2072887547
-  - 🆔soskeynet 🔒 SS-TCP-TLS 🇯🇵 JP 136ms
-  - trojan-2155404670
-  - vless-2166444290
-  - vless-2118637941
-  - shadowsocks-2160351808
-  - 🆔soskeynet 🔒 SS-TCP-TLS ❔ XX 127ms
-  - shadowsocks-2072887487
-  - 🆔ar14n24b 🔒 SS-TCP-TLS ❔ XX 120ms
-  - 🏳️ ShatakVPN 813273
-  - hysteria2-1853487432
-  - vmess-2095953794
-  - shadowsocks-2014574605
+  - 🏳️ ShatakVPN 236425
+  - vless-2126844620
+  - 🇯🇵 日本 | JPN
+  - hysteria2-2112509908
+  - 🏳️ ShatakVPN 363505
+  - 🏳️ ShatakVPN 274240
+  - vmess-2069650335
   type: select
 rules:
 - MATCH,PROXY
