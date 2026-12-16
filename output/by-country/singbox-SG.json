@@ -2,17 +2,51 @@
   "version": 1,
   "outbounds": [
     {
-      "type": "shadowsocks",
-      "tag": "shadowsocks-1870576255",
-      "server": "128.1.186.73",
-      "server_port": 8080,
-      "method": "rc4-md5",
-      "password": "14fFPrbezE3HDZzsMOr6"
+      "type": "vless",
+      "tag": "vless-2163693802",
+      "server": "66.90.116.135",
+      "server_port": 443,
+      "uuid": "6b9aec02-7ea9-4760-bbfa-738341571e01",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.apple.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "lRT7oW-CFYOSZ6xr-e3vF4eMb1ieDO05vTpO0CA18wI",
+          "short_id": "3694f3a8e358a29d"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "vless-2162839077",
+      "server": "66.90.116.135",
+      "server_port": 443,
+      "uuid": "6b9aec02-7ea9-4760-bbfa-738341571e01",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.apple.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "lRT7oW-CFYOSZ6xr-e3vF4eMb1ieDO05vTpO0CA18wI",
+          "short_id": "3694f3a8e358a29d"
+        }
+      }
     },
     {
       "type": "vmess",
-      "tag": "vmess-2171045197",
-      "server": "178.83.114.15",
+      "tag": "vmess-2173250311",
+      "server": "178.83.114.24",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -24,8 +58,8 @@
     },
     {
       "type": "vmess",
-      "tag": "vmess-1863422780",
-      "server": "149.88.23.202",
+      "tag": "vmess-1863068254",
+      "server": "149.88.23.207",
       "server_port": 18000,
       "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
       "security": "auto",
@@ -33,7 +67,7 @@
     },
     {
       "type": "vless",
-      "tag": "vless-2108323420",
+      "tag": "vless-2106540919",
       "server": "149.88.106.72",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -53,8 +87,37 @@
       }
     },
     {
+      "type": "vless",
+      "tag": "vless-2008695921",
+      "server": "149.88.106.72",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        }
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "shadowsocks-1959069402",
+      "server": "149.88.106.73",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
       "type": "vmess",
-      "tag": "vmess-1869614550",
+      "tag": "vmess-1873127534",
       "server": "149.88.23.207",
       "server_port": 18000,
       "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
@@ -62,17 +125,8 @@
       "alter_id": 0
     },
     {
-      "type": "vmess",
-      "tag": "vmess-1853342649",
-      "server": "149.88.23.202",
-      "server_port": 18000,
-      "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
-      "security": "auto",
-      "alter_id": 0
-    },
-    {
       "type": "vless",
-      "tag": "vless-2157231278",
+      "tag": "vless-2116347075",
       "server": "66.90.116.78",
       "server_port": 443,
       "uuid": "29fa207c-e157-4aac-b0fb-1eda28031788",
@@ -82,13 +136,44 @@
         "server_name": "www.apple.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "safari"
         },
         "reality": {
           "enabled": true,
           "public_key": "2dvgcrQcd_fUuwvazFFZDi-MfTApR90cxoWlNooJl3I",
           "short_id": "e148f71a25c7f167"
         }
+      }
+    },
+    {
+      "type": "trojan",
+      "tag": "🆔ar14n24b 🔓 TR--N/A ❔ XX 204ms",
+      "server": "45.135.228.80",
+      "server_port": 443,
+      "password": "UX82473651",
+      "tls": {
+        "enabled": true,
+        "server_name": "faithful-lemming.otter826.click"
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "vmess-1842087184",
+      "server": "149.88.23.207",
+      "server_port": 18000,
+      "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
+      "security": "auto",
+      "alter_id": 0
+    },
+    {
+      "type": "trojan",
+      "tag": "trojan-2150855425",
+      "server": "45.135.228.80",
+      "server_port": 443,
+      "password": "UX82473651",
+      "tls": {
+        "enabled": true,
+        "server_name": "faithful-lemming.otter826.click"
       }
     },
     {

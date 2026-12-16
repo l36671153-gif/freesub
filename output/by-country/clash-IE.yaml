@@ -1,0 +1,28 @@
+allow-lan: false
+log-level: info
+mode: rule
+port: 7890
+proxies:
+- cipher: aes-256-gcm
+  name: 🏳️ ShatakVPN 451521
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.245.149.18
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: shadowsocks-2170854285
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.245.149.18
+  type: ss
+  udp: true
+proxy-groups:
+- name: PROXY
+  proxies:
+  - 🏳️ ShatakVPN 451521
+  - shadowsocks-2170854285
+  type: select
+rules:
+- MATCH,PROXY
+socks-port: 7891

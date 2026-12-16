@@ -3,10 +3,10 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "vless-2170373038",
-      "server": "31.59.159.24",
+      "tag": "vless-2169888539",
+      "server": "31.59.159.27",
       "server_port": 443,
-      "uuid": "f9817ce9-0df4-4440-b58f-62349e0a2b6c",
+      "uuid": "bd433ebf-41a3-44e1-98d7-4d5006b93def",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
@@ -14,6 +14,27 @@
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY",
+          "short_id": "4fa44664f6a566d3"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "vless-2171173244",
+      "server": "31.59.159.21",
+      "server_port": 443,
+      "uuid": "bd433ebf-41a3-44e1-98d7-4d5006b93def",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "plk.milas.click",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,

@@ -3,39 +3,42 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
-- client-fingerprint: random
+- alterId: 0
+  cipher: auto
+  name: vmess-2171045198
+  port: 11371
+  server: 151.247.44.6
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: vless-2170337377
-  port: 52014
+  name: vless-2153968568
+  port: 443
   reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 151.247.44.7
-  servername: cloudflare.com
+    public-key: vhu6gifBQ8-hRzW1gqKFkEXDlQbf6Ex8kKj1FcxhmzA
+    short-id: d78318845237d9a9
+  server: 8.210.92.38
+  servername: www.ebay.com
   tls: true
   type: vless
   udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- name: hysteria2-1874927576
+  uuid: 4fc9dc3d-0d57-49e7-9bc0-e323165241bf
+- name: hysteria2-1853331407
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   port: 443
   server: 202.146.222.29
   skip-cert-verify: true
-  sni: https://t.me/wangcai2üá
-  type: hysteria2
-- name: hysteria2-1853489155
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  port: 443
-  server: 202.146.222.29
-  skip-cert-verify: true
-  sni: https3a2f2ft.me2fwangcai2efa3bfc3bcc3a1
+  sni: https://t.me/wangcai2�
   type: hysteria2
 proxy-groups:
 - name: PROXY
   proxies:
-  - vless-2170337377
-  - hysteria2-1874927576
-  - hysteria2-1853489155
+  - vmess-2171045198
+  - vless-2153968568
+  - hysteria2-1853331407
   type: select
 rules:
 - MATCH,PROXY

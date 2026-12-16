@@ -3,9 +3,98 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
-- client-fingerprint: random
+- cipher: chacha20-ietf-poly1305
+  name: 🇳🇱[www.v2nodes.com] ss-NL-1452...
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  port: 8080
+  server: 82.38.31.181
+  type: ss
+  udp: true
+- cipher: chacha20-ietf-poly1305
+  name: 🆔madshopx 🔒 SS-TCP-TLS ❔ XX 129ms
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  port: 8080
+  server: 82.38.31.156
+  type: ss
+  udp: true
+- client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: vless-2172650373
+  name: vless-2171046780
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 188.166.109.59
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- cipher: chacha20-ietf-poly1305
+  name: 🆔ar14n24b 🔒 SS-TCP-TLS ❔ XX 127ms_1
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  port: 8080
+  server: 82.38.31.218
+  type: ss
+  udp: true
+- cipher: chacha20-ietf-poly1305
+  name: 🏳️ ShatakVPN 652734
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  port: 8080
+  server: 82.38.31.183
+  type: ss
+  udp: true
+- cipher: chacha20-ietf-poly1305
+  name: 🆔lrnbymaa 🔒 SS-TCP-TLS ❔ XX 122ms
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  port: 8080
+  server: 82.38.31.206
+  type: ss
+  udp: true
+- cipher: chacha20-ietf-poly1305
+  name: 🆔lrnbymaa 🔒 SS-TCP-TLS ❔ XX 127ms
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  port: 8080
+  server: 82.38.31.195
+  type: ss
+  udp: true
+- cipher: chacha20-ietf-poly1305
+  name: 🏳️ ShatakVPN 972492
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  port: 8080
+  server: 82.38.31.35
+  type: ss
+  udp: true
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: vless-2170395497
+  port: 443
+  reality-opts:
+    public-key: JU4raPtQVSMnDE7qcak9XI4Eo4DHOfqtT8Gef43uQV8
+    short-id: b79e34c67850ba15
+  server: 48.102.167.68
+  servername: www.asus.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 9f6cb107-93db-4b1a-baf8-8b557d9f0921
+- cipher: chacha20-ietf-poly1305
+  name: 🏳️ ShatakVPN 210784
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  port: 443
+  server: 82.38.31.165
+  type: ss
+  udp: true
+- cipher: chacha20-ietf-poly1305
+  name: 🆔ar14n24b 🔒 SS-TCP-TLS ❔ XX 121ms
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  port: 8080
+  server: 82.38.31.212
+  type: ss
+  udp: true
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: vless-2173347837
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
@@ -16,91 +105,77 @@ proxies:
   type: vless
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🏳️ ShatakVPN 577863
-  port: 23576
-  reality-opts:
-    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
-    short-id: '01'
-  server: 51.158.206.26
-  servername: fuck.rkn
-  tls: true
-  type: vless
-  udp: true
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
 - cipher: chacha20-ietf-poly1305
-  name: 🇳🇱[www.v2nodes.com] ss-NL-1564...
+  name: 🆔v2ray1_ng 🔒 SS-TCP-TLS ❔ XX 124ms
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  port: 8080
+  server: 82.38.31.195
+  type: ss
+  udp: true
+- cipher: chacha20-ietf-poly1305
+  name: 🆔v2ray1_ng 🔒 SS-TCP-TLS ❔ XX 119ms
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  port: 8080
+  server: 82.38.31.178
+  type: ss
+  udp: true
+- cipher: chacha20-ietf-poly1305
+  name: 🆔lrnbymaa 🔒 SS-TCP-TLS ❔ XX 129ms
   password: oZIoA69Q8yhcQV8ka3Pa3A
   port: 8080
-  server: 82.38.31.46
+  server: 82.38.31.156
   type: ss
   udp: true
+- name: 🏳️ ShatakVPN 431571
+  password: 04920673-035c-410d-94e4-5b1469d3fb6f
+  port: 42848
+  server: 171.22.183.158
+  skip-cert-verify: false
+  sni: 171.22.183.158
+  type: hysteria2
 - cipher: chacha20-ietf-poly1305
-  name: 🆔v2ray1_ng 🔒 SS-TCP-TLS ❔ XX 114ms
+  name: 🆔v2ray1_ng 🔒 SS-TCP-TLS ❔ XX 120ms
   password: k1dBOmOB4oqi7Ump37a1bQ
   port: 8080
-  server: 82.38.31.187
+  server: 82.38.31.214
   type: ss
   udp: true
 - cipher: chacha20-ietf-poly1305
-  name: 🆔v2ray1_ng 🔒 SS-TCP-TLS ❔ XX 118ms
+  name: '🇳🇱[www.v2nodes.com] ss-NL-1452... #1'
   password: k1dBOmOB4oqi7Ump37a1bQ
   port: 8080
-  server: 82.38.31.218
+  server: 82.38.31.216
   type: ss
   udp: true
-- alterId: 0
-  cipher: auto
-  name: 🏳️ ShatakVPN 473007
-  port: 1270
-  server: 209.38.42.238
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - cipher: chacha20-ietf-poly1305
-  name: 🆔lrnbymaa 🔒 SS-TCP-TLS ❔ XX 124ms
+  name: '🏳[www.v2nodes.com] ss- #14'
   password: k1dBOmOB4oqi7Ump37a1bQ
   port: 8080
-  server: 82.38.31.217
-  type: ss
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: 🆔v2ray1_ng 🔒 SS-TCP-TLS ❔ XX 115ms
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  port: 8080
-  server: 82.38.31.208
-  type: ss
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: 🆔lrnbymaa 🔒 SS-TCP-TLS ❔ XX 128ms
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  port: 8080
-  server: 82.38.31.206
-  type: ss
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: 🇳🇱[www.v2nodes.com] ss-NL-1389...
-  password: CJmTCCx7Ltud
-  port: 443
-  server: 108.181.122.170
+  server: 82.38.31.201
   type: ss
   udp: true
 proxy-groups:
 - name: PROXY
   proxies:
-  - vless-2172650373
-  - 🏳️ ShatakVPN 577863
-  - 🇳🇱[www.v2nodes.com] ss-NL-1564...
-  - 🆔v2ray1_ng 🔒 SS-TCP-TLS ❔ XX 114ms
-  - 🆔v2ray1_ng 🔒 SS-TCP-TLS ❔ XX 118ms
-  - 🏳️ ShatakVPN 473007
-  - 🆔lrnbymaa 🔒 SS-TCP-TLS ❔ XX 124ms
-  - 🆔v2ray1_ng 🔒 SS-TCP-TLS ❔ XX 115ms
-  - 🆔lrnbymaa 🔒 SS-TCP-TLS ❔ XX 128ms
-  - 🇳🇱[www.v2nodes.com] ss-NL-1389...
+  - 🇳🇱[www.v2nodes.com] ss-NL-1452...
+  - 🆔madshopx 🔒 SS-TCP-TLS ❔ XX 129ms
+  - vless-2171046780
+  - 🆔ar14n24b 🔒 SS-TCP-TLS ❔ XX 127ms_1
+  - 🏳️ ShatakVPN 652734
+  - 🆔lrnbymaa 🔒 SS-TCP-TLS ❔ XX 122ms
+  - 🆔lrnbymaa 🔒 SS-TCP-TLS ❔ XX 127ms
+  - 🏳️ ShatakVPN 972492
+  - vless-2170395497
+  - 🏳️ ShatakVPN 210784
+  - 🆔ar14n24b 🔒 SS-TCP-TLS ❔ XX 121ms
+  - vless-2173347837
+  - 🆔v2ray1_ng 🔒 SS-TCP-TLS ❔ XX 124ms
+  - 🆔v2ray1_ng 🔒 SS-TCP-TLS ❔ XX 119ms
+  - 🆔lrnbymaa 🔒 SS-TCP-TLS ❔ XX 129ms
+  - 🏳️ ShatakVPN 431571
+  - 🆔v2ray1_ng 🔒 SS-TCP-TLS ❔ XX 120ms
+  - '🇳🇱[www.v2nodes.com] ss-NL-1452... #1'
+  - '🏳[www.v2nodes.com] ss- #14'
   type: select
 rules:
 - MATCH,PROXY
