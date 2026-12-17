@@ -3,37 +3,37 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: vless-2169888539
-  port: 443
-  reality-opts:
-    public-key: DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY
-    short-id: 4fa44664f6a566d3
-  server: 31.59.159.27
-  servername: plk.milas.click
-  tls: true
-  type: vless
-  udp: true
-  uuid: bd433ebf-41a3-44e1-98d7-4d5006b93def
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: vless-2171173244
+  name: 🆔ar14n24b 🔒 VL-TCP- ❔ XX 139ms
   port: 443
   reality-opts:
     public-key: DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY
     short-id: 4fa44664f6a566d3
-  server: 31.59.159.21
+  server: 31.59.159.25
   servername: plk.milas.click
   tls: true
   type: vless
   udp: true
-  uuid: bd433ebf-41a3-44e1-98d7-4d5006b93def
+  uuid: c8d047d7-5818-4495-b1cb-99bf9e58cf68
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: vless-2173819588
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 178.95.224.7
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 proxy-groups:
 - name: PROXY
   proxies:
-  - vless-2169888539
-  - vless-2171173244
+  - 🆔ar14n24b 🔒 VL-TCP- ❔ XX 139ms
+  - vless-2173819588
   type: select
 rules:
 - MATCH,PROXY

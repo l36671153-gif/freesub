@@ -3,41 +3,109 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: vless-2149395281
+  port: 443
+  reality-opts:
+    public-key: QoCCSRIMj631OMBMek7rWkL8MiZgHbhzjqwVObkLPwI
+    short-id: 9b395e284c122848
+  server: 116.206.93.33
+  servername: www.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 6860a77e-bade-46f9-a014-07a9d5403e1f
 - cipher: aes-256-gcm
-  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #6'
+  name: '🏳[www.v2nodes.com] ss- #3'
   password: '123456'
   port: 5555
-  server: 8.216.14.14
+  server: 8.216.18.170
   type: ss
   udp: true
-- name: hysteria2-2074570584
+- cipher: aes-256-gcm
+  name: 🏳️ ShatakVPN 355993
+  password: '123456'
+  port: 5555
+  server: 8.216.17.52
+  type: ss
+  udp: true
+- name: trojan-2152930221
+  password: UX82473651
+  port: 443
+  server: 94.177.131.173
+  sni: logical-kodiak.otter826.click
+  type: trojan
+  udp: true
+- name: hysteria2-2075649694
   password: oracle_hy2_pass_2026
   port: 8443
   server: 129.225.181.46
   skip-cert-verify: true
   sni: 129.225.181.46
   type: hysteria2
-- name: hysteria2-2140132017
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: vless-2074119987
+  port: 443
+  reality-opts:
+    public-key: 99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8
+    short-id: 684c7531e599dec0
+  server: 158.101.151.157
+  servername: www.microsoft.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 66171cbe-0b4b-4b24-99f6-d5a822f4dc9a
+- name: hysteria2-2076600409
   password: oracle_hy2_pass_2026
   port: 8443
   server: 129.225.181.46
   skip-cert-verify: true
-  sni: off%2cjp
+  sni: 'off'
   type: hysteria2
-- name: hysteria2-2162190747
+- cipher: aes-256-gcm
+  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #7'
+  password: '123456'
+  port: 5555
+  server: 8.216.17.52
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🏳️ ShatakVPN 619344
+  password: '123456'
+  port: 5555
+  server: 8.216.1.127
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🏳️ ShatakVPN 778365
+  password: '123456'
+  port: 5555
+  server: 8.216.15.55
+  type: ss
+  udp: true
+- name: hysteria2-2052923665
   password: oracle_hy2_pass_2026
   port: 8443
   server: 129.225.181.46
   skip-cert-verify: true
-  sni: bing.com%25252cjp
+  sni: bing.com
   type: hysteria2
 proxy-groups:
 - name: PROXY
   proxies:
-  - '🇯🇵[www.v2nodes.com] ss-JP-1625... #6'
-  - hysteria2-2074570584
-  - hysteria2-2140132017
-  - hysteria2-2162190747
+  - vless-2149395281
+  - '🏳[www.v2nodes.com] ss- #3'
+  - 🏳️ ShatakVPN 355993
+  - trojan-2152930221
+  - hysteria2-2075649694
+  - vless-2074119987
+  - hysteria2-2076600409
+  - '🇯🇵[www.v2nodes.com] ss-JP-1625... #7'
+  - 🏳️ ShatakVPN 619344
+  - 🏳️ ShatakVPN 778365
+  - hysteria2-2052923665
   type: select
 rules:
 - MATCH,PROXY

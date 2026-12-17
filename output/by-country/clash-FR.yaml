@@ -3,45 +3,21 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: vless-2163693793
-  port: 443
-  reality-opts:
-    public-key: aWaA6-GFKPXkYr9S6_wKIJxgznaU_Czmokv1lTswVxg
-    short-id: c787e06189a11366
-  server: 217.60.132.11
-  servername: fra.milas.top
-  tls: true
+- name: 🆔v2ray1_ng 🔓 VL-WS-N/A ❔ XX down
+  network: ws
+  port: 80
+  server: ov-france1.09vpn.com
   type: vless
   udp: true
-  uuid: 95967c4e-f3ed-441c-b593-1b1e70f6154a
-- cipher: aes-256-gcm
-  name: 🇫🇷 法国 | FRA
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 167.17.64.128
-  type: ss
-  udp: true
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 🆔v2ray1_ng 🔒 VL-TCP- ❔ XX 118ms
-  port: 23576
-  reality-opts:
-    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
-    short-id: '01'
-  server: 62.210.91.2
-  servername: fuck.rkn
-  tls: true
-  type: vless
-  udp: true
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+  uuid: f5c47e9c-914a-4a91-a81e-a5a77bc10fc1
+  ws-opts:
+    headers:
+      Host: ov-france1.09vpn.com
+    path: /vless/
 proxy-groups:
 - name: PROXY
   proxies:
-  - vless-2163693793
-  - 🇫🇷 法国 | FRA
-  - 🆔v2ray1_ng 🔒 VL-TCP- ❔ XX 118ms
+  - 🆔v2ray1_ng 🔓 VL-WS-N/A ❔ XX down
   type: select
 rules:
 - MATCH,PROXY
