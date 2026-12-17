@@ -4,64 +4,54 @@ mode: rule
 port: 7890
 proxies:
 - cipher: aes-256-gcm
-  name: '🏳[www.v2nodes.com] ss- #5'
+  name: 🏳️ ShatakVPN 562350
   password: '123456'
   port: 5555
-  server: 8.216.9.217
+  server: 8.216.1.127
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 🏳️ ShatakVPN 639103
+  name: shadowsocks-2072887536
   password: '123456'
   port: 5555
-  server: 8.211.132.94
+  server: 8.216.8.0
   type: ss
   udp: true
-- name: hysteria2-2172291489
-  password: oracle_hy2_pass_2026
+- client-fingerprint: safari
+  flow: xtls-rprx-vision
+  name: vless-2115983735
+  port: 443
+  reality-opts:
+    public-key: Nc7wIydanjj4LtDZvMI6UKR5Tbt1Tl2RmCTPFVbR3EA
+    short-id: 9de0781494911ff3
+  server: 103.137.215.121
+  servername: www.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 7d68db13-75fc-4b2f-a2c6-e4923dc3d308
+- name: hysteria2-2063831135
+  password: u63SxILNwtrQZ7Y1ZrFaZfsA
   port: 8443
-  server: 129.225.181.46
+  server: 8.211.175.236
   skip-cert-verify: true
-  sni: 129.225.181.46,jp,jp
+  sni: 'off'
   type: hysteria2
 - cipher: aes-256-gcm
-  name: 🇯🇵[www.v2nodes.com] ss-JP-1625...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 163.8.44.9
-  type: ss
-  udp: true
-- name: hysteria2-2052923665
-  password: oracle_hy2_pass_2026
-  port: 8443
-  server: 129.225.181.46
-  skip-cert-verify: true
-  sni: bing.com
-  type: hysteria2
-- cipher: aes-256-gcm
-  name: 🏳️ ShatakVPN 763795
+  name: 🏳️ ShatakVPN 685911
   password: '123456'
   port: 5555
-  server: 8.216.15.46
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🏳️ ShatakVPN 116541
-  password: '123456'
-  port: 5555
-  server: 8.216.18.139
+  server: 47.91.31.150
   type: ss
   udp: true
 proxy-groups:
 - name: PROXY
   proxies:
-  - '🏳[www.v2nodes.com] ss- #5'
-  - 🏳️ ShatakVPN 639103
-  - hysteria2-2172291489
-  - 🇯🇵[www.v2nodes.com] ss-JP-1625...
-  - hysteria2-2052923665
-  - 🏳️ ShatakVPN 763795
-  - 🏳️ ShatakVPN 116541
+  - 🏳️ ShatakVPN 562350
+  - shadowsocks-2072887536
+  - vless-2115983735
+  - hysteria2-2063831135
+  - 🏳️ ShatakVPN 685911
   type: select
 rules:
 - MATCH,PROXY

@@ -3,17 +3,16 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
-- cipher: aes-256-gcm
-  name: 🇩🇪 德国 | DEU
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 107.149.35.18
-  type: ss
+- name: vless-2166218873
+  port: 8585
+  server: 65.109.182.74
+  type: vless
   udp: true
+  uuid: c57dfe75-f85d-45db-a59a-56ec1563ea84
 proxy-groups:
 - name: PROXY
   proxies:
-  - 🇩🇪 德国 | DEU
+  - vless-2166218873
   type: select
 rules:
 - MATCH,PROXY

@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "outbounds": [
+    {
+      "type": "vless",
+      "tag": "🇹🇭[www.v2nodes.com] vless-TH-1...",
+      "server": "aisplay.ais.co.th",
+      "server_port": 80,
+      "uuid": "1c5c61e1-af38-4424-a445-fe0f607de15c",
+      "transport": {
+        "type": "ws",
+        "path": "/put",
+        "headers": {
+          "Host": "ds6fb3q8fg3nh.cloudfront.net"
+        }
+      }
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    },
+    {
+      "type": "dns",
+      "tag": "dns-out"
+    }
+  ]
+}

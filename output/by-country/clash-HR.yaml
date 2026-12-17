@@ -5,25 +5,12 @@ port: 7890
 proxies:
 - client-fingerprint: random
   flow: xtls-rprx-vision
-  name: 🆔soskeynet 🔒 VL-TCP- 🇭🇷 HR 129ms
+  name: 🏳️ ShatakVPN 235172
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  server: 82.47.142.7
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: 🆔ar14n24b 🔒 VL-TCP- ❔ XX 128ms
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 82.47.142.7
+  server: 82.47.142.16
   servername: cloudflare.com
   tls: true
   type: vless
@@ -32,8 +19,7 @@ proxies:
 proxy-groups:
 - name: PROXY
   proxies:
-  - 🆔soskeynet 🔒 VL-TCP- 🇭🇷 HR 129ms
-  - 🆔ar14n24b 🔒 VL-TCP- ❔ XX 128ms
+  - 🏳️ ShatakVPN 235172
   type: select
 rules:
 - MATCH,PROXY

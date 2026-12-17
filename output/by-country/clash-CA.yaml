@@ -3,25 +3,11 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
-- cipher: aes-256-gcm
-  name: '🇨🇦[www.v2nodes.com] ss-CA-1559... #1'
-  password: cdBIDV42DCwnfIN
-  port: 8118
-  server: 51.79.85.185
-  type: ss
-  udp: true
-- cipher: rc4-md5
-  name: shadowsocks-1827964140
-  password: 14fFPrbezE3HDZzsMOr6
-  port: 8080
-  server: 138.197.141.58
-  type: ss
-  udp: true
 - alterId: 0
   cipher: auto
-  name: vmess-2170240985
-  port: 11371
-  server: 178.93.212.114
+  name: vmess-2173871802
+  port: 1270
+  server: 178.93.212.98
   servername: xmfhlpy.com
   tls: true
   type: vmess
@@ -29,9 +15,62 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: 🏳️ ShatakVPN 293655
+  name: vmess-2171221837
   port: 1270
-  server: 178.93.212.71
+  server: 178.93.212.233
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: 🇨🇦 加拿大 | CAN
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 178.93.212.52
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- cipher: aes-256-gcm
+  name: 🆔ar14n24b 🔒 SS-TCP-TLS ❔ XX 36ms
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 178.93.212.189
+  type: ss
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: vmess-2170751429
+  port: 1270
+  server: 178.93.212.98
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: vless-2176836276
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 178.93.212.52
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- alterId: 0
+  cipher: auto
+  name: vmess-2173871801
+  port: 1270
+  server: 178.93.212.116
   servername: xmfhlpy.com
   tls: true
   type: vmess
@@ -40,10 +79,13 @@ proxies:
 proxy-groups:
 - name: PROXY
   proxies:
-  - '🇨🇦[www.v2nodes.com] ss-CA-1559... #1'
-  - shadowsocks-1827964140
-  - vmess-2170240985
-  - 🏳️ ShatakVPN 293655
+  - vmess-2173871802
+  - vmess-2171221837
+  - 🇨🇦 加拿大 | CAN
+  - 🆔ar14n24b 🔒 SS-TCP-TLS ❔ XX 36ms
+  - vmess-2170751429
+  - vless-2176836276
+  - vmess-2173871801
   type: select
 rules:
 - MATCH,PROXY
