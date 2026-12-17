@@ -3,27 +3,27 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
-- client-fingerprint: chrome
+- client-fingerprint: random
   flow: xtls-rprx-vision
-  name: 🆔ar14n24b 🔒 VL-TCP- ❔ XX 139ms
-  port: 443
-  reality-opts:
-    public-key: DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY
-    short-id: 4fa44664f6a566d3
-  server: 31.59.159.25
-  servername: plk.milas.click
-  tls: true
-  type: vless
-  udp: true
-  uuid: c8d047d7-5818-4495-b1cb-99bf9e58cf68
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: vless-2173819588
+  name: 🆔soskeynet 🔒 VL-TCP- 🇭🇷 HR 129ms
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  server: 178.95.224.7
+  server: 82.47.142.7
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: 🆔ar14n24b 🔒 VL-TCP- ❔ XX 128ms
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 82.47.142.7
   servername: cloudflare.com
   tls: true
   type: vless
@@ -32,8 +32,8 @@ proxies:
 proxy-groups:
 - name: PROXY
   proxies:
-  - 🆔ar14n24b 🔒 VL-TCP- ❔ XX 139ms
-  - vless-2173819588
+  - 🆔soskeynet 🔒 VL-TCP- 🇭🇷 HR 129ms
+  - 🆔ar14n24b 🔒 VL-TCP- ❔ XX 128ms
   type: select
 rules:
 - MATCH,PROXY
