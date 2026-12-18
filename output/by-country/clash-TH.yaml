@@ -3,21 +3,20 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
-- name: 🇹🇭[www.v2nodes.com] vless-TH-1...
-  network: ws
-  port: 80
-  server: aisplay.ais.co.th
-  type: vless
+- alterId: 0
+  cipher: auto
+  name: vmess-2178360025
+  port: 11371
+  server: 158.173.247.130
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
   udp: true
-  uuid: 1c5c61e1-af38-4424-a445-fe0f607de15c
-  ws-opts:
-    headers:
-      Host: ds6fb3q8fg3nh.cloudfront.net
-    path: /put
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 proxy-groups:
 - name: PROXY
   proxies:
-  - 🇹🇭[www.v2nodes.com] vless-TH-1...
+  - vmess-2178360025
   type: select
 rules:
 - MATCH,PROXY

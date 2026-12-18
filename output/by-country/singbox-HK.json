@@ -3,41 +3,28 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "vless-2167775336",
-      "server": "210.0.244.253",
-      "server_port": 443,
-      "uuid": "29bd7fe5-59dd-4f34-becf-36b2f8527c52",
+      "tag": "vless-2175263150",
+      "server": "151.247.44.16",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "random"
         },
         "reality": {
           "enabled": true,
-          "public_key": "sHpcftFhtFlGhECuIQAzBTu2Cu2mrKF2Gs6rpSKIsUE",
-          "short_id": "ca82ffe0b09674f2"
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
         }
       }
     },
     {
-      "type": "vmess",
-      "tag": "🏳️ ShatakVPN 255388",
-      "server": "156.245.232.239",
-      "server_port": 35043,
-      "uuid": "b15e481d-17e4-41a8-84c2-23d4f0514d9a",
-      "security": "auto",
-      "alter_id": 0,
-      "transport": {
-        "type": "ws",
-        "path": "/",
-        "headers": {}
-      }
-    },
-    {
       "type": "trojan",
-      "tag": "trojan-2158904182",
+      "tag": "🔒 TR-TCP-TLS 🇭🇰 HK-185.14.47.138 443",
       "server": "185.14.47.138",
       "server_port": 443,
       "password": "UX82473651",
@@ -47,24 +34,54 @@
       }
     },
     {
+      "type": "vmess",
+      "tag": "vmess-2178360042",
+      "server": "87.83.171.8",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com"
+      }
+    },
+    {
       "type": "hysteria2",
-      "tag": "hysteria2-2170929264",
+      "tag": "hysteria2-2170929247",
+      "server": "202.146.222.29",
+      "server_port": 443,
+      "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
+      "tls": {
+        "enabled": true,
+        "server_name": "https%253a%252f%252ft.me%252fwangcai2%25d1%2580%25d2%25b9%25d2%25af%25d2%25b9%25d2%25af",
+        "insecure": true
+      }
+    },
+    {
+      "type": "hysteria2",
+      "tag": "hysteria2-2173262774",
       "server": "202.146.222.89",
       "server_port": 443,
       "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
       "tls": {
         "enabled": true,
-        "server_name": "https%25253a%25252f%25252ft.me%25252fclashv8%2525f0%25259f%252587%2525a8%2525f0%25259f%252587%2525b3",
+        "server_name": "vk.com%22",
         "insecure": true
       }
     },
     {
-      "type": "shadowsocks",
-      "tag": "shadowsocks-2176749232",
-      "server": "hk.juzivpn.icu",
-      "server_port": 2096,
-      "method": "chacha20-ietf-poly1305",
-      "password": "eb6cd4bc-8636-4326-bb56-00bbc1320de5"
+      "type": "vmess",
+      "tag": "vmess-2170268380",
+      "server": "151.247.44.6",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com"
+      }
     },
     {
       "type": "direct",

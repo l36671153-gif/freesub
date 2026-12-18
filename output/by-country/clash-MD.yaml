@@ -3,21 +3,14 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
-- cipher: aes-256-gcm
-  name: shadowsocks-2175252689
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 82.152.192.162
-  type: ss
-  udp: true
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: vless-2173363286
+  name: 🆔madshopx 🔒 VL-TCP- ❔ XX 100ms
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  server: 82.152.192.7
+  server: 158.173.196.71
   servername: cloudflare.com
   tls: true
   type: vless
@@ -26,8 +19,7 @@ proxies:
 proxy-groups:
 - name: PROXY
   proxies:
-  - shadowsocks-2175252689
-  - vless-2173363286
+  - 🆔madshopx 🔒 VL-TCP- ❔ XX 100ms
   type: select
 rules:
 - MATCH,PROXY

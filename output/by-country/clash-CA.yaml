@@ -5,67 +5,14 @@ port: 7890
 proxies:
 - alterId: 0
   cipher: auto
-  name: vmess-2173871802
+  name: vmess-2170240994
   port: 1270
-  server: 178.93.212.98
+  server: 178.93.212.71
   servername: xmfhlpy.com
   tls: true
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: vmess-2171221837
-  port: 1270
-  server: 178.93.212.233
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: 🇨🇦 加拿大 | CAN
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 178.93.212.52
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- cipher: aes-256-gcm
-  name: 🆔ar14n24b 🔒 SS-TCP-TLS ❔ XX 36ms
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 178.93.212.189
-  type: ss
-  udp: true
-- alterId: 0
-  cipher: auto
-  name: vmess-2170751429
-  port: 1270
-  server: 178.93.212.98
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: vless-2176836276
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 178.93.212.52
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - alterId: 0
   cipher: auto
   name: vmess-2173871801
@@ -76,16 +23,41 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: aes-256-gcm
+  name: 🏳️ ShatakVPN 532162
+  password: cdBIDV42DCwnfIN
+  port: 8118
+  server: 51.79.85.185
+  type: ss
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: vmess-2173871791
+  port: 11371
+  server: 178.93.212.195
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🏳️ ShatakVPN 885275
+  port: 11371
+  server: 178.93.212.168
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 proxy-groups:
 - name: PROXY
   proxies:
-  - vmess-2173871802
-  - vmess-2171221837
-  - 🇨🇦 加拿大 | CAN
-  - 🆔ar14n24b 🔒 SS-TCP-TLS ❔ XX 36ms
-  - vmess-2170751429
-  - vless-2176836276
+  - vmess-2170240994
   - vmess-2173871801
+  - 🏳️ ShatakVPN 532162
+  - vmess-2173871791
+  - 🏳️ ShatakVPN 885275
   type: select
 rules:
 - MATCH,PROXY
