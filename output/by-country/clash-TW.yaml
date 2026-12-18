@@ -3,13 +3,26 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
-- cipher: aes-256-gcm
-  name: shadowsocks-2174909785
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 136.176.200.18
-  type: ss
+- alterId: 0
+  cipher: auto
+  name: vmess-2179860529
+  port: 11371
+  server: 136.176.200.6
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
   udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: vmess-2179475663
+  port: 11371
+  server: 136.176.200.15
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
   name: vmess-2173250320
@@ -20,19 +33,12 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: hysteria2-2170104374
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  port: 443
-  server: 103.115.109.49
-  skip-cert-verify: true
-  sni: https%25253a%25252f%25252ft.me%25252fwangcai2%2525f0%25259f%252587%2525a8%2525f0%25259f%252587%2525b3
-  type: hysteria2
 proxy-groups:
 - name: PROXY
   proxies:
-  - shadowsocks-2174909785
+  - vmess-2179860529
+  - vmess-2179475663
   - vmess-2173250320
-  - hysteria2-2170104374
   type: select
 rules:
 - MATCH,PROXY

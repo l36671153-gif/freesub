@@ -3,25 +3,33 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
-- name: trojan-2158904172
+- name: trojan-2155585579
+  password: UX82473651
+  port: 443
+  server: 87.121.33.206
+  sni: inviting-serval.otter826.click
+  type: trojan
+  udp: true
+- name: trojan-2152878352
   password: UX82473651
   port: 443
   server: liked-doe.otter826.click
   sni: liked-doe.otter826.click
   type: trojan
   udp: true
-- name: trojan-2155860644
+- name: trojan-2152929224
   password: UX82473651
   port: 443
-  server: liked-doe.otter826.click
+  server: 87.121.33.34
   sni: liked-doe.otter826.click
   type: trojan
   udp: true
 proxy-groups:
 - name: PROXY
   proxies:
-  - trojan-2158904172
-  - trojan-2155860644
+  - trojan-2155585579
+  - trojan-2152878352
+  - trojan-2152929224
   type: select
 rules:
 - MATCH,PROXY

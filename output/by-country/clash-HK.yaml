@@ -3,69 +3,52 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: vless-2175263150
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 151.247.44.16
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- name: 🔒 TR-TCP-TLS 🇭🇰 HK-185.14.47.138 443
-  password: UX82473651
-  port: 443
-  server: 185.14.47.138
-  sni: peaceful-lamprey.otter826.click
-  type: trojan
-  udp: true
-- alterId: 0
-  cipher: auto
-  name: vmess-2178360042
-  port: 1270
-  server: 87.83.171.8
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: hysteria2-2170929247
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  port: 443
-  server: 202.146.222.29
-  skip-cert-verify: true
-  sni: https%253a%252f%252ft.me%252fwangcai2%25d1%2580%25d2%25b9%25d2%25af%25d2%25b9%25d2%25af
-  type: hysteria2
-- name: hysteria2-2173262774
+- name: hysteria2-2074642000
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   port: 443
   server: 202.146.222.89
   skip-cert-verify: true
-  sni: vk.com%22
+  sni: https%253a%252f%252ft.me%252fclashv8%25f0%259f%2587%25a8%25f0%259f%2587%25b3
   type: hysteria2
+- name: 🏳️ ShatakVPN 416522
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  port: 443
+  server: 202.146.222.29
+  skip-cert-verify: true
+  sni: 202.146.222.29
+  type: hysteria2
+- cipher: aes-256-gcm
+  name: shadowsocks-2170448619
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.247.44.9
+  type: ss
+  udp: true
 - alterId: 0
   cipher: auto
-  name: vmess-2170268380
+  name: vmess-2179475687
   port: 11371
-  server: 151.247.44.6
+  server: 151.247.44.15
   servername: xmfhlpy.com
   tls: true
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: hysteria2-2170929256
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  port: 443
+  server: 202.146.222.29
+  skip-cert-verify: true
+  sni: https%253a%252f%252ft.me%252fwangcai2
+  type: hysteria2
 proxy-groups:
 - name: PROXY
   proxies:
-  - vless-2175263150
-  - 🔒 TR-TCP-TLS 🇭🇰 HK-185.14.47.138 443
-  - vmess-2178360042
-  - hysteria2-2170929247
-  - hysteria2-2173262774
-  - vmess-2170268380
+  - hysteria2-2074642000
+  - 🏳️ ShatakVPN 416522
+  - shadowsocks-2170448619
+  - vmess-2179475687
+  - hysteria2-2170929256
   type: select
 rules:
 - MATCH,PROXY
