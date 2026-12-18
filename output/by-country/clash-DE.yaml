@@ -3,20 +3,32 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
-- client-fingerprint: chrome
-  name: 🔒 VL-WS-TLS 🇺🇸 US-162.159.152.118 2083
-  network: ws
-  port: 2083
-  server: 162.159.152.118
-  servername: site.check-looks.space
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: 🇩🇪 德国 | DEU
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 64.204.147.178
+  servername: cloudflare.com
   tls: true
   type: vless
   udp: true
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  ws-opts:
-    headers:
-      Host: site.check-looks.space
-    path: /
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🆔configx2ray 🔒 VL-TCP- ❔ XX 96ms
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 217.216.242.7
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - client-fingerprint: chrome
   name: 🔒 VL-WS-TLS 🏴‍☠️ NA-172.64.150.205 2083
   network: ws
@@ -31,11 +43,26 @@ proxies:
     headers:
       Host: site.check-looks.space
     path: /
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🆔ar14n24b 🔒 VL-TCP- ❔ XX 95ms
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 217.216.242.7
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 proxy-groups:
 - name: PROXY
   proxies:
-  - 🔒 VL-WS-TLS 🇺🇸 US-162.159.152.118 2083
+  - 🇩🇪 德国 | DEU
+  - 🆔configx2ray 🔒 VL-TCP- ❔ XX 96ms
   - 🔒 VL-WS-TLS 🏴‍☠️ NA-172.64.150.205 2083
+  - 🆔ar14n24b 🔒 VL-TCP- ❔ XX 95ms
   type: select
 rules:
 - MATCH,PROXY

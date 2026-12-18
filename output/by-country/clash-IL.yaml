@@ -5,21 +5,21 @@ port: 7890
 proxies:
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 🏳️ ShatakVPN 392647
+  name: vless-2165841846
   port: 443
   reality-opts:
-    public-key: 3Z5GjsUKeiLet6VwOQAGtOWJIad-XDEfFXu58HBc6Do
-    short-id: a0965d38b04e
-  server: 178.130.46.77
-  servername: www.netlify.com
+    public-key: 8eXftARun6KH38UZhuqIfPR1VF2DLS9RMBZEnF5k6To
+    short-id: a3a578ab
+  server: 185.95.231.156
+  servername: www.apple.com
   tls: true
   type: vless
   udp: true
-  uuid: f4e6c89d-42e8-4a96-9a29-99645f97f755
+  uuid: 1f8cf47a-b66a-4916-979f-26edfcf44eea
 proxy-groups:
 - name: PROXY
   proxies:
-  - 🏳️ ShatakVPN 392647
+  - vless-2165841846
   type: select
 rules:
 - MATCH,PROXY

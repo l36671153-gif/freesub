@@ -4,16 +4,16 @@ mode: rule
 port: 7890
 proxies:
 - cipher: aes-256-gcm
-  name: shadowsocks-2174909742
+  name: shadowsocks-2174909739
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 155.117.215.18
+  server: 155.117.215.9
   type: ss
   udp: true
 proxy-groups:
 - name: PROXY
   proxies:
-  - shadowsocks-2174909742
+  - shadowsocks-2174909739
   type: select
 rules:
 - MATCH,PROXY
