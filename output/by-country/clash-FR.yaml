@@ -3,25 +3,23 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
-- cipher: aes-256-gcm
-  name: '🏳[www.v2nodes.com] ss- #9'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.109.228.210
-  type: ss
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: 🆔ar14n24b 🔒 VL-TCP- ❔ XX 123ms
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 178.92.58.25
+  servername: cloudflare.com
+  tls: true
+  type: vless
   udp: true
-- name: 🏳️ ShatakVPN 629097
-  password: dongtaiwang.com
-  port: 22000
-  server: 62.210.124.146
-  skip-cert-verify: true
-  sni: www.microsoft.com
-  type: hysteria2
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 proxy-groups:
 - name: PROXY
   proxies:
-  - '🏳[www.v2nodes.com] ss- #9'
-  - 🏳️ ShatakVPN 629097
+  - 🆔ar14n24b 🔒 VL-TCP- ❔ XX 123ms
   type: select
 rules:
 - MATCH,PROXY

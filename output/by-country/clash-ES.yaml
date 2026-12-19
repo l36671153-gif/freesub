@@ -3,14 +3,34 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
+- cipher: chacha20-ietf-poly1305
+  name: 🇪🇸[www.v2nodes.com] ss-ES-1443...
+  password: qItG8SueYQcP
+  port: 443
+  server: 108.181.121.170
+  type: ss
+  udp: true
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 🆔ar14n24b 🔒 VL-- ❔ XX 119ms
+  name: 🆔ar14n24b 🔒 VL-TCP- ❔ XX 139ms
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  server: 93.177.115.79
+  server: 80.174.120.16
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🆔soskeynet 🔒 VL-- 🇪🇸 ES 130ms
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 93.177.115.88
   servername: cloudflare.com
   tls: true
   type: vless
@@ -19,7 +39,9 @@ proxies:
 proxy-groups:
 - name: PROXY
   proxies:
-  - 🆔ar14n24b 🔒 VL-- ❔ XX 119ms
+  - 🇪🇸[www.v2nodes.com] ss-ES-1443...
+  - 🆔ar14n24b 🔒 VL-TCP- ❔ XX 139ms
+  - 🆔soskeynet 🔒 VL-- 🇪🇸 ES 130ms
   type: select
 rules:
 - MATCH,PROXY

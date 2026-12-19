@@ -3,55 +3,44 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
-- alterId: 0
-  cipher: auto
-  name: vmess-2063565794
-  network: ws
-  port: 8880
-  server: 161.33.20.255
-  type: vmess
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: vless-2046935360
+  port: 443
+  reality-opts:
+    public-key: 99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8
+    short-id: 684c7531e599dec0
+  server: 158.101.151.157
+  servername: www.microsoft.com
+  tls: true
+  type: vless
   udp: true
-  uuid: e0856508-d693-450a-a099-455091dc4f25
-  ws-opts:
-    headers: {}
-    path: /e0856508-d693-450a-a099-455091dc4f25-vm
-- name: hysteria2-1853341683
-  password: u63SxILNwtrQZ7Y1ZrFaZfsA
+  uuid: 66171cbe-0b4b-4b24-99f6-d5a822f4dc9a
+- name: hysteria2-2140132017
+  password: oracle_hy2_pass_2026
   port: 8443
-  server: 8.211.175.236
+  server: 129.225.181.46
   skip-cert-verify: true
-  sni: bing.com
+  sni: off%2cjp
+  type: hysteria2
+- name: hysteria2-2178810326
+  password: oracle_hy2_pass_2026
+  port: 8443
+  server: 129.225.181.46
+  skip-cert-verify: true
+  sni: off%2cjp%2cjp
   type: hysteria2
 - alterId: 0
   cipher: auto
-  name: vmess-2184830601
-  port: 11371
-  server: 82.47.148.33
+  name: vmess-2186051548
+  port: 1270
+  server: 82.47.148.26
   servername: xmfhlpy.com
   tls: true
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: hysteria2-2076600409
-  password: oracle_hy2_pass_2026
-  port: 8443
-  server: 129.225.181.46
-  skip-cert-verify: true
-  sni: 'off'
-  type: hysteria2
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: vless-2183558626
-  port: 46977
-  reality-opts:
-    public-key: RWTIBtxJhuppZnWJWtQqYNlAIwHGPJt5m52lLdMLBB0
-  server: 177.3.88.104
-  servername: www.amazon.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 5ace207a-c6e5-4d76-9341-c0726e628fe1
-- name: trojan-2161100465
+- name: trojan-2155860653
   password: UX82473651
   port: 443
   server: logical-kodiak.otter826.click
@@ -59,22 +48,45 @@ proxies:
   type: trojan
   udp: true
 - cipher: aes-256-gcm
-  name: shadowsocks-2072966359
+  name: 🏳️ ShatakVPN 166430
   password: '123456'
   port: 5555
-  server: 8.209.196.11
+  server: 8.209.197.190
+  type: ss
+  udp: true
+- name: trojan-2152878351
+  password: UX82473651
+  port: 443
+  server: logical-kodiak.otter826.click
+  sni: logical-kodiak.otter826.click
+  type: trojan
+  udp: true
+- name: hysteria2-2128485257
+  password: u63SxILNwtrQZ7Y1ZrFaZfsA
+  port: 8443
+  server: 8.211.175.236
+  skip-cert-verify: true
+  sni: off,jp
+  type: hysteria2
+- cipher: aes-256-gcm
+  name: 🏳️ ShatakVPN 344913
+  password: '123456'
+  port: 5555
+  server: 8.216.18.173
   type: ss
   udp: true
 proxy-groups:
 - name: PROXY
   proxies:
-  - vmess-2063565794
-  - hysteria2-1853341683
-  - vmess-2184830601
-  - hysteria2-2076600409
-  - vless-2183558626
-  - trojan-2161100465
-  - shadowsocks-2072966359
+  - vless-2046935360
+  - hysteria2-2140132017
+  - hysteria2-2178810326
+  - vmess-2186051548
+  - trojan-2155860653
+  - 🏳️ ShatakVPN 166430
+  - trojan-2152878351
+  - hysteria2-2128485257
+  - 🏳️ ShatakVPN 344913
   type: select
 rules:
 - MATCH,PROXY
