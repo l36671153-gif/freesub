@@ -3,68 +3,39 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
-- name: hysteria2-1853489155
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  port: 443
-  server: 202.146.222.29
-  skip-cert-verify: true
-  sni: https3a2f2ft.me2fwangcai2efa3bfc3bcc3a1
-  type: hysteria2
-- name: hysteria2-2074641992
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  port: 443
-  server: 202.146.222.29
-  skip-cert-verify: true
-  sni: https%3a%2f%2ft.me%2fwangcai2%c3%bc%c3%a1%c2%ae%c3%bc%c3%a1
-  type: hysteria2
-- name: 🏳️ ShatakVPN 395653
-  password: UX82473651
-  port: 443
-  server: 185.14.47.138
-  sni: peaceful-lamprey.otter826.click
-  type: trojan
-  udp: true
-- name: trojan-2158695930
-  password: UX82473651
-  port: 443
-  server: peaceful-lamprey.otter826.click
-  sni: peaceful-lamprey.otter826.click
-  type: trojan
-  udp: true
 - alterId: 0
   cipher: auto
-  name: vmess-2173871805
+  name: 🏳️ ShatakVPN 161632
   port: 1270
-  server: 151.247.44.17
+  server: 151.247.44.8
   servername: xmfhlpy.com
   tls: true
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: hysteria2-2074642015
+- alterId: 0
+  cipher: auto
+  name: vmess-2171045213
+  port: 1270
+  server: 151.247.44.8
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: hysteria2-2170929250
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   port: 443
   server: 202.146.222.29
   skip-cert-verify: true
-  sni: https%3a%2f%2ft.me%2fwangcai2%c3%b0%c2%9f%c2%87%c3%b0%c2%9f%c2%87
-  type: hysteria2
-- name: hysteria2-2170929238
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  port: 443
-  server: 202.146.222.89
-  skip-cert-verify: true
-  sni: https%253a%252f%252ft.me%252fclashv8%255cu0001f1e8%255cu0001f1f3
+  sni: https%253a%252f%252ft.me%252fwangcai2%25e2%2589%25a1%25c6%2592%25c3%25a7%25c2%25bf%25e2%2589%25a1%25c6%2592%25c3%25a7%25e2%2594%2582
   type: hysteria2
 proxy-groups:
 - name: PROXY
   proxies:
-  - hysteria2-1853489155
-  - hysteria2-2074641992
-  - 🏳️ ShatakVPN 395653
-  - trojan-2158695930
-  - vmess-2173871805
-  - hysteria2-2074642015
-  - hysteria2-2170929238
+  - 🏳️ ShatakVPN 161632
+  - vmess-2171045213
+  - hysteria2-2170929250
   type: select
 rules:
 - MATCH,PROXY
