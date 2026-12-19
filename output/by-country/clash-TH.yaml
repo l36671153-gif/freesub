@@ -3,33 +3,21 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
-- name: vless-2140398669
+- name: vless-2165026346
   network: ws
   port: 80
   server: aisplay.ais.co.th
   type: vless
   udp: true
-  uuid: 1c5c61e1-af38-4424-a445-fe0f607de15c
+  uuid: 376a3c7f-f765-403d-ab16-b8ff7fed1f1a
   ws-opts:
     headers:
-      Host: ds6fb3q8fg3nh.cloudfront.net
-    path: /put
-- name: vless-2169036142
-  network: ws
-  port: 80
-  server: aisplay.ais.co.th
-  type: vless
-  udp: true
-  uuid: 12a4595e-70f1-4bbe-8ae8-eae3363c4891
-  ws-opts:
-    headers:
-      Host: dz1wsoabehhmc.cloudfront.net
-    path: /ggf
+      Host: d37bawnvqx75hf.cloudfront.net
+    path: /yay
 proxy-groups:
 - name: PROXY
   proxies:
-  - vless-2140398669
-  - vless-2169036142
+  - vless-2165026346
   type: select
 rules:
 - MATCH,PROXY

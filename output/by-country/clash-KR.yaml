@@ -3,41 +3,7 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: vless-2184369648
-  port: 20105
-  reality-opts:
-    public-key: o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg
-    short-id: c6c33208
-  server: amveso5ye.szf-1ebtukit4v5o-node.552213.xyz
-  servername: makona.is
-  tls: true
-  type: vless
-  udp: true
-  uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
-- name: hysteria2-2169103705
-  password: 1671a252e2a97dc2bda4e515475931da
-  port: 50160
-  server: 132.226.226.189
-  skip-cert-verify: true
-  sni: 132.226.226.189%2ckr
-  type: hysteria2
-- name: hysteria2-2171505928
-  password: 1671a252e2a97dc2bda4e515475931da
-  port: 50160
-  server: 132.226.226.189
-  skip-cert-verify: true
-  sni: 132.226.226.189,kr,kr
-  type: hysteria2
-- cipher: aes-256-gcm
-  name: shadowsocks-2175252826
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 141.164.37.134
-  type: ss
-  udp: true
-- name: vless-1936418362
+- name: vless-2144742126
   network: ws
   port: 25555
   server: 152.69.226.63
@@ -47,28 +13,10 @@ proxies:
   ws-opts:
     headers: {}
     path: /
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🏳️ ShatakVPN 695992
-  port: 443
-  reality-opts:
-    public-key: Q_N-kqitydYrE6X3Z4luYHH2YFpE1aIK8sd9hcOP03w
-    short-id: 48a23b8e56c6a285
-  server: 203.227.191.97
-  servername: www.apple.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: a816c16c-e49c-4504-b57c-8b984ba79c65
 proxy-groups:
 - name: PROXY
   proxies:
-  - vless-2184369648
-  - hysteria2-2169103705
-  - hysteria2-2171505928
-  - shadowsocks-2175252826
-  - vless-1936418362
-  - 🏳️ ShatakVPN 695992
+  - vless-2144742126
   type: select
 rules:
 - MATCH,PROXY

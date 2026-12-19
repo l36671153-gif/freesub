@@ -3,14 +3,74 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
-- client-fingerprint: random
+- client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 🇩🇪 德国 | DEU
+  name: 🏳️ ShatakVPN 167642
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  server: 64.204.147.178
+  server: 217.216.246.7
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- name: '@OutlineReleasedKey #3'
+  password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
+  port: 443
+  server: 31.58.118.183
+  skip-cert-verify: false
+  sni: dc1.evilnet.lat
+  type: hysteria2
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: 🆔configx2ray 🔒 VL-TCP- ❔ XX 109ms
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 217.216.242.7
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: unsafe
+  name: 🔒 VL-WS-TLS 🏴‍☠️ NA-172.67.177.146 8443
+  network: ws
+  port: 8443
+  server: 172.67.177.146
+  servername: swzwi9e2ucjs.ofkqzf-g24wjgkhd31.workers.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: 50414e45-4c5f-5a45-5553-02f655f579ee
+  ws-opts:
+    headers:
+      Host: swzwi9e2ucjs.ofkqzf-g24wjgkhd31.workers.dev
+    path: /stream/PANEL_ZEUS/02f655f579ee
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: 🏳️ ShatakVPN 174612
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 79.127.141.110
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: 🏳️ ShatakVPN 118394
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 82.153.62.152
   servername: cloudflare.com
   tls: true
   type: vless
@@ -30,39 +90,29 @@ proxies:
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - client-fingerprint: chrome
-  name: 🔒 VL-WS-TLS 🏴‍☠️ NA-172.64.150.205 2083
-  network: ws
-  port: 2083
-  server: 172.64.150.205
-  servername: site.check-looks.space
-  tls: true
-  type: vless
-  udp: true
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  ws-opts:
-    headers:
-      Host: site.check-looks.space
-    path: /
-- client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 🆔ar14n24b 🔒 VL-TCP- ❔ XX 95ms
-  port: 52014
+  name: 🏳️ ShatakVPN 303333
+  port: 443
   reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 217.216.242.7
-  servername: cloudflare.com
+    public-key: XlmKBwO7OHMchXlNNntDNZ9de946d3_2ot8R-mPZmXE
+    short-id: a7eaa85e1caf87f3
+  server: 78.47.57.251
+  servername: www.asus.com
   tls: true
   type: vless
   udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  uuid: df51af29-7422-4aa7-84ce-6b3a02f06572
 proxy-groups:
 - name: PROXY
   proxies:
-  - 🇩🇪 德国 | DEU
+  - 🏳️ ShatakVPN 167642
+  - '@OutlineReleasedKey #3'
+  - 🆔configx2ray 🔒 VL-TCP- ❔ XX 109ms
+  - 🔒 VL-WS-TLS 🏴‍☠️ NA-172.67.177.146 8443
+  - 🏳️ ShatakVPN 174612
+  - 🏳️ ShatakVPN 118394
   - 🆔configx2ray 🔒 VL-TCP- ❔ XX 96ms
-  - 🔒 VL-WS-TLS 🏴‍☠️ NA-172.64.150.205 2083
-  - 🆔ar14n24b 🔒 VL-TCP- ❔ XX 95ms
+  - 🏳️ ShatakVPN 303333
   type: select
 rules:
 - MATCH,PROXY
