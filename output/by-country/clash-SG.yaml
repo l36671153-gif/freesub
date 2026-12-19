@@ -5,7 +5,20 @@ port: 7890
 proxies:
 - client-fingerprint: safari
   flow: xtls-rprx-vision
-  name: vless-2150323701
+  name: vless-2150166777
+  port: 443
+  reality-opts:
+    public-key: lRT7oW-CFYOSZ6xr-e3vF4eMb1ieDO05vTpO0CA18wI
+    short-id: 3694f3a8e358a29d
+  server: 66.90.116.135
+  servername: www.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 6b9aec02-7ea9-4760-bbfa-738341571e01
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: vless-2150581895
   port: 443
   reality-opts:
     public-key: lRT7oW-CFYOSZ6xr-e3vF4eMb1ieDO05vTpO0CA18wI
@@ -18,17 +31,57 @@ proxies:
   uuid: 6b9aec02-7ea9-4760-bbfa-738341571e01
 - alterId: 0
   cipher: auto
-  name: vmess-2170435574
-  port: 11371
-  server: 178.83.114.15
-  servername: xmfhlpy.com
-  tls: true
+  name: vmess-2076108514
+  port: 18000
+  server: 149.88.23.207
   type: vmess
   udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- client-fingerprint: chrome
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+- client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: 🏳️ ShatakVPN 861783
+  name: vless-2112128478
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 149.88.106.72
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- alterId: 0
+  cipher: auto
+  name: vmess-2079902321
+  port: 18000
+  server: 149.88.23.207
+  type: vmess
+  udp: true
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+- client-fingerprint: safari
+  flow: xtls-rprx-vision
+  name: vless-2144041485
+  port: 443
+  reality-opts:
+    public-key: lRT7oW-CFYOSZ6xr-e3vF4eMb1ieDO05vTpO0CA18wI
+    short-id: 3694f3a8e358a29d
+  server: 66.90.116.135
+  servername: www.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 6b9aec02-7ea9-4760-bbfa-738341571e01
+- alterId: 0
+  cipher: auto
+  name: vmess-1842122479
+  port: 18000
+  server: 149.88.23.207
+  type: vmess
+  udp: true
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: vless-2127156349
   port: 443
   reality-opts:
     public-key: 2dvgcrQcd_fUuwvazFFZDi-MfTApR90cxoWlNooJl3I
@@ -41,9 +94,9 @@ proxies:
   uuid: 29fa207c-e157-4aac-b0fb-1eda28031788
 - alterId: 0
   cipher: auto
-  name: vmess-2173250311
-  port: 11371
-  server: 178.83.114.24
+  name: 🏳️ ShatakVPN 216087
+  port: 1270
+  server: 178.83.114.26
   servername: xmfhlpy.com
   tls: true
   type: vmess
@@ -51,7 +104,25 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: vmess-2173250318
+  name: vmess-2174747828
+  port: 11371
+  server: 178.83.114.114
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: vmess-1842122475
+  port: 18000
+  server: 149.88.23.202
+  type: vmess
+  udp: true
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+- alterId: 0
+  cipher: auto
+  name: vmess-2173871773
   port: 1270
   server: 178.83.114.17
   servername: xmfhlpy.com
@@ -59,37 +130,43 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- client-fingerprint: safari
-  flow: xtls-rprx-vision
-  name: vless-2116347075
-  port: 443
-  reality-opts:
-    public-key: 2dvgcrQcd_fUuwvazFFZDi-MfTApR90cxoWlNooJl3I
-    short-id: e148f71a25c7f167
-  server: 66.90.116.78
-  servername: www.apple.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 29fa207c-e157-4aac-b0fb-1eda28031788
 - alterId: 0
   cipher: auto
-  name: vmess-1853354966
-  port: 18000
-  server: 149.88.23.202
+  name: 🏳️ ShatakVPN 834192
+  port: 1270
+  server: 178.83.114.44
+  servername: xmfhlpy.com
+  tls: true
   type: vmess
   udp: true
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🏳️ ShatakVPN 252224
+  port: 1270
+  server: 178.83.114.35
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 proxy-groups:
 - name: PROXY
   proxies:
-  - vless-2150323701
-  - vmess-2170435574
-  - 🏳️ ShatakVPN 861783
-  - vmess-2173250311
-  - vmess-2173250318
-  - vless-2116347075
-  - vmess-1853354966
+  - vless-2150166777
+  - vless-2150581895
+  - vmess-2076108514
+  - vless-2112128478
+  - vmess-2079902321
+  - vless-2144041485
+  - vmess-1842122479
+  - vless-2127156349
+  - 🏳️ ShatakVPN 216087
+  - vmess-2174747828
+  - vmess-1842122475
+  - vmess-2173871773
+  - 🏳️ ShatakVPN 834192
+  - 🏳️ ShatakVPN 252224
   type: select
 rules:
 - MATCH,PROXY

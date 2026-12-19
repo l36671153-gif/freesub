@@ -5,9 +5,9 @@ port: 7890
 proxies:
 - alterId: 0
   cipher: auto
-  name: 🏳️ ShatakVPN 418788
-  port: 1270
-  server: 178.93.212.152
+  name: 🏳️ ShatakVPN 421155
+  port: 11371
+  server: 178.93.212.168
   servername: xmfhlpy.com
   tls: true
   type: vmess
@@ -15,12 +15,12 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: vless-2183403560
+  name: vless-2179118280
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  server: 178.93.212.97
+  server: 178.93.212.187
   servername: cloudflare.com
   tls: true
   type: vless
@@ -28,34 +28,18 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - alterId: 0
   cipher: auto
-  name: vmess-2170751428
-  port: 1270
-  server: 178.93.212.143
-  servername: xmfhlpy.com
-  tls: true
+  name: vmess-2170113049
+  port: 18000
+  server: 23.162.200.198
   type: vmess
   udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: vless-2185626688
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 178.93.212.97
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
 proxy-groups:
 - name: PROXY
   proxies:
-  - 🏳️ ShatakVPN 418788
-  - vless-2183403560
-  - vmess-2170751428
-  - vless-2185626688
+  - 🏳️ ShatakVPN 421155
+  - vless-2179118280
+  - vmess-2170113049
   type: select
 rules:
 - MATCH,PROXY
