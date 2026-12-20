@@ -3,52 +3,63 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
-- name: trojan-2158904182
-  password: UX82473651
-  port: 443
-  server: 185.14.47.138
-  sni: peaceful-lamprey.otter826.click
-  type: trojan
-  udp: true
-- name: hysteria2-2170929245
+- name: hysteria2-2170929242
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   port: 443
   server: 202.146.222.29
   skip-cert-verify: true
-  sni: https%253a%252f%252ft.me%252fwangcai2%25c3%25b0%25c2%259f%25c2%2587%25c3%25b0%25c2%259f%25c2%2587
+  sni: https%253a%252f%252ft.me%252fwangcai2%25c3%25b0%25c2%25a8%25c3%25b0%25c2%25b3
+  type: hysteria2
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: vless-2170321898
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 151.247.44.7
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- name: hysteria2-2074642024
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  port: 443
+  server: 202.146.222.29
+  skip-cert-verify: true
+  sni: https%3a%2f%2ft.me%2fwangcai2%c3%bc%c3%a1
   type: hysteria2
 - alterId: 0
   cipher: auto
-  name: vmess-2171045213
+  name: vmess-2173250315
   port: 1270
-  server: 151.247.44.8
+  server: 151.247.44.17
   servername: xmfhlpy.com
   tls: true
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: hysteria2-2170929241
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+- client-fingerprint: chrome
+  name: vless-2196106533
   port: 443
-  server: 202.146.222.29
-  skip-cert-verify: true
-  sni: https%253a%252f%252ft.me%252fwangcai2%25ef%25a3%25bf%25c3%25bc%25c3%25a1%25c2%25ae%25ef%25a3%25bf%25c3%25bc%25c3%25a1%25e2%2589%25a5
-  type: hysteria2
-- name: hysteria2-2163650205
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  port: 443
-  server: 202.146.222.29
-  skip-cert-verify: true
-  sni: https%253a%252f%252ft.me%252fwangcai2%25c3%25bc%25c3%25a1
-  type: hysteria2
+  reality-opts:
+    public-key: sHpcftFhtFlGhECuIQAzBTu2Cu2mrKF2Gs6rpSKIsUE
+    short-id: ca82ffe0b09674f2
+  server: 210.0.244.253
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 29bd7fe5-59dd-4f34-becf-36b2f8527c52
 proxy-groups:
 - name: PROXY
   proxies:
-  - trojan-2158904182
-  - hysteria2-2170929245
-  - vmess-2171045213
-  - hysteria2-2170929241
-  - hysteria2-2163650205
+  - hysteria2-2170929242
+  - vless-2170321898
+  - hysteria2-2074642024
+  - vmess-2173250315
+  - vless-2196106533
   type: select
 rules:
 - MATCH,PROXY

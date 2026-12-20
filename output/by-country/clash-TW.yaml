@@ -3,39 +3,33 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
-- alterId: 0
-  cipher: auto
-  name: vmess-2178360063
-  port: 1270
-  server: 136.176.200.8
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
+- cipher: aes-256-gcm
+  name: shadowsocks-2169787297
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 136.176.200.9
+  type: ss
   udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: vmess-2174747838
-  port: 11371
-  server: 136.176.200.15
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: 🏳️ ShatakVPN 948914
+- name: hysteria2-1828372303
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   port: 443
-  server: 103.115.109.49
+  server: vpn-tw-002.fastervpn.world
   skip-cert-verify: true
-  sni: https://t.me/oneclickvpnkeys
+  sni: vpn-tw-002.fastervpn.world\u0026insecure=1\u0026allowinsecure=1
   type: hysteria2
+- cipher: aes-256-gcm
+  name: 🆔soskeynet 🔒 SS-TCP-TLS 🇹🇼 TW 130ms
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 136.176.200.9
+  type: ss
+  udp: true
 proxy-groups:
 - name: PROXY
   proxies:
-  - vmess-2178360063
-  - vmess-2174747838
-  - 🏳️ ShatakVPN 948914
+  - shadowsocks-2169787297
+  - hysteria2-1828372303
+  - 🆔soskeynet 🔒 SS-TCP-TLS 🇹🇼 TW 130ms
   type: select
 rules:
 - MATCH,PROXY

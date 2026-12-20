@@ -3,11 +3,18 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
+- cipher: aes-256-gcm
+  name: 🏳️ ShatakVPN 967920
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 178.95.224.9
+  type: ss
+  udp: true
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 🔒 VL-TCP-TLS 🇫🇷 FR-78.232.2.237 443
+  name: 🔒 VL-TCP-TLS 🇫🇷 FR-78.232.6.168 443
   port: 443
-  server: 78.232.2.237
+  server: 78.232.6.168
   servername: a7hyvz.qevdul.ir
   tls: true
   type: vless
@@ -16,7 +23,8 @@ proxies:
 proxy-groups:
 - name: PROXY
   proxies:
-  - 🔒 VL-TCP-TLS 🇫🇷 FR-78.232.2.237 443
+  - 🏳️ ShatakVPN 967920
+  - 🔒 VL-TCP-TLS 🇫🇷 FR-78.232.6.168 443
   type: select
 rules:
 - MATCH,PROXY

@@ -3,49 +3,16 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
-- alterId: 0
-  cipher: auto
-  name: vmess-2193757721
-  port: 1270
-  server: 82.47.148.26
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
+- cipher: aes-256-gcm
+  name: 🇯🇵[www.v2nodes.com] ss-JP-1625...
+  password: '123456'
+  port: 5555
+  server: 8.211.174.60
+  type: ss
   udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: hysteria2-2169428474
-  password: u63SxILNwtrQZ7Y1ZrFaZfsA
-  port: 8443
-  server: 8.211.175.236
-  skip-cert-verify: true
-  sni: off,jp,jp
-  type: hysteria2
-- alterId: 0
-  cipher: auto
-  name: vmess-2184830601
-  port: 11371
-  server: 82.47.148.33
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: vless-2179880793
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 82.47.148.25
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: vless-2029266412
+  name: vless-2046935360
   port: 443
   reality-opts:
     public-key: 99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8
@@ -56,9 +23,66 @@ proxies:
   type: vless
   udp: true
   uuid: 66171cbe-0b4b-4b24-99f6-d5a822f4dc9a
-- client-fingerprint: safari
+- cipher: aes-256-gcm
+  name: 🏳️ ShatakVPN 250885
+  password: '123456'
+  port: 5555
+  server: 8.216.17.52
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #16'
+  password: '123456'
+  port: 5555
+  server: 47.74.18.249
+  type: ss
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: vmess-2176753219
+  port: 1270
+  server: 163.8.44.8
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: trojan-2184803310
+  password: UX82473651
+  port: 443
+  server: logical-kodiak.otter826.click
+  sni: logical-kodiak.otter826.click
+  type: trojan
+  udp: true
+- client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: vless-2116347080
+  name: vless-2023179322
+  port: 443
+  reality-opts:
+    public-key: 99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8
+    short-id: 684c7531e599dec0
+  server: 158.101.151.157
+  servername: www.microsoft.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 66171cbe-0b4b-4b24-99f6-d5a822f4dc9a
+- alterId: 0
+  cipher: auto
+  name: vmess-2075662569
+  network: ws
+  port: 8880
+  server: 161.33.20.255
+  type: vmess
+  udp: true
+  uuid: e0856508-d693-450a-a099-455091dc4f25
+  ws-opts:
+    headers:
+      Host: 161.33.20.255
+    path: e0856508-d693-450a-a099-455091dc4f25-vm
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: vless-2139147224
   port: 443
   reality-opts:
     public-key: Nc7wIydanjj4LtDZvMI6UKR5Tbt1Tl2RmCTPFVbR3EA
@@ -69,59 +93,26 @@ proxies:
   type: vless
   udp: true
   uuid: 7d68db13-75fc-4b2f-a2c6-e4923dc3d308
-- name: hysteria2-2178810328
+- name: hysteria2-2170289338
   password: oracle_hy2_pass_2026
   port: 8443
   server: 129.225.181.46
   skip-cert-verify: true
-  sni: bing.com%2cjp%2cjp
+  sni: 129.225.181.46%2cjp
   type: hysteria2
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: vless-2190421517
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 82.47.148.25
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: safari
-  flow: xtls-rprx-vision
-  name: vless-2115983735
-  port: 443
-  reality-opts:
-    public-key: Nc7wIydanjj4LtDZvMI6UKR5Tbt1Tl2RmCTPFVbR3EA
-    short-id: 9de0781494911ff3
-  server: 103.137.215.121
-  servername: www.apple.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 7d68db13-75fc-4b2f-a2c6-e4923dc3d308
-- cipher: aes-256-gcm
-  name: shadowsocks-2178648967
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 163.8.44.18
-  type: ss
-  udp: true
 proxy-groups:
 - name: PROXY
   proxies:
-  - vmess-2193757721
-  - hysteria2-2169428474
-  - vmess-2184830601
-  - vless-2179880793
-  - vless-2029266412
-  - vless-2116347080
-  - hysteria2-2178810328
-  - vless-2190421517
-  - vless-2115983735
-  - shadowsocks-2178648967
+  - 🇯🇵[www.v2nodes.com] ss-JP-1625...
+  - vless-2046935360
+  - 🏳️ ShatakVPN 250885
+  - '🇯🇵[www.v2nodes.com] ss-JP-1625... #16'
+  - vmess-2176753219
+  - trojan-2184803310
+  - vless-2023179322
+  - vmess-2075662569
+  - vless-2139147224
+  - hysteria2-2170289338
   type: select
 rules:
 - MATCH,PROXY

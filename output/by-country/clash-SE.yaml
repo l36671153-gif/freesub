@@ -5,29 +5,18 @@ port: 7890
 proxies:
 - alterId: 0
   cipher: auto
-  name: 🏳️ ShatakVPN 145429
-  port: 11371
-  server: 151.247.88.87
+  name: 🏳️ ShatakVPN 607557
+  port: 1270
+  server: 62.93.166.184
   servername: xmfhlpy.com
   tls: true
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🔒 VL-TCP-TLS 🇫🇷 FR-78.232.32.197 443
-  port: 443
-  server: 78.232.32.197
-  servername: f75264.qevdul.ir
-  tls: true
-  type: vless
-  udp: true
-  uuid: 7b7eb5c3-dc0c-4003-ac34-1aabea0cbe30
 proxy-groups:
 - name: PROXY
   proxies:
-  - 🏳️ ShatakVPN 145429
-  - 🔒 VL-TCP-TLS 🇫🇷 FR-78.232.32.197 443
+  - 🏳️ ShatakVPN 607557
   type: select
 rules:
 - MATCH,PROXY
