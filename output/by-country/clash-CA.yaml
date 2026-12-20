@@ -4,16 +4,32 @@ mode: rule
 port: 7890
 proxies:
 - cipher: aes-256-gcm
-  name: shadowsocks-2184084505
+  name: shadowsocks-2175423709
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 178.93.212.18
+  server: 178.93.212.216
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🏳️ ShatakVPN 326566
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 178.93.212.216
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: '🇨🇦 加拿大 | CAN #5'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 178.93.212.36
   type: ss
   udp: true
 proxy-groups:
 - name: PROXY
   proxies:
-  - shadowsocks-2184084505
+  - shadowsocks-2175423709
+  - 🏳️ ShatakVPN 326566
+  - '🇨🇦 加拿大 | CAN #5'
   type: select
 rules:
 - MATCH,PROXY

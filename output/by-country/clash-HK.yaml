@@ -3,66 +3,28 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
-- name: hysteria2-2170929263
+- name: hysteria2-2170929242
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   port: 443
   server: 202.146.222.29
   skip-cert-verify: true
-  sni: https%253a%252f%252ft.me%252fwangcai2%25c3%25bc%25c3%25a1%25c2%25ae%25c3%25bc%25c3%25a1
+  sni: https%253a%252f%252ft.me%252fwangcai2%25c3%25b0%25c2%25a8%25c3%25b0%25c2%25b3
   type: hysteria2
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: vless-2170337377
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 151.247.44.7
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- name: hysteria2-2170929266
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  port: 443
-  server: 202.146.222.89
-  skip-cert-verify: true
-  sni: https%253a%252f%252ft.me%252fclashv8
-  type: hysteria2
-- cipher: aes-256-gcm
-  name: shadowsocks-2170448619
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 151.247.44.9
-  type: ss
-  udp: true
 - alterId: 0
   cipher: auto
-  name: vmess-2173250315
-  port: 1270
-  server: 151.247.44.17
+  name: vmess-2179475687
+  port: 11371
+  server: 151.247.44.15
   servername: xmfhlpy.com
   tls: true
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- cipher: chacha20-ietf-poly1305
-  name: 🏳️ ShatakVPN 769962
-  password: woHsND8gRnonokyrw9G0NjfOvmd5IWpsEZZWKfHY2jM
-  port: 3443
-  server: 38.207.142.92
-  type: ss
-  udp: true
 proxy-groups:
 - name: PROXY
   proxies:
-  - hysteria2-2170929263
-  - vless-2170337377
-  - hysteria2-2170929266
-  - shadowsocks-2170448619
-  - vmess-2173250315
-  - 🏳️ ShatakVPN 769962
+  - hysteria2-2170929242
+  - vmess-2179475687
   type: select
 rules:
 - MATCH,PROXY
