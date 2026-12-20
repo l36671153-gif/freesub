@@ -4,82 +4,28 @@ mode: rule
 port: 7890
 proxies:
 - cipher: aes-256-gcm
-  name: 🏳️ ShatakVPN 243183
+  name: 🏳️ ShatakVPN 717092
   password: '123456'
   port: 5555
-  server: 47.74.41.139
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🏳️ ShatakVPN 908537
-  password: '123456'
-  port: 5555
-  server: 8.216.9.154
-  type: ss
-  udp: true
-- alterId: 0
-  cipher: auto
-  name: 🏳️ ShatakVPN 233560
-  network: ws
-  port: 80
-  server: 172.111.146.64
-  type: vmess
-  udp: true
-  uuid: 05b8c783-7f59-47f9-9923-06a465679f6a
-  ws-opts:
-    headers: {}
-    path: /vmess/
-- cipher: aes-256-gcm
-  name: shadowsocks-2072887536
-  password: '123456'
-  port: 5555
-  server: 8.216.8.0
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #6'
-  password: '123456'
-  port: 5555
-  server: 8.216.17.52
+  server: 8.216.1.127
   type: ss
   udp: true
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 🏳️ ShatakVPN 850710
-  port: 443
+  name: vless-2183558657
+  port: 52014
   reality-opts:
-    public-key: Nc7wIydanjj4LtDZvMI6UKR5Tbt1Tl2RmCTPFVbR3EA
-    short-id: 9de0781494911ff3
-  server: 103.137.215.121
-  servername: www.apple.com
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 82.47.148.34
+  servername: cloudflare.com
   tls: true
   type: vless
   udp: true
-  uuid: 7d68db13-75fc-4b2f-a2c6-e4923dc3d308
-- cipher: aes-256-gcm
-  name: 🏳️ ShatakVPN 692702
-  password: '123456'
-  port: 5555
-  server: 8.216.18.173
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: shadowsocks-2072887561
-  password: '123456'
-  port: 5555
-  server: 8.216.8.176
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🏳️ ShatakVPN 824889
-  password: '123456'
-  port: 5555
-  server: 8.216.5.89
-  type: ss
-  udp: true
-- client-fingerprint: safari
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: vless-2115983735
+  name: vless-2116806706
   port: 443
   reality-opts:
     public-key: Nc7wIydanjj4LtDZvMI6UKR5Tbt1Tl2RmCTPFVbR3EA
@@ -90,43 +36,50 @@ proxies:
   type: vless
   udp: true
   uuid: 7d68db13-75fc-4b2f-a2c6-e4923dc3d308
-- cipher: aes-256-gcm
-  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #14'
-  password: '123456'
-  port: 5555
-  server: 8.216.6.223
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🏳️ ShatakVPN 498617
-  password: '123456'
-  port: 5555
-  server: 8.216.9.217
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🏳️ ShatakVPN 813463
-  password: 3eOFeNssde7PYYMv
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: vless-2056837088
   port: 443
-  server: 84.247.155.196
+  reality-opts:
+    public-key: 99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8
+    short-id: 684c7531e599dec0
+  server: 158.101.151.157
+  servername: www.microsoft.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 66171cbe-0b4b-4b24-99f6-d5a822f4dc9a
+- name: hysteria2-2170289338
+  password: oracle_hy2_pass_2026
+  port: 8443
+  server: 129.225.181.46
+  skip-cert-verify: true
+  sni: 129.225.181.46%2cjp
+  type: hysteria2
+- cipher: aes-256-gcm
+  name: 🏳️ ShatakVPN 618985
+  password: '123456'
+  port: 5555
+  server: 47.74.0.207
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🆔ar14n24b 🔒 SS-TCP-TLS ❔ XX 136ms
+  password: '123456'
+  port: 5555
+  server: 8.216.15.46
   type: ss
   udp: true
 proxy-groups:
 - name: PROXY
   proxies:
-  - 🏳️ ShatakVPN 243183
-  - 🏳️ ShatakVPN 908537
-  - 🏳️ ShatakVPN 233560
-  - shadowsocks-2072887536
-  - '🇯🇵[www.v2nodes.com] ss-JP-1625... #6'
-  - 🏳️ ShatakVPN 850710
-  - 🏳️ ShatakVPN 692702
-  - shadowsocks-2072887561
-  - 🏳️ ShatakVPN 824889
-  - vless-2115983735
-  - '🇯🇵[www.v2nodes.com] ss-JP-1625... #14'
-  - 🏳️ ShatakVPN 498617
-  - 🏳️ ShatakVPN 813463
+  - 🏳️ ShatakVPN 717092
+  - vless-2183558657
+  - vless-2116806706
+  - vless-2056837088
+  - hysteria2-2170289338
+  - 🏳️ ShatakVPN 618985
+  - 🆔ar14n24b 🔒 SS-TCP-TLS ❔ XX 136ms
   type: select
 rules:
 - MATCH,PROXY
