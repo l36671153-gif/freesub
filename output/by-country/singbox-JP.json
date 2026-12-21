@@ -3,65 +3,36 @@
   "outbounds": [
     {
       "type": "shadowsocks",
-      "tag": "🇯🇵[www.v2nodes.com] ss-JP-1625...",
-      "server": "8.211.174.60",
+      "tag": "🇯🇵[www.v2nodes.com] ss-JP-1625... #15",
+      "server": "47.74.17.125",
       "server_port": 5555,
       "method": "aes-256-gcm",
       "password": "123456"
     },
     {
       "type": "vless",
-      "tag": "vless-2046935360",
-      "server": "158.101.151.157",
+      "tag": "vless-2161636398",
+      "server": "103.137.215.121",
       "server_port": 443,
-      "uuid": "66171cbe-0b4b-4b24-99f6-d5a822f4dc9a",
+      "uuid": "7d68db13-75fc-4b2f-a2c6-e4923dc3d308",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "www.microsoft.com",
+        "server_name": "www.apple.com",
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
-          "public_key": "99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8",
-          "short_id": "684c7531e599dec0"
+          "public_key": "Nc7wIydanjj4LtDZvMI6UKR5Tbt1Tl2RmCTPFVbR3EA",
+          "short_id": "9de0781494911ff3"
         }
       }
     },
     {
-      "type": "shadowsocks",
-      "tag": "🏳️ ShatakVPN 250885",
-      "server": "8.216.17.52",
-      "server_port": 5555,
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇯🇵[www.v2nodes.com] ss-JP-1625... #16",
-      "server": "47.74.18.249",
-      "server_port": 5555,
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "type": "vmess",
-      "tag": "vmess-2176753219",
-      "server": "163.8.44.8",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "alter_id": 0,
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com"
-      }
-    },
-    {
       "type": "trojan",
-      "tag": "trojan-2184803310",
+      "tag": "🆔ar14n24b 🔒 TR--N/A ❔ XX 152ms",
       "server": "logical-kodiak.otter826.click",
       "server_port": 443,
       "password": "UX82473651",
@@ -71,24 +42,29 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "vless-2023179322",
-      "server": "158.101.151.157",
-      "server_port": 443,
-      "uuid": "66171cbe-0b4b-4b24-99f6-d5a822f4dc9a",
-      "flow": "xtls-rprx-vision",
+      "type": "vmess",
+      "tag": "vmess-2063565794",
+      "server": "161.33.20.255",
+      "server_port": 8880,
+      "uuid": "e0856508-d693-450a-a099-455091dc4f25",
+      "security": "auto",
+      "alter_id": 0,
+      "transport": {
+        "type": "ws",
+        "path": "/e0856508-d693-450a-a099-455091dc4f25-vm",
+        "headers": {}
+      }
+    },
+    {
+      "type": "hysteria2",
+      "tag": "hysteria2-2171505925",
+      "server": "129.225.181.46",
+      "server_port": 8443,
+      "password": "oracle_hy2_pass_2026",
       "tls": {
         "enabled": true,
-        "server_name": "www.microsoft.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8",
-          "short_id": "684c7531e599dec0"
-        }
+        "server_name": "bing.com,jp,jp",
+        "insecure": true
       }
     },
     {
@@ -108,37 +84,28 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "vless-2139147224",
-      "server": "103.137.215.121",
-      "server_port": 443,
-      "uuid": "7d68db13-75fc-4b2f-a2c6-e4923dc3d308",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.apple.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "Nc7wIydanjj4LtDZvMI6UKR5Tbt1Tl2RmCTPFVbR3EA",
-          "short_id": "9de0781494911ff3"
-        }
-      }
+      "type": "shadowsocks",
+      "tag": "🏳️ ShatakVPN 959935",
+      "server": "8.209.198.176",
+      "server_port": 5555,
+      "method": "aes-256-gcm",
+      "password": "123456"
     },
     {
-      "type": "hysteria2",
-      "tag": "hysteria2-2170289338",
-      "server": "129.225.181.46",
-      "server_port": 8443,
-      "password": "oracle_hy2_pass_2026",
-      "tls": {
-        "enabled": true,
-        "server_name": "129.225.181.46%2cjp",
-        "insecure": true
-      }
+      "type": "shadowsocks",
+      "tag": "🏳️ ShatakVPN 964748",
+      "server": "8.216.18.170",
+      "server_port": 5555,
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇯🇵[www.v2nodes.com] ss-JP-1625... #5",
+      "server": "8.216.14.14",
+      "server_port": 5555,
+      "method": "aes-256-gcm",
+      "password": "123456"
     },
     {
       "type": "direct",

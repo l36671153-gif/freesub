@@ -1,0 +1,25 @@
+allow-lan: false
+log-level: info
+mode: rule
+port: 7890
+proxies:
+- client-fingerprint: chrome
+  name: vless-2191236130
+  port: 2053
+  reality-opts:
+    public-key: zitRNbwTR9MOToLwIhWjBsSfPD1h4ZJqOXLaLq_anGE
+    short-id: 1ae3e2a180b2e0f8
+  server: 46.250.250.149
+  servername: www.cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: d332aa6e-b515-4fb0-bd4e-76c153e540b6
+proxy-groups:
+- name: PROXY
+  proxies:
+  - vless-2191236130
+  type: select
+rules:
+- MATCH,PROXY
+socks-port: 7891
