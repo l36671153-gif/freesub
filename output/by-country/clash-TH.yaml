@@ -1,0 +1,32 @@
+allow-lan: false
+log-level: info
+mode: rule
+port: 7890
+proxies:
+- name: vless-2162309874
+  network: ws
+  port: 80
+  server: aisplay.ais.co.th
+  type: vless
+  udp: true
+  uuid: 12a4595e-70f1-4bbe-8ae8-eae3363c4891
+  ws-opts:
+    headers:
+      Host: dz1wsoabehhmc.cloudfront.net
+    path: /ggf
+- cipher: aes-256-gcm
+  name: 🏳️ ShatakVPN 382240
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 158.173.247.130
+  type: ss
+  udp: true
+proxy-groups:
+- name: PROXY
+  proxies:
+  - vless-2162309874
+  - 🏳️ ShatakVPN 382240
+  type: select
+rules:
+- MATCH,PROXY
+socks-port: 7891

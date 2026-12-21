@@ -3,19 +3,13 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 🏳️ ShatakVPN 408728
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 217.216.243.7
-  servername: cloudflare.com
-  tls: true
-  type: vless
+- cipher: aes-256-gcm
+  name: 🏳️ ShatakVPN 939473
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 79.127.141.106
+  type: ss
   udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - client-fingerprint: random
   flow: xtls-rprx-vision
   name: 🆔configx2ray 🔒 VL-TCP- ❔ XX 128ms
@@ -29,36 +23,16 @@ proxies:
   type: vless
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- alterId: 0
-  cipher: auto
-  name: 🏳️ ShatakVPN 938336
-  port: 1270
-  server: 82.153.62.26
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🏳️ ShatakVPN 941567
-  port: 1270
-  server: 217.216.246.8
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - cipher: aes-256-gcm
-  name: 🏳️ ShatakVPN 946025
+  name: 🏳️ ShatakVPN 725192
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 151.242.31.117
+  server: 64.204.147.63
   type: ss
   udp: true
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 🆔lrnbymaa 🔒 VL-TCP- ❔ XX 132ms
+  name: 🆔lrnbymaa 🔒 VL-TCP- ❔ XX 132ms_1
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
@@ -69,125 +43,13 @@ proxies:
   type: vless
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: 🏳️ ShatakVPN 403488
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 79.127.141.110
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🇩🇪 德国 | DEU
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 151.242.31.115
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: 🆔lrnbymaa 🔒 VL-TCP- ❔ XX 135ms
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 79.127.141.110
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  name: 🔒 VL-TCP-TLS 🇩🇪 DE-94.103.168.210 2087
-  port: 2087
-  server: 94.103.168.210
-  servername: yutrtgb.localip.ir
-  tls: true
-  type: vless
-  udp: true
-  uuid: 92a188aa-2e86-4557-bd30-b2079a70f824
-- alterId: 0
-  cipher: auto
-  name: 🏳️ ShatakVPN 275711
-  port: 1270
-  server: 82.153.62.71
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: 🏳️ ShatakVPN 840244
-  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
-  port: 20003
-  server: 217.217.222.230
-  sni: hk.catxstar.com
-  type: trojan
-  udp: true
-- cipher: aes-256-gcm
-  name: '🇩🇪[www.v2nodes.com] ss-DE-1626... #7'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 64.204.147.36
-  type: ss
-  udp: true
-- client-fingerprint: firefox
-  name: 🆔anty_filter 🔒 VL-WS-N/A ❔ XX 140ms
-  network: ws
-  port: 2096
-  server: 191.217.215.228
-  servername: st3b6e5.rumedia-cdn.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: fbe22815-0718-4eae-816f-e91c67d15b54
-  ws-opts:
-    headers:
-      Host: st3b6e5.rumedia-cdn.com
-    path: /cdn/v3/live
-- cipher: aes-256-gcm
-  name: 🏳️ ShatakVPN 648999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 82.153.62.27
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: '🇩🇪[www.v2nodes.com] ss-DE-1626... #1'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 64.204.147.135
-  type: ss
-  udp: true
 proxy-groups:
 - name: PROXY
   proxies:
-  - 🏳️ ShatakVPN 408728
+  - 🏳️ ShatakVPN 939473
   - 🆔configx2ray 🔒 VL-TCP- ❔ XX 128ms
-  - 🏳️ ShatakVPN 938336
-  - 🏳️ ShatakVPN 941567
-  - 🏳️ ShatakVPN 946025
-  - 🆔lrnbymaa 🔒 VL-TCP- ❔ XX 132ms
-  - 🏳️ ShatakVPN 403488
-  - 🇩🇪 德国 | DEU
-  - 🆔lrnbymaa 🔒 VL-TCP- ❔ XX 135ms
-  - 🔒 VL-TCP-TLS 🇩🇪 DE-94.103.168.210 2087
-  - 🏳️ ShatakVPN 275711
-  - 🏳️ ShatakVPN 840244
-  - '🇩🇪[www.v2nodes.com] ss-DE-1626... #7'
-  - 🆔anty_filter 🔒 VL-WS-N/A ❔ XX 140ms
-  - 🏳️ ShatakVPN 648999
-  - '🇩🇪[www.v2nodes.com] ss-DE-1626... #1'
+  - 🏳️ ShatakVPN 725192
+  - 🆔lrnbymaa 🔒 VL-TCP- ❔ XX 132ms_1
   type: select
 rules:
 - MATCH,PROXY

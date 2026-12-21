@@ -4,24 +4,38 @@ mode: rule
 port: 7890
 proxies:
 - cipher: aes-256-gcm
-  name: 🇧🇪[www.v2nodes.com] ss-BE-1625...
+  name: 🏳️ ShatakVPN 464840
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 188.191.111.29
   type: ss
   udp: true
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: 🆔soskeynet 🔒 VL-TCP- 🇧🇪 BE 125ms
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 82.152.192.101
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - cipher: aes-256-gcm
-  name: 🏳️ ShatakVPN 538331
+  name: 🏳️ ShatakVPN 982450
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 188.191.111.19
+  server: 82.152.192.60
   type: ss
   udp: true
 proxy-groups:
 - name: PROXY
   proxies:
-  - 🇧🇪[www.v2nodes.com] ss-BE-1625...
-  - 🏳️ ShatakVPN 538331
+  - 🏳️ ShatakVPN 464840
+  - 🆔soskeynet 🔒 VL-TCP- 🇧🇪 BE 125ms
+  - 🏳️ ShatakVPN 982450
   type: select
 rules:
 - MATCH,PROXY
