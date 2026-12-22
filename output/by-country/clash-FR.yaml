@@ -3,47 +3,22 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
-- cipher: aes-256-gcm
-  name: 🏳️ ShatakVPN 720069
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 79.127.169.139
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🏳️ ShatakVPN 431619
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 172.99.189.142
-  type: ss
-  udp: true
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🆔ar14n24b 🔒 VL-TCP- ❔ XX 156ms
-  port: 8443
+- client-fingerprint: firefox
+  name: 🏳️ ShatakVPN 868195
+  port: 54801
   reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 172.99.189.239
-  servername: adfstat.yandex.ru
+    public-key: _smP2DagpmFYrm52Q2YekfWUQ9yjKO6peKWCb9d1jWo
+    short-id: 8dcc0808
+  server: 45.145.227.181
+  servername: www.telewebion.ir
   tls: true
   type: vless
   udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- cipher: aes-256-gcm
-  name: 🏳️ ShatakVPN 606993
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 178.92.58.9
-  type: ss
-  udp: true
+  uuid: 93c9d2a7-b277-15b7-f7b5-2f7bd4671fba
 proxy-groups:
 - name: PROXY
   proxies:
-  - 🏳️ ShatakVPN 720069
-  - 🏳️ ShatakVPN 431619
-  - 🆔ar14n24b 🔒 VL-TCP- ❔ XX 156ms
-  - 🏳️ ShatakVPN 606993
+  - 🏳️ ShatakVPN 868195
   type: select
 rules:
 - MATCH,PROXY

@@ -3,26 +3,6 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
-- cipher: aes-256-cfb
-  name: '🇮🇹 意大利 | ITA #3'
-  password: b8KkNDjEd5QqFyRm
-  port: 9002
-  server: 91.201.65.122
-  type: ss
-  udp: true
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🏳️ ShatakVPN 403573
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 81.22.36.16
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: 🆔v2ray1_ng 🔒 VL-TCP- ❔ XX 161ms
@@ -36,12 +16,18 @@ proxies:
   type: vless
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- cipher: aes-256-gcm
+  name: '🇮🇹[www.v2nodes.com] ss-IT-1619... #3'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.63
+  type: ss
+  udp: true
 proxy-groups:
 - name: PROXY
   proxies:
-  - '🇮🇹 意大利 | ITA #3'
-  - 🏳️ ShatakVPN 403573
   - 🆔v2ray1_ng 🔒 VL-TCP- ❔ XX 161ms
+  - '🇮🇹[www.v2nodes.com] ss-IT-1619... #3'
   type: select
 rules:
 - MATCH,PROXY

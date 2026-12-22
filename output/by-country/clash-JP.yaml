@@ -4,114 +4,67 @@ mode: rule
 port: 7890
 proxies:
 - cipher: aes-256-gcm
-  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #4'
+  name: 🏳️ ShatakVPN 663296
   password: '123456'
   port: 5555
-  server: 8.216.14.14
-  type: ss
-  udp: true
-- name: hysteria2-2170289338
-  password: oracle_hy2_pass_2026
-  port: 8443
-  server: 129.225.181.46
-  skip-cert-verify: true
-  sni: 129.225.181.46%2cjp
-  type: hysteria2
-- cipher: aes-256-gcm
-  name: shadowsocks-2170321900
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 163.8.44.9
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: shadowsocks-2178648967
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 163.8.44.18
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🏳️ ShatakVPN 499894
-  password: '123456'
-  port: 5555
-  server: 8.216.9.15
-  type: ss
-  udp: true
-- name: hysteria2-2169428472
-  password: u63SxILNwtrQZ7Y1ZrFaZfsA
-  port: 8443
-  server: 8.211.175.236
-  skip-cert-verify: true
-  sni: bing.com,jp,jp
-  type: hysteria2
-- cipher: aes-256-gcm
-  name: shadowsocks-2072887534
-  password: '123456'
-  port: 5555
-  server: 8.209.198.176
-  type: ss
-  udp: true
-- client-fingerprint: chrome
-  name: 🔒 VL-WS-TLS 🇯🇵 JP-203.137.165.164 57554
-  network: ws
-  port: 57554
-  server: 203.137.165.164
-  servername: 9-7u3b6e.wzkija0v0du4yhk6jfyfafml3nh22kne.workers.dev
-  tls: true
-  type: vless
-  udp: true
-  uuid: e5b2a063-a114-4bd0-802d-b2da1fe1d1da
-  ws-opts:
-    headers:
-      Host: 9-7u3b6e.wzkija0v0du4yhk6jfyfafml3nh22kne.workers.dev
-    path: /@Marisa_kristi
-- cipher: aes-256-gcm
-  name: 🏳️ ShatakVPN 419725
-  password: '123456'
-  port: 5555
-  server: 8.216.9.142
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🏳️ ShatakVPN 564091
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 163.8.44.18
+  server: 8.216.9.217
   type: ss
   udp: true
 - alterId: 0
   cipher: auto
-  name: 🏳️ ShatakVPN 833222
+  name: vmess-2178360048
   port: 11371
-  server: 82.47.148.33
+  server: 82.47.148.24
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: vless-2183558626
+  port: 46977
+  reality-opts:
+    public-key: RWTIBtxJhuppZnWJWtQqYNlAIwHGPJt5m52lLdMLBB0
+  server: 177.3.88.104
+  servername: www.amazon.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 5ace207a-c6e5-4d76-9341-c0726e628fe1
+- alterId: 0
+  cipher: auto
+  name: vmess-2193757721
+  port: 1270
+  server: 82.47.148.26
   servername: xmfhlpy.com
   tls: true
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - cipher: aes-256-gcm
-  name: 🏳️ ShatakVPN 304784
+  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #10'
   password: '123456'
   port: 5555
-  server: 47.74.40.77
+  server: 8.216.15.30
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🏳️ ShatakVPN 434126
+  password: '123456'
+  port: 5555
+  server: 8.216.7.48
   type: ss
   udp: true
 proxy-groups:
 - name: PROXY
   proxies:
-  - '🇯🇵[www.v2nodes.com] ss-JP-1625... #4'
-  - hysteria2-2170289338
-  - shadowsocks-2170321900
-  - shadowsocks-2178648967
-  - 🏳️ ShatakVPN 499894
-  - hysteria2-2169428472
-  - shadowsocks-2072887534
-  - 🔒 VL-WS-TLS 🇯🇵 JP-203.137.165.164 57554
-  - 🏳️ ShatakVPN 419725
-  - 🏳️ ShatakVPN 564091
-  - 🏳️ ShatakVPN 833222
-  - 🏳️ ShatakVPN 304784
+  - 🏳️ ShatakVPN 663296
+  - vmess-2178360048
+  - vless-2183558626
+  - vmess-2193757721
+  - '🇯🇵[www.v2nodes.com] ss-JP-1625... #10'
+  - 🏳️ ShatakVPN 434126
   type: select
 rules:
 - MATCH,PROXY

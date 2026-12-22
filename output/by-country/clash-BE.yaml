@@ -3,14 +3,21 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
-- client-fingerprint: random
+- cipher: aes-256-gcm
+  name: 🏳️ ShatakVPN 387514
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 82.152.192.194
+  type: ss
+  udp: true
+- client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 🆔v2ray1_ng 🔒 VL-TCP- ❔ XX 145ms
+  name: 🆔ar14n24b 🔒 VL-TCP- ❔ XX 150ms
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  server: 82.152.192.101
+  server: 188.191.111.27
   servername: cloudflare.com
   tls: true
   type: vless
@@ -32,7 +39,8 @@ proxies:
 proxy-groups:
 - name: PROXY
   proxies:
-  - 🆔v2ray1_ng 🔒 VL-TCP- ❔ XX 145ms
+  - 🏳️ ShatakVPN 387514
+  - 🆔ar14n24b 🔒 VL-TCP- ❔ XX 150ms
   - 🆔v2ray1_ng 🔒 VL-TCP- ❔ XX 140ms
   type: select
 rules:
