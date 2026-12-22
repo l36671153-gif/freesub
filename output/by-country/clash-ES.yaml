@@ -4,16 +4,46 @@ mode: rule
 port: 7890
 proxies:
 - cipher: aes-256-gcm
-  name: '🇪🇸[www.v2nodes.com] ss-ES-1626... #2'
+  name: 🇪🇸[www.v2nodes.com] ss-ES-1625...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 151.247.78.45
+  server: 93.177.115.45
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: '🇪🇸[www.v2nodes.com] ss-ES-1626... #3'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 93.177.115.63
+  type: ss
+  udp: true
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: 🆔v2ray1_ng 🔒 VL-TCP- ❔ XX 171ms
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 80.174.120.7
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- cipher: aes-256-gcm
+  name: '🇪🇸[www.v2nodes.com] ss-ES-1625... #1'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 93.177.115.18
   type: ss
   udp: true
 proxy-groups:
 - name: PROXY
   proxies:
-  - '🇪🇸[www.v2nodes.com] ss-ES-1626... #2'
+  - 🇪🇸[www.v2nodes.com] ss-ES-1625...
+  - '🇪🇸[www.v2nodes.com] ss-ES-1626... #3'
+  - 🆔v2ray1_ng 🔒 VL-TCP- ❔ XX 171ms
+  - '🇪🇸[www.v2nodes.com] ss-ES-1625... #1'
   type: select
 rules:
 - MATCH,PROXY
