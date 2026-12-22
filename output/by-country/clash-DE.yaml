@@ -3,53 +3,146 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
+- alterId: 0
+  cipher: auto
+  name: 🏳️ ShatakVPN 845077
+  port: 1270
+  server: 193.108.119.87
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - cipher: aes-256-gcm
-  name: 🏳️ ShatakVPN 939473
+  name: 🇩🇪DE_30|1.3MB/s
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 79.127.141.106
+  server: 64.204.147.54
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🏳️ ShatakVPN 594304
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.242.31.153
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: '🇩🇪[www.v2nodes.com] ss-DE-1626... #1'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 82.153.62.54
   type: ss
   udp: true
 - client-fingerprint: random
   flow: xtls-rprx-vision
-  name: 🆔configx2ray 🔒 VL-TCP- ❔ XX 128ms
+  name: 🆔anty_filter 🔒 VL-TCP- ❔ XX 154ms
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  server: 217.216.242.7
+  server: 79.127.141.110
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: 🆔anty_filter 🔒 VL-TCP- ❔ XX 152ms
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 79.127.141.110
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🆔vpnserverrr 🔒 VL-TCP- ❔ XX 150ms
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 217.216.246.7
   servername: cloudflare.com
   tls: true
   type: vless
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - cipher: aes-256-gcm
-  name: 🏳️ ShatakVPN 725192
+  name: 🇩🇪DE_7|1.5MB/s
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 64.204.147.63
+  server: 64.204.147.225
   type: ss
   udp: true
-- client-fingerprint: chrome
+- client-fingerprint: random
   flow: xtls-rprx-vision
-  name: 🆔lrnbymaa 🔒 VL-TCP- ❔ XX 132ms_1
+  name: 🏳️ ShatakVPN 597527
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  server: 82.153.62.16
+  server: 79.127.141.110
   servername: cloudflare.com
   tls: true
   type: vless
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: 🆔ar14n24b 🔒 VL-TCP- ❔ XX 146ms
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 64.204.147.205
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🏳️ ShatakVPN 427256
+  port: 443
+  reality-opts:
+    public-key: v5nETViDgQBMLUaX3SDx785goXpunHLMVTVQ-p-fTEk
+    short-id: 8a8fb1485bee7c6b
+  server: 151.241.173.112
+  servername: www.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 1e938e70-de83-4ab3-94dd-7413e5341366
+- client-fingerprint: chrome
+  name: 🔒 VL-TCP-TLS 🇩🇪 DE-94.103.168.94 2087
+  port: 2087
+  server: 94.103.168.94
+  servername: wdefrer.iddns.ir
+  tls: true
+  type: vless
+  udp: true
+  uuid: 92a188aa-2e86-4557-bd30-b2079a70f824
 proxy-groups:
 - name: PROXY
   proxies:
-  - 🏳️ ShatakVPN 939473
-  - 🆔configx2ray 🔒 VL-TCP- ❔ XX 128ms
-  - 🏳️ ShatakVPN 725192
-  - 🆔lrnbymaa 🔒 VL-TCP- ❔ XX 132ms_1
+  - 🏳️ ShatakVPN 845077
+  - 🇩🇪DE_30|1.3MB/s
+  - 🏳️ ShatakVPN 594304
+  - '🇩🇪[www.v2nodes.com] ss-DE-1626... #1'
+  - 🆔anty_filter 🔒 VL-TCP- ❔ XX 154ms
+  - 🆔anty_filter 🔒 VL-TCP- ❔ XX 152ms
+  - 🆔vpnserverrr 🔒 VL-TCP- ❔ XX 150ms
+  - 🇩🇪DE_7|1.5MB/s
+  - 🏳️ ShatakVPN 597527
+  - 🆔ar14n24b 🔒 VL-TCP- ❔ XX 146ms
+  - 🏳️ ShatakVPN 427256
+  - 🔒 VL-TCP-TLS 🇩🇪 DE-94.103.168.94 2087
   type: select
 rules:
 - MATCH,PROXY

@@ -3,35 +3,53 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
-- alterId: 0
-  cipher: auto
-  name: 🏳️ ShatakVPN 320729
-  network: ws
-  port: 35043
-  server: 156.245.232.239
-  type: vmess
-  udp: true
-  uuid: b15e481d-17e4-41a8-84c2-23d4f0514d9a
-  ws-opts:
-    headers: {}
-    path: /
 - client-fingerprint: random
-  name: vless-2203417273
-  port: 443
+  flow: xtls-rprx-vision
+  name: vless-2170628196
+  port: 52014
   reality-opts:
-    public-key: sHpcftFhtFlGhECuIQAzBTu2Cu2mrKF2Gs6rpSKIsUE
-    short-id: ca82ffe0b09674f2
-  server: 210.0.244.253
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 151.247.44.7
   servername: cloudflare.com
   tls: true
   type: vless
   udp: true
-  uuid: 29bd7fe5-59dd-4f34-becf-36b2f8527c52
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- name: hysteria2-2074642012
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  port: 443
+  server: 202.146.222.29
+  skip-cert-verify: true
+  sni: https%253a%252f%252ft.me%252fwangcai2%25f0%259f%2587%25a8%25f0%259f%2587%25b3
+  type: hysteria2
+- alterId: 0
+  cipher: auto
+  name: vmess-2171045213
+  port: 1270
+  server: 151.247.44.8
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: vmess-2170435564
+  port: 1270
+  server: 151.247.44.8
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 proxy-groups:
 - name: PROXY
   proxies:
-  - 🏳️ ShatakVPN 320729
-  - vless-2203417273
+  - vless-2170628196
+  - hysteria2-2074642012
+  - vmess-2171045213
+  - vmess-2170435564
   type: select
 rules:
 - MATCH,PROXY
