@@ -2,42 +2,37 @@
   "version": 1,
   "outbounds": [
     {
-      "type": "vmess",
-      "tag": "vmess-2173250324",
-      "server": "178.83.114.78",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "alter_id": 0,
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com"
-      }
+      "type": "shadowsocks",
+      "tag": "shadowsocks-1827145330",
+      "server": "129.150.59.74",
+      "server_port": 14384,
+      "method": "2022-blake3-aes-256-gcm",
+      "password": "sUR6Ny8Y6PSvHhl/DUxconwxg6VZyFdsdfaVCvEatJo=:7bTEhHgpErKiRjE1ega+H6pcpJsNLFB0CjQseujAHrA="
     },
     {
       "type": "vless",
-      "tag": "vless-2089667516",
-      "server": "149.88.106.72",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "tag": "vless-2212161603",
+      "server": "163.128.99.186",
+      "server_port": 443,
+      "uuid": "08e8f802-15b1-4874-8ed5-724a869a359e",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "cloudflare.com",
+        "server_name": "www.apple.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "safari"
         },
         "reality": {
           "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
+          "public_key": "PoU5h5MDdFiwPAjLSl0CkT4IKS_-UzfiAajXTerGv00",
+          "short_id": "52cec7b7cc6880ad"
         }
       }
     },
     {
       "type": "vless",
-      "tag": "vless-2153450745",
+      "tag": "vless-2118148539",
       "server": "66.90.116.78",
       "server_port": 443,
       "uuid": "29fa207c-e157-4aac-b0fb-1eda28031788",
@@ -58,7 +53,28 @@
     },
     {
       "type": "vless",
-      "tag": "vless-2191122282",
+      "tag": "vless-2101421103",
+      "server": "149.88.106.72",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "vless-2190476704",
       "server": "178.83.114.61",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -79,43 +95,22 @@
     },
     {
       "type": "vless",
-      "tag": "vless-2162839077",
-      "server": "66.90.116.135",
-      "server_port": 443,
-      "uuid": "6b9aec02-7ea9-4760-bbfa-738341571e01",
+      "tag": "vless-2103360167",
+      "server": "149.88.106.72",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "www.apple.com",
+        "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "random"
         },
         "reality": {
           "enabled": true,
-          "public_key": "lRT7oW-CFYOSZ6xr-e3vF4eMb1ieDO05vTpO0CA18wI",
-          "short_id": "3694f3a8e358a29d"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "vless-2116778764",
-      "server": "66.90.116.78",
-      "server_port": 443,
-      "uuid": "29fa207c-e157-4aac-b0fb-1eda28031788",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.apple.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "2dvgcrQcd_fUuwvazFFZDi-MfTApR90cxoWlNooJl3I",
-          "short_id": "e148f71a25c7f167"
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
         }
       }
     },

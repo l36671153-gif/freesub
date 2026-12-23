@@ -3,23 +3,20 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: vless-2207879760
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 155.117.215.16
-  servername: cloudflare.com
+- alterId: 0
+  cipher: auto
+  name: vmess-2184830592
+  port: 11371
+  server: 155.117.215.15
+  servername: xmfhlpy.com
   tls: true
-  type: vless
+  type: vmess
   udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 proxy-groups:
 - name: PROXY
   proxies:
-  - vless-2207879760
+  - vmess-2184830592
   type: select
 rules:
 - MATCH,PROXY

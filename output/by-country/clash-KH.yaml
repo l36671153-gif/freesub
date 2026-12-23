@@ -3,14 +3,14 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
-- client-fingerprint: chrome
+- client-fingerprint: random
   flow: xtls-rprx-vision
-  name: 🆔lrnbymaa 🔒 VL-TCP- ❔ XX 150ms_1
+  name: vless-2184066609
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  server: 158.173.199.7
+  server: 164.37.216.7
   servername: cloudflare.com
   tls: true
   type: vless
@@ -19,7 +19,7 @@ proxies:
 proxy-groups:
 - name: PROXY
   proxies:
-  - 🆔lrnbymaa 🔒 VL-TCP- ❔ XX 150ms_1
+  - vless-2184066609
   type: select
 rules:
 - MATCH,PROXY
