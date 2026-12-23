@@ -3,14 +3,14 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
-- client-fingerprint: chrome
+- client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: 🆔vpnserverrr 🔒 VL-TCP- ❔ XX 159ms
+  name: vless-2199895259
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  server: 178.83.150.7
+  server: 147.136.86.16
   servername: cloudflare.com
   tls: true
   type: vless
@@ -19,7 +19,7 @@ proxies:
 proxy-groups:
 - name: PROXY
   proxies:
-  - 🆔vpnserverrr 🔒 VL-TCP- ❔ XX 159ms
+  - vless-2199895259
   type: select
 rules:
 - MATCH,PROXY

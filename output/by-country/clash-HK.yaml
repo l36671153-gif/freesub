@@ -3,36 +3,47 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
+- name: hysteria2-2170929268
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  port: 443
+  server: 202.146.222.29
+  skip-cert-verify: true
+  sni: https%2525253a%2525252f%2525252ft.me%2525252fwangcai2%252525d1%25252580%252525d2%252525b9%252525d2%252525af%252525d1%25252591%252525d1%25252580%252525d2%252525b9%252525d2%252525af%252525d1%25252596
+  type: hysteria2
 - alterId: 0
   cipher: auto
-  name: vmess-2170435564
+  name: 🏳️ ShatakVPN 858837
   port: 1270
-  server: 151.247.44.8
+  server: 87.83.171.8
   servername: xmfhlpy.com
   tls: true
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: hysteria2-2173262774
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  port: 443
-  server: 202.146.222.89
-  skip-cert-verify: true
-  sni: vk.com%22
-  type: hysteria2
-- name: hysteria2-1874927573
+- name: hysteria2-1853331618
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   port: 443
   server: 202.146.222.29
   skip-cert-verify: true
-  sni: https://t.me/wangcai2üá®üá
+  sni: https%3a%2f%2ft.me%2fwangcai2%d1%80%d2%b9%d2%af%d1%80%d2%b9%d2%af
   type: hysteria2
+- alterId: 0
+  cipher: auto
+  name: vmess-2179475687
+  port: 11371
+  server: 151.247.44.15
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 proxy-groups:
 - name: PROXY
   proxies:
-  - vmess-2170435564
-  - hysteria2-2173262774
-  - hysteria2-1874927573
+  - hysteria2-2170929268
+  - 🏳️ ShatakVPN 858837
+  - hysteria2-1853331618
+  - vmess-2179475687
   type: select
 rules:
 - MATCH,PROXY
