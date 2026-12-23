@@ -3,47 +3,31 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
-- cipher: aes-256-gcm
-  name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #2'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 172.99.189.142
-  type: ss
-  udp: true
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 🏳️ ShatakVPN 473459
-  port: 23576
+  name: 🆔ar14n24b 🔒 VL-TCP- ❔ XX 120ms
+  port: 8443
   reality-opts:
-    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
-    short-id: '01'
-  server: 62.210.91.2
-  servername: fuck.rkn
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 172.99.189.98
+  servername: adfstat.yandex.ru
   tls: true
   type: vless
   udp: true
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - cipher: aes-256-gcm
-  name: 🏳️ ShatakVPN 246352
+  name: 🏳️ ShatakVPN 142471
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 178.92.58.27
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇫🇷[www.v2nodes.com] ss-FR-1616...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 23.162.152.22
+  server: 178.93.91.9
   type: ss
   udp: true
 proxy-groups:
 - name: PROXY
   proxies:
-  - '🇫🇷[www.v2nodes.com] ss-FR-1615... #2'
-  - 🏳️ ShatakVPN 473459
-  - 🏳️ ShatakVPN 246352
-  - 🇫🇷[www.v2nodes.com] ss-FR-1616...
+  - 🆔ar14n24b 🔒 VL-TCP- ❔ XX 120ms
+  - 🏳️ ShatakVPN 142471
   type: select
 rules:
 - MATCH,PROXY

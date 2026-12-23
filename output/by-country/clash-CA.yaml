@@ -4,41 +4,55 @@ mode: rule
 port: 7890
 proxies:
 - cipher: aes-256-gcm
-  name: 🇨🇦[www.v2nodes.com] ss-CA-1626...
+  name: '🇨🇦 加拿大 | CAN #2'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 178.93.212.18
+  server: 178.93.212.153
   type: ss
   udp: true
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: 🇨🇦 加拿大 | CAN
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 178.93.212.214
-  servername: cloudflare.com
+- cipher: aes-256-gcm
+  name: shadowsocks-2178649028
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 178.93.212.81
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: shadowsocks-2175423710
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 178.93.212.162
+  type: ss
+  udp: true
+- client-fingerprint: chrome
+  name: 🆔ar14n24b 🔒 VL-WS-N/A ❔ XX 58ms
+  network: ws
+  port: 443
+  server: aws48-a255.ir-learn.com
+  servername: aws48-a255.ir-learn.com
   tls: true
   type: vless
   udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  uuid: 96ef3729-5154-4be4-a050-92e7f1d7088e
+  ws-opts:
+    headers: {}
+    path: /Cpanel/Api/Logs/key=r8324wmvfdr2r5jzl5sd0dhxwu19h6dlpdw3xztiay6crnxjsblm2wo6bhhryulu
 - alterId: 0
   cipher: auto
-  name: vmess-2197935842
-  port: 11371
-  server: 178.93.212.6
-  servername: xmfhlpy.com
-  tls: true
+  name: 🏳️ ShatakVPN 856460
+  port: 18000
+  server: 23.162.200.198
   type: vmess
   udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
 proxy-groups:
 - name: PROXY
   proxies:
-  - 🇨🇦[www.v2nodes.com] ss-CA-1626...
-  - 🇨🇦 加拿大 | CAN
-  - vmess-2197935842
+  - '🇨🇦 加拿大 | CAN #2'
+  - shadowsocks-2178649028
+  - shadowsocks-2175423710
+  - 🆔ar14n24b 🔒 VL-WS-N/A ❔ XX 58ms
+  - 🏳️ ShatakVPN 856460
   type: select
 rules:
 - MATCH,PROXY

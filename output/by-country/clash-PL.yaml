@@ -1,0 +1,25 @@
+allow-lan: false
+log-level: info
+mode: rule
+port: 7890
+proxies:
+- client-fingerprint: qq
+  flow: xtls-rprx-vision
+  name: 🆔ar14n24b 🔒 VL-TCP- ❔ XX 131ms
+  port: 443
+  reality-opts:
+    public-key: bcyEv1CJt6exOyN9Mk1NnVxkMTbDVWFOMoqNRwIT3As
+  server: 144.31.5.74
+  servername: gmb2.khinikadze.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: de84ebc1-b565-4036-8bdd-5e6e3612a516
+proxy-groups:
+- name: PROXY
+  proxies:
+  - 🆔ar14n24b 🔒 VL-TCP- ❔ XX 131ms
+  type: select
+rules:
+- MATCH,PROXY
+socks-port: 7891

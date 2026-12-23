@@ -3,16 +3,26 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
-- name: hysteria2-2170929246
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+- name: 🏳️ ShatakVPN 282885
+  password: UX82473651
   port: 443
-  server: 202.146.222.29
-  skip-cert-verify: true
-  sni: https%25253a%25252f%25252ft.me%25252fwangcai2%2525ef%2525a3%2525bf%2525c3%2525bc%2525c3%2525a1%2525ef%2525a3%2525bf%2525c3%2525bc%2525c3%2525a1
-  type: hysteria2
-- client-fingerprint: chrome
+  server: 185.14.47.138
+  sni: peaceful-lamprey.otter826.click
+  type: trojan
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: vmess-2173250315
+  port: 1270
+  server: 151.247.44.17
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- client-fingerprint: random
   flow: xtls-rprx-vision
-  name: vless-2174174760
+  name: vless-2170337377
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
@@ -23,19 +33,12 @@ proxies:
   type: vless
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- name: hysteria2-2123379180
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  port: 443
-  server: 202.146.222.29
-  skip-cert-verify: true
-  sni: https%253a%252f%252ft.me%252fwangcai2%25c3%25b0%255cx9f%255cx87%25c2%25a8%25c3%25b0%255cx9f%255cx87%25c2%25b3
-  type: hysteria2
 proxy-groups:
 - name: PROXY
   proxies:
-  - hysteria2-2170929246
-  - vless-2174174760
-  - hysteria2-2123379180
+  - 🏳️ ShatakVPN 282885
+  - vmess-2173250315
+  - vless-2170337377
   type: select
 rules:
 - MATCH,PROXY

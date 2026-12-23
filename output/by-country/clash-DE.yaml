@@ -3,6 +3,20 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
+- name: 🔒 TR-TCP-TLS 🇺🇸 US-157.254.38.210 20003
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  port: 20003
+  server: 157.254.38.210
+  sni: hk.catxstar.com
+  type: trojan
+  udp: true
+- cipher: aes-256-gcm
+  name: 🏳️ ShatakVPN 653739
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.242.31.180
+  type: ss
+  udp: true
 - client-fingerprint: chrome
   name: 🔒 VL-WS-TLS 🏴‍☠️ NA-188.114.97.6 2083
   network: ws
@@ -17,8 +31,21 @@ proxies:
     headers:
       Host: site.check-looks.space
     path: /
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🏳️ ShatakVPN 213911
+  port: 443
+  reality-opts:
+    public-key: z2iQILvRZy1tKmZcpgxDIl8re0M6NikdeJxyGEdUTAU
+    short-id: e868a1491c7bbafe
+  server: 151.241.173.174
+  servername: www.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 188d6799-e350-489d-929a-9a598fdf187f
 - client-fingerprint: qq
-  name: 🏳️ ShatakVPN 999773
+  name: 🔒 VL-WS-TLS 🏴‍☠️ NA-188.114.99.137 2083
   network: ws
   port: 2083
   server: 188.114.99.137
@@ -30,12 +57,51 @@ proxies:
   ws-opts:
     headers:
       Host: site.check-looks.space
-    path: /?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560
+    path: /
+- client-fingerprint: qq
+  name: 🆔ar14n24b 🔒 VL-WS-N/A ❔ XX 6ms
+  network: ws
+  port: 2083
+  server: 188.114.99.137
+  servername: site.check-looks.space
+  tls: true
+  type: vless
+  udp: true
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  ws-opts:
+    headers:
+      Host: site.check-looks.space
+    path: /
+- client-fingerprint: chrome
+  grpc-opts:
+    grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
+  name: 🔒 VL-GRPC-TLS 🇩🇪 DE-179.254.166.3 443
+  network: grpc
+  port: 443
+  server: 179.254.166.3
+  servername: graphregion.cleanfoodshop.org
+  tls: true
+  type: vless
+  udp: true
+  uuid: 1c8a8bf6-f6a6-40a4-a573-4db5010b2bd2
+- cipher: chacha20-ietf-poly1305
+  name: 🇳🇱[www.v2nodes.com] ss-NL-1618...
+  password: 29ZZXVa34x7sC48w9FKQ54UKHiJJGTVgKFppBRgviLrVCAYVVyKZdD3obbpjCyk31V5b2G2d7xzqmaPBFdcheCVB9UQ4ZghF
+  port: 51628
+  server: 156.67.120.205
+  type: ss
+  udp: true
 proxy-groups:
 - name: PROXY
   proxies:
+  - 🔒 TR-TCP-TLS 🇺🇸 US-157.254.38.210 20003
+  - 🏳️ ShatakVPN 653739
   - 🔒 VL-WS-TLS 🏴‍☠️ NA-188.114.97.6 2083
-  - 🏳️ ShatakVPN 999773
+  - 🏳️ ShatakVPN 213911
+  - 🔒 VL-WS-TLS 🏴‍☠️ NA-188.114.99.137 2083
+  - 🆔ar14n24b 🔒 VL-WS-N/A ❔ XX 6ms
+  - 🔒 VL-GRPC-TLS 🇩🇪 DE-179.254.166.3 443
+  - 🇳🇱[www.v2nodes.com] ss-NL-1618...
   type: select
 rules:
 - MATCH,PROXY
