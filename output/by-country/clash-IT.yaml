@@ -4,30 +4,40 @@ mode: rule
 port: 7890
 proxies:
 - cipher: aes-256-gcm
-  name: 🏳️ ShatakVPN 735967
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 2999
-  server: 202.50.253.45
+  name: 🇮🇹[www.v2nodes.com] ss-IT-1623...
+  password: itzvpn@321
+  port: 8388
+  server: 57.131.27.21
   type: ss
   udp: true
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🆔lrnbymaa 🔒 VL-TCP- ❔ XX 134ms
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 81.22.36.7
-  servername: cloudflare.com
-  tls: true
-  type: vless
+- cipher: aes-256-gcm
+  name: 🏳️ ShatakVPN 184335
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.65
+  type: ss
   udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- cipher: aes-256-gcm
+  name: '🇮🇹 意大利 | ITA #1'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.65
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🏳️ ShatakVPN 120140
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 2999
+  server: 202.50.253.18
+  type: ss
+  udp: true
 proxy-groups:
 - name: PROXY
   proxies:
-  - 🏳️ ShatakVPN 735967
-  - 🆔lrnbymaa 🔒 VL-TCP- ❔ XX 134ms
+  - 🇮🇹[www.v2nodes.com] ss-IT-1623...
+  - 🏳️ ShatakVPN 184335
+  - '🇮🇹 意大利 | ITA #1'
+  - 🏳️ ShatakVPN 120140
   type: select
 rules:
 - MATCH,PROXY

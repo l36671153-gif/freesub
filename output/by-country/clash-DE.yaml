@@ -3,105 +3,109 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
-- name: 🔒 TR-TCP-TLS 🇺🇸 US-157.254.38.210 20003
+- client-fingerprint: chrome
+  name: 🆔ar14n24b 🔒 VL-WS-N/A ❔ XX 126ms
+  network: ws
+  port: 443
+  server: aws28-0cb6.ir-learn.com
+  servername: aws28-0cb6.ir-learn.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 7105fc6b-928b-4526-936b-1ee8eb154796
+  ws-opts:
+    headers: {}
+    path: /Cpanel/Api/Logs/key=m2tf7i63ju60i14jva3f8c2eofa3481j2ai7gpwxx3dihnqrvli1xyrqx181g4u8
+- alterId: 0
+  cipher: auto
+  name: 🏳️ ShatakVPN 704547
+  port: 1270
+  server: 82.153.62.26
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🏳️ ShatakVPN 689886
+  port: 1270
+  server: 82.153.62.71
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 🏳️ ShatakVPN 213819
   password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
   port: 20003
   server: 157.254.38.210
   sni: hk.catxstar.com
   type: trojan
   udp: true
-- cipher: aes-256-gcm
-  name: 🏳️ ShatakVPN 653739
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 151.242.31.180
-  type: ss
-  udp: true
-- client-fingerprint: chrome
-  name: 🔒 VL-WS-TLS 🏴‍☠️ NA-188.114.97.6 2083
-  network: ws
-  port: 2083
-  server: 188.114.97.6
-  servername: site.check-looks.space
-  tls: true
-  type: vless
-  udp: true
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  ws-opts:
-    headers:
-      Host: site.check-looks.space
-    path: /
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 🏳️ ShatakVPN 213911
+  name: 🆔anty_filter 🔒 VL-TCP- ❔ XX 121ms
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 178.208.186.7
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: 🆔anty_filter 🔒 VL-TCP- ❔ XX 123ms
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 79.127.141.110
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🏳️ ShatakVPN 362515
   port: 443
   reality-opts:
-    public-key: z2iQILvRZy1tKmZcpgxDIl8re0M6NikdeJxyGEdUTAU
-    short-id: e868a1491c7bbafe
-  server: 151.241.173.174
-  servername: www.apple.com
+    public-key: GWAB1Wid-gJl3-jfLmi_2Ab4qv_2pPEJZlnK2hNQczk
+    short-id: 158e0d07275f5969
+  server: 91.98.98.152
+  servername: www.asus.com
   tls: true
   type: vless
   udp: true
-  uuid: 188d6799-e350-489d-929a-9a598fdf187f
-- client-fingerprint: qq
-  name: 🔒 VL-WS-TLS 🏴‍☠️ NA-188.114.99.137 2083
-  network: ws
-  port: 2083
-  server: 188.114.99.137
-  servername: site.check-looks.space
-  tls: true
-  type: vless
-  udp: true
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  ws-opts:
-    headers:
-      Host: site.check-looks.space
-    path: /
-- client-fingerprint: qq
-  name: 🆔ar14n24b 🔒 VL-WS-N/A ❔ XX 6ms
-  network: ws
-  port: 2083
-  server: 188.114.99.137
-  servername: site.check-looks.space
-  tls: true
-  type: vless
-  udp: true
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  ws-opts:
-    headers:
-      Host: site.check-looks.space
-    path: /
+  uuid: e3861ee2-1512-496c-bd5f-c49ca2608776
 - client-fingerprint: chrome
-  grpc-opts:
-    grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
-  name: 🔒 VL-GRPC-TLS 🇩🇪 DE-179.254.166.3 443
-  network: grpc
+  flow: xtls-rprx-vision
+  name: 🆔ar14n24b 🔒 VL-TCP- ❔ XX 134ms
   port: 443
-  server: 179.254.166.3
-  servername: graphregion.cleanfoodshop.org
+  reality-opts:
+    public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
+    short-id: eb3f70d5c2adb308
+  server: leviko-de3481.shopingggg.ir
+  servername: anytype.io
   tls: true
   type: vless
   udp: true
-  uuid: 1c8a8bf6-f6a6-40a4-a573-4db5010b2bd2
-- cipher: chacha20-ietf-poly1305
-  name: 🇳🇱[www.v2nodes.com] ss-NL-1618...
-  password: 29ZZXVa34x7sC48w9FKQ54UKHiJJGTVgKFppBRgviLrVCAYVVyKZdD3obbpjCyk31V5b2G2d7xzqmaPBFdcheCVB9UQ4ZghF
-  port: 51628
-  server: 156.67.120.205
-  type: ss
-  udp: true
+  uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
 proxy-groups:
 - name: PROXY
   proxies:
-  - 🔒 TR-TCP-TLS 🇺🇸 US-157.254.38.210 20003
-  - 🏳️ ShatakVPN 653739
-  - 🔒 VL-WS-TLS 🏴‍☠️ NA-188.114.97.6 2083
-  - 🏳️ ShatakVPN 213911
-  - 🔒 VL-WS-TLS 🏴‍☠️ NA-188.114.99.137 2083
-  - 🆔ar14n24b 🔒 VL-WS-N/A ❔ XX 6ms
-  - 🔒 VL-GRPC-TLS 🇩🇪 DE-179.254.166.3 443
-  - 🇳🇱[www.v2nodes.com] ss-NL-1618...
+  - 🆔ar14n24b 🔒 VL-WS-N/A ❔ XX 126ms
+  - 🏳️ ShatakVPN 704547
+  - 🏳️ ShatakVPN 689886
+  - 🏳️ ShatakVPN 213819
+  - 🆔anty_filter 🔒 VL-TCP- ❔ XX 121ms
+  - 🆔anty_filter 🔒 VL-TCP- ❔ XX 123ms
+  - 🏳️ ShatakVPN 362515
+  - 🆔ar14n24b 🔒 VL-TCP- ❔ XX 134ms
   type: select
 rules:
 - MATCH,PROXY

@@ -3,6 +3,47 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
+- cipher: aes-256-gcm
+  name: 🏳️ ShatakVPN 245071
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 198.244.201.129
+  type: ss
+  udp: true
+- cipher: aes-128-gcm
+  name: 🏳️ ShatakVPN 106929
+  password: shadowsocks
+  port: 443
+  server: 141.98.101.178
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🏳️ ShatakVPN 209363
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 198.244.202.215
+  type: ss
+  udp: true
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🆔ar14n24b 🔒 VL-TCP- ❔ XX 114ms
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 212.135.83.7
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- cipher: aes-256-gcm
+  name: 🏳️ ShatakVPN 708171
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 87.82.61.90
+  type: ss
+  udp: true
 - client-fingerprint: chrome
   name: 🆔lrnbymaa 🔒 VL-WS-N/A ❔ XX 111ms
   network: ws
@@ -16,10 +57,23 @@ proxies:
   ws-opts:
     headers: {}
     path: /Cpanel/Api/Logs/key=vrfwk2xglf1to2yeuv6ggwo0ggznutl7ispy8ryea339666zop3s3mqxf8x1feuh
+- cipher: aes-256-gcm
+  name: 🏳️ ShatakVPN 231686
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 149.7.16.86
+  type: ss
+  udp: true
 proxy-groups:
 - name: PROXY
   proxies:
+  - 🏳️ ShatakVPN 245071
+  - 🏳️ ShatakVPN 106929
+  - 🏳️ ShatakVPN 209363
+  - 🆔ar14n24b 🔒 VL-TCP- ❔ XX 114ms
+  - 🏳️ ShatakVPN 708171
   - 🆔lrnbymaa 🔒 VL-WS-N/A ❔ XX 111ms
+  - 🏳️ ShatakVPN 231686
   type: select
 rules:
 - MATCH,PROXY
