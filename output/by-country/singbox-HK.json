@@ -2,9 +2,20 @@
   "version": 1,
   "outbounds": [
     {
+      "type": "trojan",
+      "tag": "trojan-2158904182",
+      "server": "185.14.47.138",
+      "server_port": 443,
+      "password": "UX82473651",
+      "tls": {
+        "enabled": true,
+        "server_name": "peaceful-lamprey.otter826.click"
+      }
+    },
+    {
       "type": "vless",
-      "tag": "🆔ar14n24b 🔒 VL-TCP- ❔ XX 117ms",
-      "server": "212.60.154.7",
+      "tag": "vless-2175263150",
+      "server": "151.247.44.16",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
@@ -13,7 +24,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "random"
         },
         "reality": {
           "enabled": true,

@@ -3,29 +3,23 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
-- name: hysteria2-2193957582
-  password: oracle_hy2_pass_2026
-  port: 8443
-  server: 129.225.181.46
+- cipher: aes-256-gcm
+  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #3'
+  password: '123456'
+  port: 5555
+  server: 8.216.9.151
+  type: ss
+  udp: true
+- name: hysteria2-2183431076
+  password: 9df5fd4683520f3ca1b87bf140efd3e3
+  port: 443
+  server: 185.184.223.135
   skip-cert-verify: true
-  sni: 129.225.181.46%252cjp%252cjp
+  sni: 185.184.223.135
   type: hysteria2
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: vless-2181972867
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 82.47.148.34
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🏳️ ShatakVPN 957090
+  name: vless-2161636398
   port: 443
   reality-opts:
     public-key: Nc7wIydanjj4LtDZvMI6UKR5Tbt1Tl2RmCTPFVbR3EA
@@ -36,115 +30,32 @@ proxies:
   type: vless
   udp: true
   uuid: 7d68db13-75fc-4b2f-a2c6-e4923dc3d308
-- name: hysteria2-2076600409
-  password: oracle_hy2_pass_2026
-  port: 8443
-  server: 129.225.181.46
-  skip-cert-verify: true
-  sni: 'off'
-  type: hysteria2
 - cipher: aes-256-gcm
-  name: shadowsocks-2072887547
+  name: shadowsocks-2072887552
   password: '123456'
   port: 5555
-  server: 8.216.15.55
-  type: ss
-  udp: true
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: vless-2071204411
-  port: 443
-  reality-opts:
-    public-key: 99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8
-    short-id: 684c7531e599dec0
-  server: 158.101.151.157
-  servername: www.microsoft.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 66171cbe-0b4b-4b24-99f6-d5a822f4dc9a
-- cipher: aes-256-gcm
-  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #9'
-  password: '123456'
-  port: 5555
-  server: 8.216.9.42
+  server: 8.216.17.189
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #14'
+  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #16'
   password: '123456'
   port: 5555
   server: 8.216.9.217
   type: ss
   udp: true
-- name: hysteria2-2185585343
-  password: oracle_hy2_pass_2026
-  port: 8443
-  server: 129.225.181.46
-  skip-cert-verify: true
-  sni: bing.com%252525252cjp
-  type: hysteria2
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: vless-2176633115
-  port: 443
-  reality-opts:
-    public-key: qU5Hj4zl68gH-PoXoM8mFW0Ow0HT0xbxsbwgk5aQ0Co
-    short-id: e60808a5876b245d
-  server: 38.207.136.179
-  servername: www.apple.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: aadf7985-9cc4-456b-b8ec-7cdd7d5f11a6
 - cipher: aes-256-gcm
-  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #7'
+  name: 🏳️ ShatakVPN 511642
   password: '123456'
   port: 5555
-  server: 8.216.9.154
+  server: 8.209.198.176
   type: ss
   udp: true
 - alterId: 0
   cipher: auto
-  name: 🏳️ ShatakVPN 445677
-  port: 11371
-  server: 82.47.148.15
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: vless-2179880793
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 82.47.148.25
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- alterId: 0
-  cipher: auto
-  name: vmess-2075662561
-  network: ws
-  port: 8880
-  server: 161.33.20.255
-  type: vmess
-  udp: true
-  uuid: e0856508-d693-450a-a099-455091dc4f25
-  ws-opts:
-    headers:
-      Host: 161.33.20.255
-    path: /e0856508-d693-450a-a099-455091dc4f25-vm
-- alterId: 0
-  cipher: auto
-  name: 🏳️ ShatakVPN 421903
-  port: 11371
-  server: 82.47.148.33
+  name: vmess-2186051548
+  port: 1270
+  server: 82.47.148.26
   servername: xmfhlpy.com
   tls: true
   type: vmess
@@ -153,21 +64,13 @@ proxies:
 proxy-groups:
 - name: PROXY
   proxies:
-  - hysteria2-2193957582
-  - vless-2181972867
-  - 🏳️ ShatakVPN 957090
-  - hysteria2-2076600409
-  - shadowsocks-2072887547
-  - vless-2071204411
-  - '🇯🇵[www.v2nodes.com] ss-JP-1625... #9'
-  - '🇯🇵[www.v2nodes.com] ss-JP-1625... #14'
-  - hysteria2-2185585343
-  - vless-2176633115
-  - '🇯🇵[www.v2nodes.com] ss-JP-1625... #7'
-  - 🏳️ ShatakVPN 445677
-  - vless-2179880793
-  - vmess-2075662561
-  - 🏳️ ShatakVPN 421903
+  - '🇯🇵[www.v2nodes.com] ss-JP-1625... #3'
+  - hysteria2-2183431076
+  - vless-2161636398
+  - shadowsocks-2072887552
+  - '🇯🇵[www.v2nodes.com] ss-JP-1625... #16'
+  - 🏳️ ShatakVPN 511642
+  - vmess-2186051548
   type: select
 rules:
 - MATCH,PROXY

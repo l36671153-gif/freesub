@@ -2,8 +2,28 @@
   "version": 1,
   "outbounds": [
     {
+      "type": "vless",
+      "tag": "🆔ar14n24b 🔒 VL-WS-N/A ❔ XX 58ms",
+      "server": "aws48-a255.ir-learn.com",
+      "server_port": 443,
+      "uuid": "96ef3729-5154-4be4-a050-92e7f1d7088e",
+      "tls": {
+        "enabled": true,
+        "server_name": "aws48-a255.ir-learn.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/Cpanel/Api/Logs/key=r8324wmvfdr2r5jzl5sd0dhxwu19h6dlpdw3xztiay6crnxjsblm2wo6bhhryulu",
+        "headers": {}
+      }
+    },
+    {
       "type": "vmess",
-      "tag": "vmess-2170329503",
+      "tag": "vmess-2170079037",
       "server": "134.195.196.211",
       "server_port": 18000,
       "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
@@ -12,12 +32,24 @@
     },
     {
       "type": "vmess",
-      "tag": "vmess-2170704388",
-      "server": "134.195.196.211",
-      "server_port": 18000,
-      "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
+      "tag": "🏳️ ShatakVPN 172657",
+      "server": "178.93.212.222",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
-      "alter_id": 0
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com"
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🏳️ ShatakVPN 146393",
+      "server": "178.93.212.90",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "type": "direct",

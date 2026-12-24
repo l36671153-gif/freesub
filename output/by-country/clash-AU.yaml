@@ -3,20 +3,17 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
-- alterId: 0
-  cipher: auto
-  name: vmess-2184830599
-  port: 1270
-  server: 158.173.18.208
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
+- cipher: aes-256-gcm
+  name: 🇦🇺[www.v2nodes.com] ss-AU-1626...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 158.173.18.9
+  type: ss
   udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 proxy-groups:
 - name: PROXY
   proxies:
-  - vmess-2184830599
+  - 🇦🇺[www.v2nodes.com] ss-AU-1626...
   type: select
 rules:
 - MATCH,PROXY
