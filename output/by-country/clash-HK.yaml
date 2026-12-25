@@ -3,47 +3,25 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
-- name: hysteria2-1828371668
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  port: 443
-  server: 202.146.222.89
-  skip-cert-verify: true
-  sni: t.me
-  type: hysteria2
-- name: hysteria2-2152761534
+- name: hysteria2-2170929253
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   port: 443
   server: 202.146.222.29
   skip-cert-verify: true
-  sni: https%25253a%25252f%25252ft.me%25252fwangcai2%2525c3%2525b0%25255cx9f%25255cx87%2525c2%2525a8%2525c3%2525b0%25255cx9f%25255cx87%2525c2%2525b3
+  sni: https%25253a%25252f%25252ft.me%25252fwangcai2%2525d1%252580%2525d2%2525b9%2525d2%2525af%2525d1%252580%2525d2%2525b9%2525d2%2525af
   type: hysteria2
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: vless-2175747485
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 151.247.44.16
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- name: hysteria2-2074642012
+- name: hysteria2-2170929269
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   port: 443
   server: 202.146.222.29
   skip-cert-verify: true
-  sni: https%253a%252f%252ft.me%252fwangcai2%25f0%259f%2587%25a8%25f0%259f%2587%25b3
+  sni: https%25253a%25252f%25252ft.me%25252fwangcai2%2525e2%252581%2525bf%2525c3%25259f%2525c2%2525ab%2525e2%252581%2525bf%2525c3%25259f
   type: hysteria2
 proxy-groups:
 - name: PROXY
   proxies:
-  - hysteria2-1828371668
-  - hysteria2-2152761534
-  - vless-2175747485
-  - hysteria2-2074642012
+  - hysteria2-2170929253
+  - hysteria2-2170929269
   type: select
 rules:
 - MATCH,PROXY

@@ -4,31 +4,48 @@ mode: rule
 port: 7890
 proxies:
 - client-fingerprint: chrome
-  name: 🇩🇪 德国 | DEU
-  network: ws
+  flow: xtls-rprx-vision
+  name: 🆔vpnbaz 🔒 VL-TCP- ❔ XX 127ms
   port: 443
-  server: www.musinsa.com
-  servername: xx.jimobenpao.com
+  reality-opts:
+    public-key: GWAB1Wid-gJl3-jfLmi_2Ab4qv_2pPEJZlnK2hNQczk
+    short-id: 158e0d07275f5969
+  server: 91.98.98.152
+  servername: www.asus.com
   tls: true
   type: vless
   udp: true
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  uuid: e3861ee2-1512-496c-bd5f-c49ca2608776
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: 🆔fr33c0nfig 🔒 VL-TCP- ❔ XX 116ms
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 64.204.147.115
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: qq
+  name: 🔒 VL-WS-TLS 🏴‍☠️ NA-188.114.99.137 2083
+  network: ws
+  port: 2083
+  server: 188.114.99.137
+  servername: site.check-looks.space
+  tls: true
+  type: vless
+  udp: true
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
   ws-opts:
     headers:
-      Host: xx.jimobenpao.com
-    path: /
-- client-fingerprint: chrome
-  name: 🔒 VL-TCP-TLS 🇩🇪 DE-94.103.168.210 2087
-  port: 2087
-  server: 94.103.168.210
-  servername: yutrtgb.localip.ir
-  tls: true
-  type: vless
-  udp: true
-  uuid: 92a188aa-2e86-4557-bd30-b2079a70f824
+      Host: site.check-looks.space
+    path: /?TELEGRAM--canfingV2rayNG--canfingV2rayNG--canfingV2rayNG--canfingV2rayNG?ed=2560
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 🆔anty_filter 🔒 VL-TCP- ❔ XX 116ms
+  name: 🏳️ ShatakVPN 952303
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
@@ -39,23 +56,9 @@ proxies:
   type: vless
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- cipher: aes-256-gcm
-  name: '🇩🇪[www.v2nodes.com] ss-DE-1626... #3'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 64.204.147.81
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🏳️ ShatakVPN 738580
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 217.216.246.9
-  type: ss
-  udp: true
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 🏳️ ShatakVPN 683452
+  name: 🏳️ ShatakVPN 832180
   port: 443
   reality-opts:
     public-key: vnjp7zIK2H3CGdjSis_79KXqS6IG-opmpbETPUD-EC8
@@ -66,33 +69,22 @@ proxies:
   type: vless
   udp: true
   uuid: bc058e69-0444-4c7b-98da-bd67f0b143da
-- client-fingerprint: chrome
-  name: 🏳️ ShatakVPN 214561
-  port: 2087
-  server: 94.103.168.210
-  servername: yutrtgb.localip.ir
-  tls: true
-  type: vless
-  udp: true
-  uuid: 92a188aa-2e86-4557-bd30-b2079a70f824
-- cipher: aes-256-gcm
-  name: 🏳️ ShatakVPN 121302
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 82.153.62.18
-  type: ss
+- name: 🔒 TR-TCP-TLS 🇺🇸 US-157.254.38.210 20003
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  port: 20003
+  server: 157.254.38.210
+  sni: hk.catxstar.com
+  type: trojan
   udp: true
 proxy-groups:
 - name: PROXY
   proxies:
-  - 🇩🇪 德国 | DEU
-  - 🔒 VL-TCP-TLS 🇩🇪 DE-94.103.168.210 2087
-  - 🆔anty_filter 🔒 VL-TCP- ❔ XX 116ms
-  - '🇩🇪[www.v2nodes.com] ss-DE-1626... #3'
-  - 🏳️ ShatakVPN 738580
-  - 🏳️ ShatakVPN 683452
-  - 🏳️ ShatakVPN 214561
-  - 🏳️ ShatakVPN 121302
+  - 🆔vpnbaz 🔒 VL-TCP- ❔ XX 127ms
+  - 🆔fr33c0nfig 🔒 VL-TCP- ❔ XX 116ms
+  - 🔒 VL-WS-TLS 🏴‍☠️ NA-188.114.99.137 2083
+  - 🏳️ ShatakVPN 952303
+  - 🏳️ ShatakVPN 832180
+  - 🔒 TR-TCP-TLS 🇺🇸 US-157.254.38.210 20003
   type: select
 rules:
 - MATCH,PROXY

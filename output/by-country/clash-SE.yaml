@@ -3,17 +3,23 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
-- cipher: aes-256-gcm
-  name: 🇸🇪[www.v2nodes.com] ss-SE-1626...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 151.247.88.9
-  type: ss
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 🆔soskeynet 🔒 VL-TCP- 🇸🇪 SE 152ms
+  port: 443
+  reality-opts:
+    public-key: zHH1C7H5-EM31UUzYSN5DjlZb_UyZC_Q7Y8HJYaPPAA
+    short-id: 936ad79fe3e2d65a
+  server: se.bvps.cloud
+  servername: se.bvps.cloud
+  tls: true
+  type: vless
   udp: true
+  uuid: a5d47cbf-5cc7-4054-a4af-9db90eb080f1
 proxy-groups:
 - name: PROXY
   proxies:
-  - 🇸🇪[www.v2nodes.com] ss-SE-1626...
+  - 🆔soskeynet 🔒 VL-TCP- 🇸🇪 SE 152ms
   type: select
 rules:
 - MATCH,PROXY
