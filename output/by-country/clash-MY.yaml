@@ -1,0 +1,29 @@
+allow-lan: false
+log-level: info
+mode: rule
+port: 7890
+proxies:
+- alterId: 0
+  cipher: auto
+  name: 🏳️ ShatakVPN 910855
+  port: 10000
+  server: 47.250.135.244
+  type: vmess
+  udp: true
+  uuid: aedc66b8-99d7-4a21-8310-61870e7f870d
+- cipher: aes-256-gcm
+  name: shadowsocks-2170321890
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 152.233.3.33
+  type: ss
+  udp: true
+proxy-groups:
+- name: PROXY
+  proxies:
+  - 🏳️ ShatakVPN 910855
+  - shadowsocks-2170321890
+  type: select
+rules:
+- MATCH,PROXY
+socks-port: 7891

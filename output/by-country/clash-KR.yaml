@@ -3,39 +3,23 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
-- name: hysteria2-2174730785
-  password: 1671a252e2a97dc2bda4e515475931da
-  port: 50160
-  server: 132.226.226.189
-  skip-cert-verify: true
-  sni: www.bing.com,kr,kr
-  type: hysteria2
-- client-fingerprint: firefox
+- client-fingerprint: random
   flow: xtls-rprx-vision
-  name: vless-2223056200
+  name: vless-2207879745
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  server: 64.176.226.66
+  server: 158.247.239.153
   servername: cloudflare.com
   tls: true
   type: vless
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- name: hysteria2-2169103705
-  password: 1671a252e2a97dc2bda4e515475931da
-  port: 50160
-  server: 132.226.226.189
-  skip-cert-verify: true
-  sni: 132.226.226.189%2ckr
-  type: hysteria2
 proxy-groups:
 - name: PROXY
   proxies:
-  - hysteria2-2174730785
-  - vless-2223056200
-  - hysteria2-2169103705
+  - vless-2207879745
   type: select
 rules:
 - MATCH,PROXY

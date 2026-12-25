@@ -2,55 +2,58 @@
   "version": 1,
   "outbounds": [
     {
+      "type": "vless",
+      "tag": "🆔ar14n24b 🔒 VL-WS-N/A ❔ XX 40ms",
+      "server": "aws48-a255.ir-learn.com",
+      "server_port": 443,
+      "uuid": "96ef3729-5154-4be4-a050-92e7f1d7088e",
+      "tls": {
+        "enabled": true,
+        "server_name": "aws48-a255.ir-learn.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/Cpanel/Api/Logs/key=r8324wmvfdr2r5jzl5sd0dhxwu19h6dlpdw3xztiay6crnxjsblm2wo6bhhryulu",
+        "headers": {}
+      }
+    },
+    {
       "type": "vmess",
-      "tag": "vmess-1853452284",
-      "server": "23.162.200.198",
+      "tag": "vmess-2166115816",
+      "server": "134.195.196.211",
       "server_port": 18000,
       "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
       "security": "auto",
       "alter_id": 0
     },
     {
-      "type": "vmess",
-      "tag": "vmess-2173871791",
-      "server": "178.93.212.195",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "alter_id": 0,
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com"
-      }
-    },
-    {
       "type": "shadowsocks",
-      "tag": "🇨🇦[www.v2nodes.com] ss-CA-1625... #4",
-      "server": "178.93.212.153",
+      "tag": "shadowsocks-2175423709",
+      "server": "178.93.212.216",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "type": "vmess",
-      "tag": "🏳️ ShatakVPN 841663",
-      "server": "178.93.212.15",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "tag": "vmess-2145244264",
+      "server": "134.195.196.211",
+      "server_port": 18000,
+      "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
       "security": "auto",
-      "alter_id": 0,
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com"
-      }
+      "alter_id": 0
     },
     {
       "type": "shadowsocks",
-      "tag": "shadowsocks-1827964140",
-      "server": "138.197.141.58",
-      "server_port": 8080,
-      "method": "rc4-md5",
-      "password": "14fFPrbezE3HDZzsMOr6"
+      "tag": "🇨🇦[www.v2nodes.com] ss-CA-1625... #1",
+      "server": "178.93.212.27",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "type": "direct",

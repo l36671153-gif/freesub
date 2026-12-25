@@ -3,88 +3,25 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🆔vpnbaz 🔒 VL-TCP- ❔ XX 127ms
+- cipher: 2022-blake3-chacha20-poly1305
+  name: 🆔soskeynet 🔒 SS-TCP-TLS 🇮🇪 IE 92ms
+  password: o7Z8r8ua39/O48+eORhSg63RNTiwPwwT3//0I35got0=
   port: 443
-  reality-opts:
-    public-key: GWAB1Wid-gJl3-jfLmi_2Ab4qv_2pPEJZlnK2hNQczk
-    short-id: 158e0d07275f5969
-  server: 91.98.98.152
-  servername: www.asus.com
-  tls: true
-  type: vless
+  server: 3.252.157.78
+  type: ss
   udp: true
-  uuid: e3861ee2-1512-496c-bd5f-c49ca2608776
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: 🆔fr33c0nfig 🔒 VL-TCP- ❔ XX 116ms
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 64.204.147.115
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: qq
-  name: 🔒 VL-WS-TLS 🏴‍☠️ NA-188.114.99.137 2083
-  network: ws
-  port: 2083
-  server: 188.114.99.137
-  servername: site.check-looks.space
-  tls: true
-  type: vless
-  udp: true
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  ws-opts:
-    headers:
-      Host: site.check-looks.space
-    path: /?TELEGRAM--canfingV2rayNG--canfingV2rayNG--canfingV2rayNG--canfingV2rayNG?ed=2560
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🏳️ ShatakVPN 952303
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 178.208.186.7
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🏳️ ShatakVPN 832180
+- cipher: 2022-blake3-chacha20-poly1305
+  name: 🆔ar14n24b 🔒 SS-TCP-TLS ❔ XX 90ms
+  password: x1WCLDGbNF+B51OKTuk3f3QXMUrMp3egH/0RIhX95Po=
   port: 443
-  reality-opts:
-    public-key: vnjp7zIK2H3CGdjSis_79KXqS6IG-opmpbETPUD-EC8
-    short-id: 15affa0af66dfc79
-  server: 130.12.242.106
-  servername: deepl.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: bc058e69-0444-4c7b-98da-bd67f0b143da
-- name: 🔒 TR-TCP-TLS 🇺🇸 US-157.254.38.210 20003
-  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
-  port: 20003
-  server: 157.254.38.210
-  sni: hk.catxstar.com
-  type: trojan
+  server: 108.130.109.144
+  type: ss
   udp: true
 proxy-groups:
 - name: PROXY
   proxies:
-  - 🆔vpnbaz 🔒 VL-TCP- ❔ XX 127ms
-  - 🆔fr33c0nfig 🔒 VL-TCP- ❔ XX 116ms
-  - 🔒 VL-WS-TLS 🏴‍☠️ NA-188.114.99.137 2083
-  - 🏳️ ShatakVPN 952303
-  - 🏳️ ShatakVPN 832180
-  - 🔒 TR-TCP-TLS 🇺🇸 US-157.254.38.210 20003
+  - 🆔soskeynet 🔒 SS-TCP-TLS 🇮🇪 IE 92ms
+  - 🆔ar14n24b 🔒 SS-TCP-TLS ❔ XX 90ms
   type: select
 rules:
 - MATCH,PROXY
