@@ -3,43 +3,12 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
-- alterId: 0
-  cipher: auto
-  name: vmess-2208974938
-  port: 11371
-  server: 82.47.148.15
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: trojan-2155404670
-  password: UX82473651
-  port: 443
-  server: 94.177.131.173
-  sni: logical-kodiak.otter826.click
-  type: trojan
-  udp: true
 - cipher: aes-256-gcm
-  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #17'
+  name: 🏳️ ShatakVPN 460459
   password: '123456'
-  port: 5555
-  server: 8.216.14.94
+  port: 6666
+  server: 8.216.17.86
   type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #6'
-  password: '123456'
-  port: 5555
-  server: 8.216.17.52
-  type: ss
-  udp: true
-- name: trojan-2158697903
-  password: UX82473651
-  port: 443
-  server: logical-kodiak.otter826.click
-  sni: logical-kodiak.otter826.click
-  type: trojan
   udp: true
 - alterId: 0
   cipher: auto
@@ -51,92 +20,73 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🏳️ ShatakVPN 598010
-  port: 11371
-  server: 82.47.148.6
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: vless-2184939796
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 82.47.148.34
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- name: trojan-2155860653
-  password: UX82473651
-  port: 443
-  server: logical-kodiak.otter826.click
-  sni: logical-kodiak.otter826.click
-  type: trojan
-  udp: true
 - cipher: aes-256-gcm
-  name: 🏳️ ShatakVPN 990171
+  name: 🏳️ ShatakVPN 761202
   password: '123456'
   port: 5555
-  server: 8.216.9.41
+  server: 8.209.221.183
   type: ss
   udp: true
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: vless-2176857899
-  port: 52014
+  name: vless-2118148536
+  port: 443
   reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 82.47.148.25
-  servername: cloudflare.com
+    public-key: qU5Hj4zl68gH-PoXoM8mFW0Ow0HT0xbxsbwgk5aQ0Co
+    short-id: e60808a5876b245d
+  server: 38.207.136.179
+  servername: www.apple.com
   tls: true
   type: vless
   udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- name: hysteria2-2170890825
+  uuid: aadf7985-9cc4-456b-b8ec-7cdd7d5f11a6
+- cipher: aes-256-gcm
+  name: 🏳️ ShatakVPN 728142
+  password: '123456'
+  port: 5555
+  server: 8.216.8.0
+  type: ss
+  udp: true
+- name: hysteria2-2162190747
   password: oracle_hy2_pass_2026
   port: 8443
   server: 129.225.181.46
   skip-cert-verify: true
-  sni: bing.com%2525252cjp
+  sni: bing.com%25252cjp
   type: hysteria2
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: vless-2183558657
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 82.47.148.34
-  servername: cloudflare.com
-  tls: true
-  type: vless
+- cipher: aes-256-gcm
+  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #7'
+  password: '123456'
+  port: 5555
+  server: 8.216.9.42
+  type: ss
   udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- cipher: aes-256-gcm
+  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #1'
+  password: '123456'
+  port: 5555
+  server: 8.209.245.25
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🏳️ ShatakVPN 399693
+  password: '123456'
+  port: 5555
+  server: 8.216.9.151
+  type: ss
+  udp: true
 proxy-groups:
 - name: PROXY
   proxies:
-  - vmess-2208974938
-  - trojan-2155404670
-  - '🇯🇵[www.v2nodes.com] ss-JP-1625... #17'
-  - '🇯🇵[www.v2nodes.com] ss-JP-1625... #6'
-  - trojan-2158697903
+  - 🏳️ ShatakVPN 460459
   - vmess-2184803350
-  - 🏳️ ShatakVPN 598010
-  - vless-2184939796
-  - trojan-2155860653
-  - 🏳️ ShatakVPN 990171
-  - vless-2176857899
-  - hysteria2-2170890825
-  - vless-2183558657
+  - 🏳️ ShatakVPN 761202
+  - vless-2118148536
+  - 🏳️ ShatakVPN 728142
+  - hysteria2-2162190747
+  - '🇯🇵[www.v2nodes.com] ss-JP-1625... #7'
+  - '🇯🇵[www.v2nodes.com] ss-JP-1625... #1'
+  - 🏳️ ShatakVPN 399693
   type: select
 rules:
 - MATCH,PROXY

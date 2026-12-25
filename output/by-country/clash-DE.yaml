@@ -3,42 +3,32 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: 🆔lrnbymaa 🔒 VL-TCP- ❔ XX 120ms
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 82.153.62.25
-  servername: cloudflare.com
+- client-fingerprint: chrome
+  name: 🇩🇪 德国 | DEU
+  network: ws
+  port: 443
+  server: www.musinsa.com
+  servername: xx.jimobenpao.com
   tls: true
   type: vless
   udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- cipher: aes-256-gcm
-  name: 🆔ar14n24b 🔒 SS-TCP-TLS ❔ XX 133ms
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 151.242.31.117
-  type: ss
-  udp: true
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  ws-opts:
+    headers:
+      Host: xx.jimobenpao.com
+    path: /
 - client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🆔ar14n24b 🔒 VL-TCP- ❔ XX 121ms
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 79.127.141.110
-  servername: cloudflare.com
+  name: 🔒 VL-TCP-TLS 🇩🇪 DE-94.103.168.210 2087
+  port: 2087
+  server: 94.103.168.210
+  servername: yutrtgb.localip.ir
   tls: true
   type: vless
   udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  uuid: 92a188aa-2e86-4557-bd30-b2079a70f824
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 🆔lrnbymaa 🔒 VL-TCP- ❔ XX 119ms
+  name: 🆔anty_filter 🔒 VL-TCP- ❔ XX 116ms
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
@@ -49,72 +39,60 @@ proxies:
   type: vless
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  name: 🆔ar14n24b 🔒 VL-TCP- ❔ XX 135ms
-  port: 443
-  reality-opts:
-    public-key: Zk12GHYB5_2cNFgJuHRQCN_VGIZfO7qhBuPsRlabalg
-    short-id: 755b0495328ac861
-  server: 84.75.64.151
-  servername: c3c488t.de27.hopnode.icu
-  tls: true
-  type: vless
-  udp: true
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-- name: 🏳️ ShatakVPN 122496
-  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
-  port: 20003
-  server: 217.217.222.230
-  sni: hk.catxstar.com
-  type: trojan
-  udp: true
 - cipher: aes-256-gcm
-  name: 🏳️ ShatakVPN 878053
+  name: '🇩🇪[www.v2nodes.com] ss-DE-1626... #3'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 82.153.62.90
+  server: 64.204.147.81
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🏳️ ShatakVPN 738580
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 217.216.246.9
   type: ss
   udp: true
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 🆔anty_filter 🔒 VL-TCP- ❔ XX 135ms
+  name: 🏳️ ShatakVPN 683452
   port: 443
   reality-opts:
-    public-key: GWAB1Wid-gJl3-jfLmi_2Ab4qv_2pPEJZlnK2hNQczk
-    short-id: 158e0d07275f5969
-  server: 91.98.98.152
-  servername: www.asus.com
+    public-key: vnjp7zIK2H3CGdjSis_79KXqS6IG-opmpbETPUD-EC8
+    short-id: 15affa0af66dfc79
+  server: 130.12.242.106
+  servername: deepl.com
   tls: true
   type: vless
   udp: true
-  uuid: e3861ee2-1512-496c-bd5f-c49ca2608776
-- cipher: chacha20-ietf-poly1305
-  name: 🇩🇪 德国 | DEU_2
-  password: xncV7u7I9d4RH22tGv_cisjitXez8003
-  port: 7341
-  server: 13.140.198.99
-  type: ss
+  uuid: bc058e69-0444-4c7b-98da-bd67f0b143da
+- client-fingerprint: chrome
+  name: 🏳️ ShatakVPN 214561
+  port: 2087
+  server: 94.103.168.210
+  servername: yutrtgb.localip.ir
+  tls: true
+  type: vless
   udp: true
+  uuid: 92a188aa-2e86-4557-bd30-b2079a70f824
 - cipher: aes-256-gcm
-  name: 🆔lrnbymaa 🔒 SS-TCP-TLS ❔ XX 125ms
+  name: 🏳️ ShatakVPN 121302
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 151.242.31.198
+  server: 82.153.62.18
   type: ss
   udp: true
 proxy-groups:
 - name: PROXY
   proxies:
-  - 🆔lrnbymaa 🔒 VL-TCP- ❔ XX 120ms
-  - 🆔ar14n24b 🔒 SS-TCP-TLS ❔ XX 133ms
-  - 🆔ar14n24b 🔒 VL-TCP- ❔ XX 121ms
-  - 🆔lrnbymaa 🔒 VL-TCP- ❔ XX 119ms
-  - 🆔ar14n24b 🔒 VL-TCP- ❔ XX 135ms
-  - 🏳️ ShatakVPN 122496
-  - 🏳️ ShatakVPN 878053
-  - 🆔anty_filter 🔒 VL-TCP- ❔ XX 135ms
-  - 🇩🇪 德国 | DEU_2
-  - 🆔lrnbymaa 🔒 SS-TCP-TLS ❔ XX 125ms
+  - 🇩🇪 德国 | DEU
+  - 🔒 VL-TCP-TLS 🇩🇪 DE-94.103.168.210 2087
+  - 🆔anty_filter 🔒 VL-TCP- ❔ XX 116ms
+  - '🇩🇪[www.v2nodes.com] ss-DE-1626... #3'
+  - 🏳️ ShatakVPN 738580
+  - 🏳️ ShatakVPN 683452
+  - 🏳️ ShatakVPN 214561
+  - 🏳️ ShatakVPN 121302
   type: select
 rules:
 - MATCH,PROXY
