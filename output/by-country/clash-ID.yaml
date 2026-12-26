@@ -5,12 +5,25 @@ port: 7890
 proxies:
 - client-fingerprint: random
   flow: xtls-rprx-vision
-  name: vless-2207879745
+  name: vless-2221442344
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  server: 158.247.239.153
+  server: 87.229.48.16
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: vless-2187926933
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 87.229.48.7
   servername: cloudflare.com
   tls: true
   type: vless
@@ -19,7 +32,8 @@ proxies:
 proxy-groups:
 - name: PROXY
   proxies:
-  - vless-2207879745
+  - vless-2221442344
+  - vless-2187926933
   type: select
 rules:
 - MATCH,PROXY

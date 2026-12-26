@@ -2,14 +2,30 @@
   "version": 1,
   "outbounds": [
     {
+      "type": "shadowsocks",
+      "tag": "🇨🇦[www.v2nodes.com] ss-CA-1625... #1",
+      "server": "178.93.212.27",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🏳[www.v2nodes.com] ss- #3",
+      "server": "178.93.212.198",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
       "type": "vless",
-      "tag": "🆔ar14n24b 🔒 VL-WS-N/A ❔ XX 40ms",
-      "server": "aws48-a255.ir-learn.com",
+      "tag": "🔒 VL-WS-TLS 🇨🇦 CA-16.54.172.77 443",
+      "server": "16.54.172.77",
       "server_port": 443,
-      "uuid": "96ef3729-5154-4be4-a050-92e7f1d7088e",
+      "uuid": "e1332474-ccd2-4d25-a847-a9f5a8ee9b15",
       "tls": {
         "enabled": true,
-        "server_name": "aws48-a255.ir-learn.com",
+        "server_name": "aws30-0e86.ir-learn.com",
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
@@ -17,43 +33,18 @@
       },
       "transport": {
         "type": "ws",
-        "path": "/Cpanel/Api/Logs/key=r8324wmvfdr2r5jzl5sd0dhxwu19h6dlpdw3xztiay6crnxjsblm2wo6bhhryulu",
+        "path": "/Cpanel/Api/Logs/key=0vfolshpw45gh4kzp3y6ptrtvy6bbc8lpt7u1ougrib4t6iu7psrl2qv5kmvfa62",
         "headers": {}
       }
     },
     {
       "type": "vmess",
-      "tag": "vmess-2166115816",
-      "server": "134.195.196.211",
+      "tag": "vmess-1853452246",
+      "server": "23.162.200.198",
       "server_port": 18000,
       "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
       "security": "auto",
       "alter_id": 0
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "shadowsocks-2175423709",
-      "server": "178.93.212.216",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "vmess",
-      "tag": "vmess-2145244264",
-      "server": "134.195.196.211",
-      "server_port": 18000,
-      "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
-      "security": "auto",
-      "alter_id": 0
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇨🇦[www.v2nodes.com] ss-CA-1625... #1",
-      "server": "178.93.212.27",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "type": "direct",

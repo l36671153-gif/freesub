@@ -3,13 +3,66 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
-- cipher: 2022-blake3-chacha20-poly1305
-  name: 🆔soskeynet 🔒 SS-TCP-TLS 🇮🇪 IE 92ms
-  password: o7Z8r8ua39/O48+eORhSg63RNTiwPwwT3//0I35got0=
-  port: 443
-  server: 3.252.157.78
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🆔capoit 🔒 VL-TCP- ❔ XX 91ms
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 82.153.62.16
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: 🆔lrnbymaa 🔒 VL-TCP- ❔ XX 94ms
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 64.204.147.151
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- cipher: aes-256-gcm
+  name: 🏳️ ShatakVPN 446716
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 82.153.62.81
   type: ss
   udp: true
+- client-fingerprint: chrome
+  name: 🔒 VL-WS-TLS 🏴‍☠️ NA-188.114.97.6 2083
+  network: ws
+  port: 2083
+  server: 188.114.97.6
+  servername: site.check-looks.space
+  tls: true
+  type: vless
+  udp: true
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  ws-opts:
+    headers:
+      Host: site.check-looks.space
+    path: /?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
+- cipher: aes-256-gcm
+  name: 🏳️ ShatakVPN 752494
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 82.153.62.36
+  type: ss
+  udp: true
+- name: vless-2002130288
+  port: 49313
+  server: 159.195.207.238
+  type: vless
+  udp: true
+  uuid: 855c7aaa-e7d6-463e-971e-d36032744428
 - cipher: 2022-blake3-chacha20-poly1305
   name: 🆔ar14n24b 🔒 SS-TCP-TLS ❔ XX 90ms
   password: x1WCLDGbNF+B51OKTuk3f3QXMUrMp3egH/0RIhX95Po=
@@ -17,11 +70,46 @@ proxies:
   server: 108.130.109.144
   type: ss
   udp: true
+- name: 🏳️ ShatakVPN 447697
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  port: 20003
+  server: 157.254.38.210
+  sni: hk.catxstar.com
+  type: trojan
+  udp: true
+- name: 🏳️ ShatakVPN 929407
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  port: 20003
+  server: 157.254.38.210
+  sni: hk.catxstar.com
+  type: trojan
+  udp: true
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🆔ar14n24b 🔒 VL-TCP- ❔ XX 92ms
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 151.242.31.25
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 proxy-groups:
 - name: PROXY
   proxies:
-  - 🆔soskeynet 🔒 SS-TCP-TLS 🇮🇪 IE 92ms
+  - 🆔capoit 🔒 VL-TCP- ❔ XX 91ms
+  - 🆔lrnbymaa 🔒 VL-TCP- ❔ XX 94ms
+  - 🏳️ ShatakVPN 446716
+  - 🔒 VL-WS-TLS 🏴‍☠️ NA-188.114.97.6 2083
+  - 🏳️ ShatakVPN 752494
+  - vless-2002130288
   - 🆔ar14n24b 🔒 SS-TCP-TLS ❔ XX 90ms
+  - 🏳️ ShatakVPN 447697
+  - 🏳️ ShatakVPN 929407
+  - 🆔ar14n24b 🔒 VL-TCP- ❔ XX 92ms
   type: select
 rules:
 - MATCH,PROXY

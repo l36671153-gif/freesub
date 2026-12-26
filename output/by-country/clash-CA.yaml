@@ -3,42 +3,6 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
-- client-fingerprint: chrome
-  name: 🆔ar14n24b 🔒 VL-WS-N/A ❔ XX 40ms
-  network: ws
-  port: 443
-  server: aws48-a255.ir-learn.com
-  servername: aws48-a255.ir-learn.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 96ef3729-5154-4be4-a050-92e7f1d7088e
-  ws-opts:
-    headers: {}
-    path: /Cpanel/Api/Logs/key=r8324wmvfdr2r5jzl5sd0dhxwu19h6dlpdw3xztiay6crnxjsblm2wo6bhhryulu
-- alterId: 0
-  cipher: auto
-  name: vmess-2166115816
-  port: 18000
-  server: 134.195.196.211
-  type: vmess
-  udp: true
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-- cipher: aes-256-gcm
-  name: shadowsocks-2175423709
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 178.93.212.216
-  type: ss
-  udp: true
-- alterId: 0
-  cipher: auto
-  name: vmess-2145244264
-  port: 18000
-  server: 134.195.196.211
-  type: vmess
-  udp: true
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
 - cipher: aes-256-gcm
   name: '🇨🇦[www.v2nodes.com] ss-CA-1625... #1'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -46,14 +10,41 @@ proxies:
   server: 178.93.212.27
   type: ss
   udp: true
+- cipher: aes-256-gcm
+  name: '🏳[www.v2nodes.com] ss- #3'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 178.93.212.198
+  type: ss
+  udp: true
+- client-fingerprint: chrome
+  name: 🔒 VL-WS-TLS 🇨🇦 CA-16.54.172.77 443
+  network: ws
+  port: 443
+  server: 16.54.172.77
+  servername: aws30-0e86.ir-learn.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: e1332474-ccd2-4d25-a847-a9f5a8ee9b15
+  ws-opts:
+    headers: {}
+    path: /Cpanel/Api/Logs/key=0vfolshpw45gh4kzp3y6ptrtvy6bbc8lpt7u1ougrib4t6iu7psrl2qv5kmvfa62
+- alterId: 0
+  cipher: auto
+  name: vmess-1853452246
+  port: 18000
+  server: 23.162.200.198
+  type: vmess
+  udp: true
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
 proxy-groups:
 - name: PROXY
   proxies:
-  - 🆔ar14n24b 🔒 VL-WS-N/A ❔ XX 40ms
-  - vmess-2166115816
-  - shadowsocks-2175423709
-  - vmess-2145244264
   - '🇨🇦[www.v2nodes.com] ss-CA-1625... #1'
+  - '🏳[www.v2nodes.com] ss- #3'
+  - 🔒 VL-WS-TLS 🇨🇦 CA-16.54.172.77 443
+  - vmess-1853452246
   type: select
 rules:
 - MATCH,PROXY
