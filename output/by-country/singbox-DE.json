@@ -3,8 +3,8 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🏳️ ShatakVPN 867988",
-      "server": "79.127.141.110",
+      "tag": "🆔lrnbymaa 🔒 VL-TCP- ❔ XX 114ms",
+      "server": "82.153.62.134",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
@@ -13,7 +13,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -23,9 +23,38 @@
       }
     },
     {
+      "type": "vless",
+      "tag": "🆔vpnserverrr 🔒 VL-TCP- ❔ XX 128ms",
+      "server": "91.98.98.152",
+      "server_port": 443,
+      "uuid": "e3861ee2-1512-496c-bd5f-c49ca2608776",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.asus.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "GWAB1Wid-gJl3-jfLmi_2Ab4qv_2pPEJZlnK2hNQczk",
+          "short_id": "158e0d07275f5969"
+        }
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🆔lrnbymaa 🔒 SS-TCP-TLS ❔ XX 115ms",
+      "server": "151.242.31.198",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
       "type": "trojan",
-      "tag": "🆔ar14n24b 🔒 TR-TCP-N/A ❔ XX 130ms",
-      "server": "sclass-c2.catcat321.com",
+      "tag": "🏳️ ShatakVPN 353782",
+      "server": "157.254.38.210",
       "server_port": 20003,
       "password": "ca71cf46-cebd-42f1-8c1f-42f60dac6246",
       "tls": {
@@ -35,93 +64,42 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇩🇪 德国 | DEU #1",
-      "server": "82.153.62.145",
+      "tag": "🏳️ ShatakVPN 931602",
+      "server": "64.204.147.9",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "shadowsocks",
-      "tag": "🏳️ ShatakVPN 457484",
-      "server": "82.153.62.63",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+      "type": "trojan",
+      "tag": "🔒 TR-TCP-TLS 🇺🇸 US-157.254.38.210 20003",
+      "server": "157.254.38.210",
+      "server_port": 20003,
+      "password": "ca71cf46-cebd-42f1-8c1f-42f60dac6246",
+      "tls": {
+        "enabled": true,
+        "server_name": "hk.catxstar.com"
+      }
     },
     {
       "type": "vless",
-      "tag": "🆔vpnbaz 🔒 VL-TCP- ❔ XX 95ms",
-      "server": "91.98.98.152",
-      "server_port": 443,
-      "uuid": "e3861ee2-1512-496c-bd5f-c49ca2608776",
-      "flow": "xtls-rprx-vision",
+      "tag": "🔒 VL-WS-TLS 🏴‍☠️ NA-188.114.99.137 2083",
+      "server": "188.114.99.137",
+      "server_port": 2083,
+      "uuid": "bd6c11e0-0233-4fb1-ba97-8d5f16d7155f",
       "tls": {
         "enabled": true,
-        "server_name": "www.asus.com",
+        "server_name": "site.check-looks.space",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "GWAB1Wid-gJl3-jfLmi_2Ab4qv_2pPEJZlnK2hNQczk",
-          "short_id": "158e0d07275f5969"
+          "fingerprint": "qq"
         }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🏳️ ShatakVPN 123245",
-      "server": "78.47.57.251",
-      "server_port": 443,
-      "uuid": "df51af29-7422-4aa7-84ce-6b3a02f06572",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.asus.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "XlmKBwO7OHMchXlNNntDNZ9de946d3_2ot8R-mPZmXE",
-          "short_id": "a7eaa85e1caf87f3"
-        }
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🏳️ ShatakVPN 192991",
-      "server": "178.208.178.6",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "alter_id": 0,
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🆔vpnbaz 🔒 VL-TCP- ❔ XX 92ms",
-      "server": "91.98.98.152",
-      "server_port": 443,
-      "uuid": "e3861ee2-1512-496c-bd5f-c49ca2608776",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.asus.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "GWAB1Wid-gJl3-jfLmi_2Ab4qv_2pPEJZlnK2hNQczk",
-          "short_id": "158e0d07275f5969"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/?TELEGRAM--canfingV2rayNG--canfingV2rayNG--canfingV2rayNG--canfingV2rayNG?ed=2560",
+        "headers": {
+          "Host": "site.check-looks.space"
         }
       }
     },

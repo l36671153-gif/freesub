@@ -4,32 +4,30 @@ mode: rule
 port: 7890
 proxies:
 - cipher: aes-256-gcm
-  name: '🏳[www.v2nodes.com] ss- #15'
+  name: 🏳️ ShatakVPN 744928
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 149.7.16.66
+  server: 149.7.16.27
   type: ss
   udp: true
-- cipher: aes-256-gcm
-  name: 🏳️ ShatakVPN 999987
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.114.120.100
-  type: ss
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🆔lrnbymaa 🔒 VL-TCP- ❔ XX 117ms
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 212.135.83.7
+  servername: cloudflare.com
+  tls: true
+  type: vless
   udp: true
-- cipher: aes-256-gcm
-  name: 🏳️ ShatakVPN 198581
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 87.82.61.117
-  type: ss
-  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 proxy-groups:
 - name: PROXY
   proxies:
-  - '🏳[www.v2nodes.com] ss- #15'
-  - 🏳️ ShatakVPN 999987
-  - 🏳️ ShatakVPN 198581
+  - 🏳️ ShatakVPN 744928
+  - 🆔lrnbymaa 🔒 VL-TCP- ❔ XX 117ms
   type: select
 rules:
 - MATCH,PROXY

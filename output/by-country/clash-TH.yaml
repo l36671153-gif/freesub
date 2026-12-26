@@ -3,49 +3,22 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
-- name: 🇹🇭[www.v2nodes.com] vless-TH-1...
-  network: ws
-  port: 80
-  server: aisplay.ais.co.th
-  type: vless
-  udp: true
-  uuid: 1c5c61e1-af38-4424-a445-fe0f607de15c
-  ws-opts:
-    headers:
-      Host: ds6fb3q8fg3nh.cloudfront.net
-    path: /put
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: vless-2207880570
-  port: 52014
+- client-fingerprint: firefox
+  name: vless-2224230728
+  port: 443
   reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 82.110.49.16
-  servername: cloudflare.com
+    public-key: bmQbCKcwi4TgSEPMOd9q0mcsvHc50R9NS3IHpHJyq3A
+    short-id: a6d88500078b6e0e
+  server: 119.59.98.52
+  servername: www.cloudflare.com
   tls: true
   type: vless
   udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: vless-2207352493
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 82.110.49.7
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  uuid: 64f1b1f0-6544-41c0-9ebf-c57997383b63
 proxy-groups:
 - name: PROXY
   proxies:
-  - 🇹🇭[www.v2nodes.com] vless-TH-1...
-  - vless-2207880570
-  - vless-2207352493
+  - vless-2224230728
   type: select
 rules:
 - MATCH,PROXY
