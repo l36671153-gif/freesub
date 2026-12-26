@@ -2,10 +2,15 @@ allow-lan: false
 log-level: info
 mode: rule
 port: 7890
-proxies: []
+proxies:
+- name: socks_183.106.215.208_1080
+  port: 1080
+  server: 183.106.215.208
+  type: socks5
 proxy-groups:
 - name: PROXY
-  proxies: []
+  proxies:
+  - socks_183.106.215.208_1080
   type: select
 rules:
 - MATCH,PROXY

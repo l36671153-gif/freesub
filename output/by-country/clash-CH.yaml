@@ -4,69 +4,48 @@ mode: rule
 port: 7890
 proxies:
 - cipher: aes-256-gcm
-  name: 🇨🇭[www.v2nodes.com] ss-CH-1626...
+  name: 🏳️ ShatakVPN 301902
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 82.153.233.9
+  server: 82.153.233.63
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 🏳️ ShatakVPN 234315
+  name: 🏳️ ShatakVPN 266037
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 134.195.199.19
+  server: 79.127.184.112
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: '🇨🇭[www.v2nodes.com] ss-CH-1626... #5'
+  name: shadowsocks-2175252783
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 186.190.215.171
-  type: ss
-  udp: true
-- client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: 138-124-86-230-sslip-io
-  name: 🇸🇪[www.v2nodes.com] vless-SE-1...
-  network: grpc
-  port: 48115
-  server: 138.124.86.230
-  servername: 138-124-86-230.sslip.io
-  tls: true
-  type: vless
-  udp: true
-  uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
-- cipher: aes-256-gcm
-  name: 🏳️ ShatakVPN 499857
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 178.83.209.135
+  server: 79.127.184.117
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 🏳️ ShatakVPN 193725
+  name: 🏳️ ShatakVPN 629080
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 82.153.233.9
+  server: 23.166.88.35
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 🏳️ ShatakVPN 409163
+  name: 🏳️ ShatakVPN 889653
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 79.127.184.75
+  server: 149.50.214.2
   type: ss
   udp: true
 proxy-groups:
 - name: PROXY
   proxies:
-  - 🇨🇭[www.v2nodes.com] ss-CH-1626...
-  - 🏳️ ShatakVPN 234315
-  - '🇨🇭[www.v2nodes.com] ss-CH-1626... #5'
-  - 🇸🇪[www.v2nodes.com] vless-SE-1...
-  - 🏳️ ShatakVPN 499857
-  - 🏳️ ShatakVPN 193725
-  - 🏳️ ShatakVPN 409163
+  - 🏳️ ShatakVPN 301902
+  - 🏳️ ShatakVPN 266037
+  - shadowsocks-2175252783
+  - 🏳️ ShatakVPN 629080
+  - 🏳️ ShatakVPN 889653
   type: select
 rules:
 - MATCH,PROXY

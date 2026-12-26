@@ -3,38 +3,55 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
-- name: 🏳️ ShatakVPN 919380
+- name: hysteria2-1853331556
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   port: 443
   server: 202.146.222.29
   skip-cert-verify: true
-  sni: 202.146.222.29
+  sni: https://t.me/wangcai2рҹүрҹү
   type: hysteria2
-- name: hysteria2-2089595085
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: vless-2175747485
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 151.247.44.16
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- cipher: aes-256-gcm
+  name: 🇭🇰[www.v2nodes.com] ss-HK-1625...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.247.44.9
+  type: ss
+  udp: true
+- name: hysteria2-1828371354
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   port: 443
-  server: 202.146.222.54
+  server: 202.146.222.29
   skip-cert-verify: true
-  sni: vpn-hk-004.fastervpn.world
+  sni: speedtest.tinkoff.ru
   type: hysteria2
-- alterId: 0
-  cipher: auto
-  name: 🏳️ ShatakVPN 933282
-  network: ws
-  port: 35043
-  server: 156.245.232.239
-  type: vmess
-  udp: true
-  uuid: b15e481d-17e4-41a8-84c2-23d4f0514d9a
-  ws-opts:
-    headers: {}
-    path: /
+- name: hysteria2-2074642031
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  port: 443
+  server: 202.146.222.29
+  skip-cert-verify: true
+  sni: https%3a%2f%2ft.me%2fwangcai2%ef%bf%bd
+  type: hysteria2
 proxy-groups:
 - name: PROXY
   proxies:
-  - 🏳️ ShatakVPN 919380
-  - hysteria2-2089595085
-  - 🏳️ ShatakVPN 933282
+  - hysteria2-1853331556
+  - vless-2175747485
+  - 🇭🇰[www.v2nodes.com] ss-HK-1625...
+  - hysteria2-1828371354
+  - hysteria2-2074642031
   type: select
 rules:
 - MATCH,PROXY

@@ -3,8 +3,18 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
+- alterId: 0
+  cipher: auto
+  name: 🏳️ ShatakVPN 861501
+  port: 1270
+  server: 151.247.88.44
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - client-fingerprint: chrome
-  name: 🆔ar14n24b 🔒 VL-WS-N/A ❔ XX 105ms
+  name: 🔒 VL-WS-TLS 🇸🇪 SE-13.63.224.148 443
   network: ws
   port: 443
   server: 13.63.224.148
@@ -16,18 +26,39 @@ proxies:
   ws-opts:
     headers: {}
     path: /Cpanel/Api/Logs/key=82588yow2evvxufkicgqw2jt2rylkrayw6d8rfn0nec8vl2vorhvhktq750adlqf
-- cipher: aes-256-gcm
-  name: 🏳️ ShatakVPN 858072
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 151.247.88.18
-  type: ss
+- client-fingerprint: chrome
+  name: 🔒 VL-WS-TLS 🇸🇪 SE-16.192.27.65 443
+  network: ws
+  port: 443
+  server: 16.192.27.65
+  servername: aws29-7363.ir-learn.com
+  tls: true
+  type: vless
   udp: true
+  uuid: 83c0cc10-b3d8-4480-9800-4de3cdffa8fa
+  ws-opts:
+    headers: {}
+    path: /Cpanel/Api/Logs/key=a9sfbeve1qauyw5o24ckz57l5yfy7g37fgtyhmr416m7jpuk7154e8759o01elo4
+- client-fingerprint: chrome
+  name: 🆔soskeynet 🔒 VL-WS-N/A 🇸🇪 SE 105ms
+  network: ws
+  port: 443
+  server: 13.63.224.148
+  servername: aws20-a6b4.ir-learn.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 39934ef3-de9f-479f-870e-17a5bb1d6080
+  ws-opts:
+    headers: {}
+    path: /Cpanel/Api/Logs/key=82588yow2evvxufkicgqw2jt2rylkrayw6d8rfn0nec8vl2vorhvhktq750adlqf
 proxy-groups:
 - name: PROXY
   proxies:
-  - 🆔ar14n24b 🔒 VL-WS-N/A ❔ XX 105ms
-  - 🏳️ ShatakVPN 858072
+  - 🏳️ ShatakVPN 861501
+  - 🔒 VL-WS-TLS 🇸🇪 SE-13.63.224.148 443
+  - 🔒 VL-WS-TLS 🇸🇪 SE-16.192.27.65 443
+  - 🆔soskeynet 🔒 VL-WS-N/A 🇸🇪 SE 105ms
   type: select
 rules:
 - MATCH,PROXY
