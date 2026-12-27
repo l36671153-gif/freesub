@@ -1,0 +1,46 @@
+allow-lan: false
+log-level: info
+mode: rule
+port: 7890
+proxies:
+- name: 🇮🇩 印尼 | IDN
+  network: ws
+  port: 8443
+  server: 168.110.215.172
+  type: vless
+  udp: true
+  uuid: 00f9eb23-97a7-45c2-84f5-2e977eb61a51
+  ws-opts:
+    headers:
+      Host: 168.110.215.172
+    path: /
+- alterId: 0
+  cipher: auto
+  name: 🏳️ ShatakVPN 209100
+  port: 11371
+  server: 87.229.48.15
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🏳️ ShatakVPN 593611
+  port: 11371
+  server: 87.229.48.6
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+proxy-groups:
+- name: PROXY
+  proxies:
+  - 🇮🇩 印尼 | IDN
+  - 🏳️ ShatakVPN 209100
+  - 🏳️ ShatakVPN 593611
+  type: select
+rules:
+- MATCH,PROXY
+socks-port: 7891
