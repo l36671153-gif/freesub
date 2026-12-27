@@ -3,25 +3,69 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
-- name: hysteria2-2132317594
-  password: 9df5fd4683520f3ca1b87bf140efd3e3
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: vless-2161636398
   port: 443
-  server: 185.184.223.135
-  skip-cert-verify: true
-  sni: bing.com
-  type: hysteria2
+  reality-opts:
+    public-key: Nc7wIydanjj4LtDZvMI6UKR5Tbt1Tl2RmCTPFVbR3EA
+    short-id: 9de0781494911ff3
+  server: 103.137.215.121
+  servername: www.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 7d68db13-75fc-4b2f-a2c6-e4923dc3d308
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: vless-2166444290
+  port: 443
+  reality-opts:
+    public-key: Nc7wIydanjj4LtDZvMI6UKR5Tbt1Tl2RmCTPFVbR3EA
+    short-id: 9de0781494911ff3
+  server: 103.137.215.121
+  servername: www.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 7d68db13-75fc-4b2f-a2c6-e4923dc3d308
 - cipher: aes-256-gcm
-  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #5'
+  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #21'
   password: '123456'
   port: 5555
-  server: 8.216.14.14
+  server: 8.216.17.189
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🏳️ ShatakVPN 194558
+  password: '123456'
+  port: 5555
+  server: 8.209.197.190
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #19'
+  password: '123456'
+  port: 5555
+  server: 8.209.249.190
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #13'
+  password: '123456'
+  port: 5555
+  server: 8.216.6.223
   type: ss
   udp: true
 proxy-groups:
 - name: PROXY
   proxies:
-  - hysteria2-2132317594
-  - '🇯🇵[www.v2nodes.com] ss-JP-1625... #5'
+  - vless-2161636398
+  - vless-2166444290
+  - '🇯🇵[www.v2nodes.com] ss-JP-1625... #21'
+  - 🏳️ ShatakVPN 194558
+  - '🇯🇵[www.v2nodes.com] ss-JP-1625... #19'
+  - '🇯🇵[www.v2nodes.com] ss-JP-1625... #13'
   type: select
 rules:
 - MATCH,PROXY
