@@ -2,15 +2,23 @@
   "version": 1,
   "outbounds": [
     {
-      "type": "hysteria2",
-      "tag": "🇫🇷FR-🚀@VPNine1",
-      "server": "62.210.124.146",
-      "server_port": 22000,
-      "password": "dongtaiwang.com",
+      "type": "vless",
+      "tag": "🔒 VL-WS-TLS 🇫🇷 FR-15.224.250.59 443",
+      "server": "15.224.250.59",
+      "server_port": 443,
+      "uuid": "7122b26b-d44f-4013-84c7-be94e324dea7",
       "tls": {
         "enabled": true,
-        "server_name": "www.microsoft.com",
-        "insecure": true
+        "server_name": "aws96-2b5b.ir-learn.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/Cpanel/Api/Logs/key=t3btdn8ivej77va5rf87uvm7zrp8vs5k42tdprssm14wd0qv7uvfanc21pkcc17m",
+        "headers": {}
       }
     },
     {

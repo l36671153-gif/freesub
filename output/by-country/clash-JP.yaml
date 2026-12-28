@@ -4,48 +4,110 @@ mode: rule
 port: 7890
 proxies:
 - cipher: aes-256-gcm
-  name: 🏳️ ShatakVPN 175664
+  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #1'
   password: '123456'
   port: 5555
-  server: 8.216.15.55
+  server: 8.209.245.25
   type: ss
   udp: true
-- cipher: aes-256-gcm
-  name: 🏳️ ShatakVPN 182525
-  password: '123456'
-  port: 5555
-  server: 8.216.3.160
-  type: ss
+- name: vless-2246550263
+  network: ws
+  port: 52923
+  server: 140.245.91.236
+  type: vless
   udp: true
+  uuid: f6c628d0-209d-48cd-bf99-627e96138b8e
+  ws-opts:
+    headers: {}
+    path: /
 - cipher: aes-256-gcm
-  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #4'
+  name: 🏳️ ShatakVPN 123730
   password: '123456'
   port: 5555
-  server: 8.216.14.14
+  server: 8.209.249.205
   type: ss
   udp: true
 - cipher: aes-256-gcm
   name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #18'
   password: '123456'
   port: 5555
-  server: 8.209.249.190
+  server: 8.209.236.2
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 🏳️ ShatakVPN 749036
+  name: 🏳️ ShatakVPN 171044
+  password: '123456'
+  port: 5555
+  server: 8.216.15.55
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🏳️ ShatakVPN 315797
+  password: '123456'
+  port: 5555
+  server: 8.211.174.191
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: '🏳[www.v2nodes.com] ss- #12'
+  password: '123456'
+  port: 6666
+  server: 8.216.7.10
+  type: ss
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: vmess-2186051549
+  port: 11371
+  server: 82.47.148.15
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: aes-256-gcm
+  name: 🏳️ ShatakVPN 280333
+  password: '123456'
+  port: 5555
+  server: 8.216.11.25
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #6'
+  password: '123456'
+  port: 5555
+  server: 8.216.17.52
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🏳️ ShatakVPN 603838
   password: '123456'
   port: 5555
   server: 8.209.253.213
   type: ss
   udp: true
+- cipher: aes-256-gcm
+  name: '🏳[www.v2nodes.com] ss- #9'
+  password: '123456'
+  port: 5555
+  server: 8.216.18.189
+  type: ss
+  udp: true
 proxy-groups:
 - name: PROXY
   proxies:
-  - 🏳️ ShatakVPN 175664
-  - 🏳️ ShatakVPN 182525
-  - '🇯🇵[www.v2nodes.com] ss-JP-1625... #4'
+  - '🇯🇵[www.v2nodes.com] ss-JP-1625... #1'
+  - vless-2246550263
+  - 🏳️ ShatakVPN 123730
   - '🇯🇵[www.v2nodes.com] ss-JP-1625... #18'
-  - 🏳️ ShatakVPN 749036
+  - 🏳️ ShatakVPN 171044
+  - 🏳️ ShatakVPN 315797
+  - '🏳[www.v2nodes.com] ss- #12'
+  - vmess-2186051549
+  - 🏳️ ShatakVPN 280333
+  - '🇯🇵[www.v2nodes.com] ss-JP-1625... #6'
+  - 🏳️ ShatakVPN 603838
+  - '🏳[www.v2nodes.com] ss- #9'
   type: select
 rules:
 - MATCH,PROXY

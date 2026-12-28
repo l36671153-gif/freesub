@@ -4,31 +4,22 @@ mode: rule
 port: 7890
 proxies:
 - client-fingerprint: chrome
-  name: 🔒 VL-WS-TLS 🏴‍☠️ NA-188.114.97.6 2083
-  network: ws
-  port: 2083
-  server: 188.114.97.6
-  servername: site.check-looks.space
+  flow: xtls-rprx-vision
+  name: 🏳️ ShatakVPN 249090
+  port: 443
+  reality-opts:
+    public-key: SVgtyuD9khylgHuB0treGekxVSHPOS-wPZTNHUf6zj8
+    short-id: 85c86a9863
+  server: 144.31.125.60
+  servername: www.intel.com
   tls: true
   type: vless
   udp: true
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  ws-opts:
-    headers:
-      Host: site.check-looks.space
-    path: /?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
-- cipher: aes-256-gcm
-  name: '🇩🇪 德国 | DEU #18'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 82.153.62.181
-  type: ss
-  udp: true
+  uuid: 9015f0bc-2053-4ca1-9b9b-a018b97b32d2
 proxy-groups:
 - name: PROXY
   proxies:
-  - 🔒 VL-WS-TLS 🏴‍☠️ NA-188.114.97.6 2083
-  - '🇩🇪 德国 | DEU #18'
+  - 🏳️ ShatakVPN 249090
   type: select
 rules:
 - MATCH,PROXY

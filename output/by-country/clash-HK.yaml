@@ -3,37 +3,23 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
-- client-fingerprint: ios
-  flow: xtls-rprx-vision
-  name: vless-2230249436
-  port: 15670
-  reality-opts:
-    public-key: V-qxCxy3KTQMAPQiZm638mbZXVpxVw1VOCUDcvLdY3Q
-    short-id: d405e0cb146f67f2
-  server: 187.54.52.254
-  servername: www.lovelive-anime.jp
-  tls: true
-  type: vless
+- alterId: 0
+  cipher: auto
+  name: vmess-2245828560
+  network: ws
+  port: 12753
+  server: 156.226.169.36
+  type: vmess
   udp: true
-  uuid: 601cb3b6-a056-40cb-a8fe-90832111fca2
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: vless-2174470764
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 151.247.44.16
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  uuid: e9b7976f-44c7-47c2-98cb-471481a022db
+  ws-opts:
+    headers:
+      Host: hk2.kkgezi.cloudns.be
+    path: /adfavvawd
 proxy-groups:
 - name: PROXY
   proxies:
-  - vless-2230249436
-  - vless-2174470764
+  - vmess-2245828560
   type: select
 rules:
 - MATCH,PROXY
