@@ -4,35 +4,31 @@ mode: rule
 port: 7890
 proxies:
 - client-fingerprint: chrome
-  grpc-opts:
-    grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
-  name: 🆔lrnbymaa 🔒 VL-GRPC-N/A ❔ XX 91ms
-  network: grpc
-  port: 443
-  server: 179.254.166.8
-  servername: rankbackoff.cleanfoodshop.org
+  name: 🔒 VL-WS-TLS 🏴‍☠️ NA-188.114.97.6 2083
+  network: ws
+  port: 2083
+  server: 188.114.97.6
+  servername: site.check-looks.space
   tls: true
   type: vless
   udp: true
-  uuid: ae63fc82-33cf-4e57-abf1-431067ee54ff
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🏳️ ShatakVPN 532553
-  port: 443
-  reality-opts:
-    public-key: XU7da9vkBex4TUPo1d-ctFY_N6zouBiCRnbnUK82i3Q
-    short-id: fee1f986a72444db
-  server: 109.176.202.7
-  servername: id-nl-01.mintrocket.org
-  tls: true
-  type: vless
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  ws-opts:
+    headers:
+      Host: site.check-looks.space
+    path: /?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
+- cipher: aes-256-gcm
+  name: '🇩🇪 德国 | DEU #18'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 82.153.62.181
+  type: ss
   udp: true
-  uuid: 7f116341-0109-4266-875b-828176e74040
 proxy-groups:
 - name: PROXY
   proxies:
-  - 🆔lrnbymaa 🔒 VL-GRPC-N/A ❔ XX 91ms
-  - 🏳️ ShatakVPN 532553
+  - 🔒 VL-WS-TLS 🏴‍☠️ NA-188.114.97.6 2083
+  - '🇩🇪 德国 | DEU #18'
   type: select
 rules:
 - MATCH,PROXY

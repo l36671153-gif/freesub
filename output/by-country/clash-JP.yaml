@@ -3,69 +3,49 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: vless-2161636398
-  port: 443
-  reality-opts:
-    public-key: Nc7wIydanjj4LtDZvMI6UKR5Tbt1Tl2RmCTPFVbR3EA
-    short-id: 9de0781494911ff3
-  server: 103.137.215.121
-  servername: www.apple.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 7d68db13-75fc-4b2f-a2c6-e4923dc3d308
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: vless-2166444290
-  port: 443
-  reality-opts:
-    public-key: Nc7wIydanjj4LtDZvMI6UKR5Tbt1Tl2RmCTPFVbR3EA
-    short-id: 9de0781494911ff3
-  server: 103.137.215.121
-  servername: www.apple.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 7d68db13-75fc-4b2f-a2c6-e4923dc3d308
 - cipher: aes-256-gcm
-  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #21'
+  name: 🏳️ ShatakVPN 175664
   password: '123456'
   port: 5555
-  server: 8.216.17.189
+  server: 8.216.15.55
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 🏳️ ShatakVPN 194558
+  name: 🏳️ ShatakVPN 182525
   password: '123456'
   port: 5555
-  server: 8.209.197.190
+  server: 8.216.3.160
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #19'
+  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #4'
+  password: '123456'
+  port: 5555
+  server: 8.216.14.14
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #18'
   password: '123456'
   port: 5555
   server: 8.209.249.190
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #13'
+  name: 🏳️ ShatakVPN 749036
   password: '123456'
   port: 5555
-  server: 8.216.6.223
+  server: 8.209.253.213
   type: ss
   udp: true
 proxy-groups:
 - name: PROXY
   proxies:
-  - vless-2161636398
-  - vless-2166444290
-  - '🇯🇵[www.v2nodes.com] ss-JP-1625... #21'
-  - 🏳️ ShatakVPN 194558
-  - '🇯🇵[www.v2nodes.com] ss-JP-1625... #19'
-  - '🇯🇵[www.v2nodes.com] ss-JP-1625... #13'
+  - 🏳️ ShatakVPN 175664
+  - 🏳️ ShatakVPN 182525
+  - '🇯🇵[www.v2nodes.com] ss-JP-1625... #4'
+  - '🇯🇵[www.v2nodes.com] ss-JP-1625... #18'
+  - 🏳️ ShatakVPN 749036
   type: select
 rules:
 - MATCH,PROXY

@@ -3,23 +3,23 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
-- client-fingerprint: random
+- client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: vless-2173208248
-  port: 52014
+  name: 🇮🇳 印度 | IND
+  port: 443
   reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 155.117.141.7
-  servername: cloudflare.com
+    public-key: sceGdYet7DJfauprVc8r8Rhj-9HLyajPEKi-OW6UmAs
+    short-id: 8a3e55808583dedd
+  server: 103.227.210.196
+  servername: www.ubuntu.com
   tls: true
   type: vless
   udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  uuid: 57baed4d-3d0b-450a-b146-593b7de22b72
 proxy-groups:
 - name: PROXY
   proxies:
-  - vless-2173208248
+  - 🇮🇳 印度 | IND
   type: select
 rules:
 - MATCH,PROXY
