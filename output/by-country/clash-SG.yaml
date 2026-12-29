@@ -3,40 +3,20 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
-- cipher: aes-256-gcm
-  name: '🇸🇬[www.v2nodes.com] ss-SG-1615... #2'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 149.88.107.47
-  type: ss
+- name: 🇸🇬 新加坡 | SGP
+  network: ws
+  port: 20499
+  server: 129.150.32.12
+  type: vless
   udp: true
-- cipher: aes-256-gcm
-  name: 🏳️ ShatakVPN 310820
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 149.88.106.74
-  type: ss
-  udp: true
-- alterId: 0
-  cipher: auto
-  name: vmess-2173250309
-  port: 1270
-  server: 178.83.114.71
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- cipher: aes-256-gcm
-  name: 🇸🇬[www.v2nodes.com] ss-SG-1627...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 91.124.168.9
-  type: ss
-  udp: true
-- client-fingerprint: firefox
+  uuid: 6e1af121-e1a6-4970-8c03-541c89b02d95
+  ws-opts:
+    headers:
+      Host: 129.150.32.12
+    path: /
+- client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: vless-2176188670
+  name: vless-2118148539
   port: 443
   reality-opts:
     public-key: 2dvgcrQcd_fUuwvazFFZDi-MfTApR90cxoWlNooJl3I
@@ -47,22 +27,39 @@ proxies:
   type: vless
   udp: true
   uuid: 29fa207c-e157-4aac-b0fb-1eda28031788
-- cipher: aes-256-gcm
-  name: 🏳️ ShatakVPN 359092
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 149.88.107.47
-  type: ss
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: vless-2150056223
+  port: 443
+  reality-opts:
+    public-key: lRT7oW-CFYOSZ6xr-e3vF4eMb1ieDO05vTpO0CA18wI
+    short-id: 3694f3a8e358a29d
+  server: 66.90.116.135
+  servername: www.apple.com
+  tls: true
+  type: vless
   udp: true
+  uuid: 6b9aec02-7ea9-4760-bbfa-738341571e01
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: vless-2226419101
+  port: 443
+  reality-opts:
+    public-key: PoU5h5MDdFiwPAjLSl0CkT4IKS_-UzfiAajXTerGv00
+    short-id: 52cec7b7cc6880ad
+  server: 163.128.99.186
+  servername: www.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 08e8f802-15b1-4874-8ed5-724a869a359e
 proxy-groups:
 - name: PROXY
   proxies:
-  - '🇸🇬[www.v2nodes.com] ss-SG-1615... #2'
-  - 🏳️ ShatakVPN 310820
-  - vmess-2173250309
-  - 🇸🇬[www.v2nodes.com] ss-SG-1627...
-  - vless-2176188670
-  - 🏳️ ShatakVPN 359092
+  - 🇸🇬 新加坡 | SGP
+  - vless-2118148539
+  - vless-2150056223
+  - vless-2226419101
   type: select
 rules:
 - MATCH,PROXY

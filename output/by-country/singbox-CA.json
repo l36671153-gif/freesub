@@ -3,8 +3,8 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "vless-2204156642",
-      "server": "178.93.212.106",
+      "tag": "vless-2209668971",
+      "server": "178.93.212.196",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
@@ -23,42 +23,29 @@
       }
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇨🇦[www.v2nodes.com] ss-CA-1625... #2",
-      "server": "178.93.212.198",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
       "type": "vless",
-      "tag": "🇨🇦CA_2|1.8MB/s",
-      "server": "prem-n1.go-cdn.dev",
-      "server_port": 34038,
-      "uuid": "E236E279-7C1B-4A20-9AD6-DA0E067D0122",
-      "flow": "xtls-rprx-vision-udp443",
+      "tag": "🔒 VL-WS-TLS 🇨🇦 CA-3.96.230.43 443",
+      "server": "3.96.230.43",
+      "server_port": 443,
+      "uuid": "01a020fd-22a3-4684-9022-3df41b6b17ef",
       "tls": {
         "enabled": true,
-        "server_name": "prem.pythoncdn.com",
+        "server_name": "aws93-89e0.ir-learn.com",
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
         }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/Cpanel/Api/Logs/key=tb3icqwbp0sb5edcfc6u6ggbsvq4hlzpfearwptb5u5gzjkzkvtc2qqd9ymsnftc",
+        "headers": {}
       }
     },
     {
-      "type": "vmess",
-      "tag": "vmess-1827158341",
-      "server": "134.195.196.211",
-      "server_port": 18000,
-      "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
-      "security": "auto",
-      "alter_id": 0
-    },
-    {
       "type": "shadowsocks",
-      "tag": "shadowsocks-2175423710",
-      "server": "178.93.212.162",
+      "tag": "shadowsocks-2207506580",
+      "server": "178.93.212.63",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="

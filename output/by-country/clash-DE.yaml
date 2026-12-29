@@ -3,59 +3,8 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
-- name: 🏳️ ShatakVPN 833466
-  network: ws
-  port: 80
-  server: 57.129.41.216
-  type: vless
-  udp: true
-  uuid: 7d74eae4-8a06-4306-a923-ad686f30bf26
-  ws-opts:
-    headers:
-      Host: OV-Germany1.09vpn.com
-    path: /vless/
-- cipher: aes-256-gcm
-  name: 🏳️ ShatakVPN 152475
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 82.153.62.9
-  type: ss
-  udp: true
-- cipher: 2022-blake3-chacha20-poly1305
-  name: 🇩🇪 德国 | DEU_2
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  port: 443
-  server: 8.211.53.194
-  type: ss
-  udp: true
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: 🆔fr33c0nfig 🔒 VL-TCP- ❔ XX 117ms
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 64.204.147.115
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🏳️ ShatakVPN 547988
-  port: 443
-  reality-opts:
-    public-key: XU7da9vkBex4TUPo1d-ctFY_N6zouBiCRnbnUK82i3Q
-    short-id: fee1f986a72444db
-  server: 109.176.202.7
-  servername: id-nl-01.mintrocket.org
-  tls: true
-  type: vless
-  udp: true
-  uuid: 7f116341-0109-4266-875b-828176e74040
 - client-fingerprint: qq
-  name: 🆔v2ray1_ng 🔒 VL-WS-N/A ❔ XX 34ms
+  name: 🆔v2ray1_ng 🔒 VL-WS-N/A ❔ XX 11ms
   network: ws
   port: 2083
   server: 188.114.99.137
@@ -68,29 +17,31 @@ proxies:
     headers:
       Host: site.check-looks.space
     path: /
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🏳️ ShatakVPN 285518
+- cipher: aes-256-gcm
+  name: 🏳️ ShatakVPN 378560
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 79.127.141.106
+  type: ss
+  udp: true
+- client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
+  name: 🆔configx2ray 🔒 VL-GRPC-N/A ❔ XX 130ms
+  network: grpc
   port: 443
-  reality-opts:
-    public-key: XlmKBwO7OHMchXlNNntDNZ9de946d3_2ot8R-mPZmXE
-    short-id: a7eaa85e1caf87f3
-  server: 78.47.57.251
-  servername: www.asus.com
+  server: 179.254.166.3
+  servername: graphregion.cleanfoodshop.org
   tls: true
   type: vless
   udp: true
-  uuid: df51af29-7422-4aa7-84ce-6b3a02f06572
+  uuid: 1c8a8bf6-f6a6-40a4-a573-4db5010b2bd2
 proxy-groups:
 - name: PROXY
   proxies:
-  - 🏳️ ShatakVPN 833466
-  - 🏳️ ShatakVPN 152475
-  - 🇩🇪 德国 | DEU_2
-  - 🆔fr33c0nfig 🔒 VL-TCP- ❔ XX 117ms
-  - 🏳️ ShatakVPN 547988
-  - 🆔v2ray1_ng 🔒 VL-WS-N/A ❔ XX 34ms
-  - 🏳️ ShatakVPN 285518
+  - 🆔v2ray1_ng 🔒 VL-WS-N/A ❔ XX 11ms
+  - 🏳️ ShatakVPN 378560
+  - 🆔configx2ray 🔒 VL-GRPC-N/A ❔ XX 130ms
   type: select
 rules:
 - MATCH,PROXY

@@ -2,9 +2,38 @@
   "version": 1,
   "outbounds": [
     {
+      "type": "vless",
+      "tag": "🏳️ ShatakVPN 218778",
+      "server": "178.83.226.244",
+      "server_port": 443,
+      "uuid": "d4094257-3d0f-4fe1-a23d-a96113cfa96b",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.ubuntu.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "CajLL200YlPsWdKaBGavBf1ZEP57B8DtUxawQ5xMhl0",
+          "short_id": "076f4dae5c6b5a15"
+        }
+      }
+    },
+    {
       "type": "shadowsocks",
-      "tag": "🏳️ ShatakVPN 842844",
-      "server": "186.190.215.177",
+      "tag": "🇨🇭[www.v2nodes.com] ss-CH-1625... #3",
+      "server": "23.166.88.65",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🏳️ ShatakVPN 366502",
+      "server": "186.190.215.171",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
