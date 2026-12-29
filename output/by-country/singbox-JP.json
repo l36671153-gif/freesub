@@ -2,85 +2,6 @@
   "version": 1,
   "outbounds": [
     {
-      "type": "vless",
-      "tag": "vless-2183440837",
-      "server": "82.47.148.16",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
-        }
-      }
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🏳️ ShatakVPN 455819",
-      "server": "8.209.221.183",
-      "server_port": 5555,
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇯🇵[www.v2nodes.com] ss-JP-1625... #1",
-      "server": "8.209.245.25",
-      "server_port": 5555,
-      "method": "aes-256-gcm",
-      "password": "123456"
-    },
-    {
-      "type": "vless",
-      "tag": "vless-2115983735",
-      "server": "103.137.215.121",
-      "server_port": 443,
-      "uuid": "7d68db13-75fc-4b2f-a2c6-e4923dc3d308",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.apple.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "safari"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "Nc7wIydanjj4LtDZvMI6UKR5Tbt1Tl2RmCTPFVbR3EA",
-          "short_id": "9de0781494911ff3"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "vless-2246550269",
-      "server": "209.248.46.191",
-      "server_port": 8443,
-      "uuid": "01031a63-071e-4f08-be37-1cfd2ff60f4c",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.python.org",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "NM9noyeTi5SKN77e51syM3p7FzovacWP_qUwlKqfKTw",
-          "short_id": "a26069da"
-        }
-      }
-    },
-    {
       "type": "vmess",
       "tag": "vmess-2186051549",
       "server": "82.47.148.15",
@@ -94,70 +15,54 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "vless-2118148541",
-      "server": "103.137.215.121",
-      "server_port": 443,
-      "uuid": "7d68db13-75fc-4b2f-a2c6-e4923dc3d308",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.apple.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "Nc7wIydanjj4LtDZvMI6UKR5Tbt1Tl2RmCTPFVbR3EA",
-          "short_id": "9de0781494911ff3"
-        }
-      }
-    },
-    {
       "type": "shadowsocks",
-      "tag": "🏳️ ShatakVPN 956653",
-      "server": "8.216.15.55",
+      "tag": "🏳️ ShatakVPN 302345",
+      "server": "47.91.29.60",
       "server_port": 5555,
       "method": "aes-256-gcm",
       "password": "123456"
     },
     {
       "type": "shadowsocks",
-      "tag": "🇯🇵[www.v2nodes.com] ss-JP-1625... #17",
-      "server": "8.216.14.94",
+      "tag": "🇯🇵[www.v2nodes.com] ss-JP-1625... #3",
+      "server": "8.216.18.167",
       "server_port": 5555,
       "method": "aes-256-gcm",
       "password": "123456"
     },
     {
-      "type": "hysteria2",
-      "tag": "hysteria2-2185585333",
-      "server": "129.225.181.46",
-      "server_port": 8443,
-      "password": "oracle_hy2_pass_2026",
-      "tls": {
-        "enabled": true,
-        "server_name": "bing.com%252cjp%252cjp",
-        "insecure": true
-      }
+      "type": "shadowsocks",
+      "tag": "🇯🇵[www.v2nodes.com] ss-JP-1625... #10",
+      "server": "8.216.18.170",
+      "server_port": 5555,
+      "method": "aes-256-gcm",
+      "password": "123456"
     },
     {
       "type": "vmess",
-      "tag": "vmess-2178360048",
-      "server": "82.47.148.24",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "tag": "🏳️ ShatakVPN 398443",
+      "server": "161.33.20.255",
+      "server_port": 8880,
+      "uuid": "e0856508-d693-450a-a099-455091dc4f25",
       "security": "auto",
       "alter_id": 0,
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com"
+      "transport": {
+        "type": "ws",
+        "path": "/e0856508-d693-450a-a099-455091dc4f25-vm",
+        "headers": {}
       }
     },
     {
+      "type": "shadowsocks",
+      "tag": "🏳️ ShatakVPN 629754",
+      "server": "8.216.8.0",
+      "server_port": 5555,
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
       "type": "vless",
-      "tag": "vless-2190421517",
+      "tag": "vless-2181821056",
       "server": "82.47.148.25",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -167,7 +72,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,

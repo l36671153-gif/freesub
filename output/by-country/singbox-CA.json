@@ -2,16 +2,53 @@
   "version": 1,
   "outbounds": [
     {
+      "type": "vless",
+      "tag": "vless-2204156642",
+      "server": "178.93.212.106",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        }
+      }
+    },
+    {
       "type": "shadowsocks",
-      "tag": "🇨🇦[www.v2nodes.com] ss-CA-1626... #1",
-      "server": "178.93.212.63",
+      "tag": "🇨🇦[www.v2nodes.com] ss-CA-1625... #2",
+      "server": "178.93.212.198",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
+      "type": "vless",
+      "tag": "🇨🇦CA_2|1.8MB/s",
+      "server": "prem-n1.go-cdn.dev",
+      "server_port": 34038,
+      "uuid": "E236E279-7C1B-4A20-9AD6-DA0E067D0122",
+      "flow": "xtls-rprx-vision-udp443",
+      "tls": {
+        "enabled": true,
+        "server_name": "prem.pythoncdn.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
       "type": "vmess",
-      "tag": "vmess-1853333213",
+      "tag": "vmess-1827158341",
       "server": "134.195.196.211",
       "server_port": 18000,
       "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
@@ -20,8 +57,8 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇨🇦[www.v2nodes.com] ss-CA-1626...",
-      "server": "178.93.212.18",
+      "tag": "shadowsocks-2175423710",
+      "server": "178.93.212.162",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="

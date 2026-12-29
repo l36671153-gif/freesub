@@ -3,21 +3,17 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
-- name: 🆔configx2ray 🔓 VL-WS-N/A ❔ XX 13ms
-  network: ws
-  port: 80
-  server: aisplay.ais.co.th
-  type: vless
-  udp: true
-  uuid: 376a3c7f-f765-403d-ab16-b8ff7fed1f1a
-  ws-opts:
-    headers:
-      Host: d37bawnvqx75hf.cloudfront.net
-    path: /yay
+- name: hysteria2-2233452249
+  password: 21a94b87-449a-4542-8537-af5f97599d5b
+  port: 33000
+  server: 117.18.125.227
+  skip-cert-verify: true
+  sni: maps.google.com
+  type: hysteria2
 proxy-groups:
 - name: PROXY
   proxies:
-  - 🆔configx2ray 🔓 VL-WS-N/A ❔ XX 13ms
+  - hysteria2-2233452249
   type: select
 rules:
 - MATCH,PROXY

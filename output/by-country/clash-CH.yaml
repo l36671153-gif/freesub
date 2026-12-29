@@ -4,32 +4,16 @@ mode: rule
 port: 7890
 proxies:
 - cipher: aes-256-gcm
-  name: '🇨🇭[www.v2nodes.com] ss-CH-1626... #3'
+  name: 🏳️ ShatakVPN 842844
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 178.94.213.18
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🏳️ ShatakVPN 946941
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 149.50.214.2
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: '🇨🇭[www.v2nodes.com] ss-CH-1626... #5'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 186.190.215.171
+  server: 186.190.215.177
   type: ss
   udp: true
 proxy-groups:
 - name: PROXY
   proxies:
-  - '🇨🇭[www.v2nodes.com] ss-CH-1626... #3'
-  - 🏳️ ShatakVPN 946941
-  - '🇨🇭[www.v2nodes.com] ss-CH-1626... #5'
+  - 🏳️ ShatakVPN 842844
   type: select
 rules:
 - MATCH,PROXY
