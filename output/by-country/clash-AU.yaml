@@ -13,10 +13,26 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: aes-256-gcm
+  name: shadowsocks-2182187236
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 158.173.18.9
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: shadowsocks-2169848534
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 158.173.18.209
+  type: ss
+  udp: true
 proxy-groups:
 - name: PROXY
   proxies:
   - vmess-2179475644
+  - shadowsocks-2182187236
+  - shadowsocks-2169848534
   type: select
 rules:
 - MATCH,PROXY

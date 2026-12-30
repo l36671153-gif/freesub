@@ -3,64 +3,71 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🆔lrnbymaa 🔒 VL-TCP- ❔ XX 145ms
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 82.153.62.188
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  name: 🔒 VL-WS-TLS 🇩🇪 DE-3.69.57.134 443
-  network: ws
-  port: 443
-  server: 3.69.57.134
-  servername: aws100-e525.ir-learn.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: a5842ead-4a3a-48fb-8bf8-40b8cabcb948
-  ws-opts:
-    headers: {}
-    path: /Cpanel/Api/Logs/key=zemhofvjubbzw8zsu0wop3u9df4r1mx7vl4j9cnirq7tw5p5rxu3jr9fofo0dykg
-- client-fingerprint: chrome
-  name: 🔒 VL-WS-TLS 🏴‍☠️ NA-188.114.97.6 2083
-  network: ws
-  port: 2083
-  server: 188.114.97.6
-  servername: site.check-looks.space
-  tls: true
-  type: vless
-  udp: true
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  ws-opts:
-    headers:
-      Host: site.check-looks.space
-    path: /?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
-- cipher: 2022-blake3-aes-256-gcm
-  name: 🏳️ ShatakVPN 273009
-  password: MAYI9GDAAX7wRA8m3vAYrYsRQ5b5h6WBeh2lkEgzNFA=:rXzaiTc3E5Lxrm1R/BA/9zjfjY3ge5N8F/tJbA0SnRA=
-  port: 555
-  server: 185.199.71.118
+- cipher: aes-256-gcm
+  name: 🏳️ ShatakVPN 334564
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 82.153.62.9
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 🏳️ ShatakVPN 411212
+  name: 🏳️ ShatakVPN 724391
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 79.127.141.106
   type: ss
   udp: true
+- cipher: aes-256-gcm
+  name: 🆔ar14n24b 🔒 SS-TCP-TLS ❔ XX 119ms
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 64.204.147.117
+  type: ss
+  udp: true
 - client-fingerprint: chrome
+  name: 🔒 VL-WS-TLS 🏴‍☠️ NA-104.21.46.87 443
+  network: ws
+  port: 443
+  server: 104.21.46.87
+  servername: lunex.zonexbest.xyz
+  tls: true
+  type: vless
+  udp: true
+  uuid: 1bcc3093-5dc5-45a1-becc-4bf133cb1267
+  ws-opts:
+    headers:
+      Host: lunex.zonexbest.xyz
+    path: /Lunex
+- cipher: aes-256-gcm
+  name: 🆔ar14n24b 🔒 SS-TCP-TLS ❔ XX 120ms
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 64.204.147.225
+  type: ss
+  udp: true
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🆔ar14n24b 🔒 VL-TCP- ❔ XX 122ms
+  port: 443
+  reality-opts:
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+  server: 104.224.47.158
+  servername: mother-earth.fyi
+  tls: true
+  type: vless
+  udp: true
+  uuid: 67289a8d-0af5-40cb-84ba-8574bf65650e
+- cipher: 2022-blake3-chacha20-poly1305
+  name: '🇩🇪 德国 | DEU #6'
+  password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
+  port: 443
+  server: 47.87.184.200
+  type: ss
+  udp: true
+- client-fingerprint: firefox
   grpc-opts:
     grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
-  name: 🔒 VL-GRPC-TLS 🇩🇪 DE-179.254.166.3 443
+  name: 🆔configx2ray 🔒 VL-GRPC-N/A ❔ XX 127ms
   network: grpc
   port: 443
   server: 179.254.166.3
@@ -69,15 +76,55 @@ proxies:
   type: vless
   udp: true
   uuid: 1c8a8bf6-f6a6-40a4-a573-4db5010b2bd2
+- cipher: 2022-blake3-chacha20-poly1305
+  name: 🇩🇪 德国 | DEU
+  password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
+  port: 443
+  server: 47.87.179.3
+  type: ss
+  udp: true
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🆔lrnbymaa 🔒 VL-TCP- ❔ XX 135ms
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 178.208.186.7
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- cipher: aes-256-gcm
+  name: 🆔ar14n24b 🔒 SS-TCP-TLS ❔ XX 123ms
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.242.31.144
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🏳️ ShatakVPN 157263
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 57.129.76.111
+  type: ss
+  udp: true
 proxy-groups:
 - name: PROXY
   proxies:
-  - 🆔lrnbymaa 🔒 VL-TCP- ❔ XX 145ms
-  - 🔒 VL-WS-TLS 🇩🇪 DE-3.69.57.134 443
-  - 🔒 VL-WS-TLS 🏴‍☠️ NA-188.114.97.6 2083
-  - 🏳️ ShatakVPN 273009
-  - 🏳️ ShatakVPN 411212
-  - 🔒 VL-GRPC-TLS 🇩🇪 DE-179.254.166.3 443
+  - 🏳️ ShatakVPN 334564
+  - 🏳️ ShatakVPN 724391
+  - 🆔ar14n24b 🔒 SS-TCP-TLS ❔ XX 119ms
+  - 🔒 VL-WS-TLS 🏴‍☠️ NA-104.21.46.87 443
+  - 🆔ar14n24b 🔒 SS-TCP-TLS ❔ XX 120ms
+  - 🆔ar14n24b 🔒 VL-TCP- ❔ XX 122ms
+  - '🇩🇪 德国 | DEU #6'
+  - 🆔configx2ray 🔒 VL-GRPC-N/A ❔ XX 127ms
+  - 🇩🇪 德国 | DEU
+  - 🆔lrnbymaa 🔒 VL-TCP- ❔ XX 135ms
+  - 🆔ar14n24b 🔒 SS-TCP-TLS ❔ XX 123ms
+  - 🏳️ ShatakVPN 157263
   type: select
 rules:
 - MATCH,PROXY
