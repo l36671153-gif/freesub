@@ -2,37 +2,32 @@
   "version": 1,
   "outbounds": [
     {
+      "type": "shadowsocks",
+      "tag": "🇯🇵[www.v2nodes.com] ss-JP-1625... #4",
+      "server": "8.216.18.167",
+      "server_port": 5555,
+      "method": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "shadowsocks-2212404475",
+      "server": "82.47.148.18",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
       "type": "vmess",
-      "tag": "🏳️ ShatakVPN 340650",
-      "server": "82.47.148.24",
-      "server_port": 11371,
+      "tag": "vmess-2176753219",
+      "server": "163.8.44.8",
+      "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "alter_id": 0,
       "tls": {
         "enabled": true,
         "server_name": "xmfhlpy.com"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "vless-2118148536",
-      "server": "38.207.136.179",
-      "server_port": 443,
-      "uuid": "aadf7985-9cc4-456b-b8ec-7cdd7d5f11a6",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.apple.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "qU5Hj4zl68gH-PoXoM8mFW0Ow0HT0xbxsbwgk5aQ0Co",
-          "short_id": "e60808a5876b245d"
-        }
       }
     },
     {
@@ -58,9 +53,9 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇯🇵[www.v2nodes.com] ss-JP-1625... #18",
-      "server": "8.216.7.10",
-      "server_port": 6666,
+      "tag": "🇯🇵[www.v2nodes.com] ss-JP-1625... #11",
+      "server": "8.216.6.19",
+      "server_port": 5555,
       "method": "aes-256-gcm",
       "password": "123456"
     },

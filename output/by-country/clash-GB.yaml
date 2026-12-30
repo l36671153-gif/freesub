@@ -3,31 +3,25 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🏳️ ShatakVPN 398674
-  port: 443
-  reality-opts:
-    public-key: H3p7T8-YsWTBLOHSgMEnvA9kJeJb4lPJA552ATNcuig
-    short-id: f5bb54654868998e
-  server: 45.43.75.165
-  servername: www.ubuntu.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: cc86a20a-0eb2-433c-bb2c-a4bf0bf4b2d8
 - cipher: aes-256-gcm
-  name: 🏳️ ShatakVPN 920901
+  name: 🏳️ ShatakVPN 710924
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 142.202.51.22
+  server: 172.99.190.209
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🆔ar14n24b 🔒 SS-TCP-TLS ❔ XX 87ms
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 172.99.190.111
   type: ss
   udp: true
 proxy-groups:
 - name: PROXY
   proxies:
-  - 🏳️ ShatakVPN 398674
-  - 🏳️ ShatakVPN 920901
+  - 🏳️ ShatakVPN 710924
+  - 🆔ar14n24b 🔒 SS-TCP-TLS ❔ XX 87ms
   type: select
 rules:
 - MATCH,PROXY

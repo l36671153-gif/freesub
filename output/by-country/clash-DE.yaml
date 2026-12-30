@@ -3,128 +3,52 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
-- cipher: aes-256-gcm
-  name: 🏳️ ShatakVPN 334564
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 82.153.62.9
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🏳️ ShatakVPN 724391
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 79.127.141.106
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🆔ar14n24b 🔒 SS-TCP-TLS ❔ XX 119ms
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 64.204.147.117
-  type: ss
-  udp: true
 - client-fingerprint: chrome
-  name: 🔒 VL-WS-TLS 🏴‍☠️ NA-104.21.46.87 443
-  network: ws
+  grpc-opts:
+    grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
+  name: 🔒 VL-GRPC-TLS 🇩🇪 DE-179.254.166.8 443
+  network: grpc
   port: 443
-  server: 104.21.46.87
-  servername: lunex.zonexbest.xyz
+  server: 179.254.166.8
+  servername: rankbackoff.cleanfoodshop.org
   tls: true
   type: vless
   udp: true
-  uuid: 1bcc3093-5dc5-45a1-becc-4bf133cb1267
-  ws-opts:
-    headers:
-      Host: lunex.zonexbest.xyz
-    path: /Lunex
+  uuid: ae63fc82-33cf-4e57-abf1-431067ee54ff
 - cipher: aes-256-gcm
-  name: 🆔ar14n24b 🔒 SS-TCP-TLS ❔ XX 120ms
+  name: '🇩🇪[www.v2nodes.com] ss-DE-1626... #1'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 64.204.147.225
+  server: 82.153.62.54
   type: ss
   udp: true
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🆔ar14n24b 🔒 VL-TCP- ❔ XX 122ms
-  port: 443
-  reality-opts:
-    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
-  server: 104.224.47.158
-  servername: mother-earth.fyi
-  tls: true
-  type: vless
-  udp: true
-  uuid: 67289a8d-0af5-40cb-84ba-8574bf65650e
-- cipher: 2022-blake3-chacha20-poly1305
-  name: '🇩🇪 德国 | DEU #6'
-  password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
-  port: 443
-  server: 47.87.184.200
+- cipher: aes-256-gcm
+  name: 🆔soskeynet 🔒 SS-TCP-TLS 🇩🇪 DE 92ms
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.242.31.90
   type: ss
   udp: true
 - client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
-  name: 🆔configx2ray 🔒 VL-GRPC-N/A ❔ XX 127ms
-  network: grpc
+  name: 🆔ar14n24b 🔒 VL-WS-N/A ❔ XX 178ms
+  network: ws
   port: 443
-  server: 179.254.166.3
-  servername: graphregion.cleanfoodshop.org
+  server: voucherportal.cleanfoodshop.org
+  servername: voucherportal.cleanfoodshop.org
   tls: true
   type: vless
   udp: true
-  uuid: 1c8a8bf6-f6a6-40a4-a573-4db5010b2bd2
-- cipher: 2022-blake3-chacha20-poly1305
-  name: 🇩🇪 德国 | DEU
-  password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
-  port: 443
-  server: 47.87.179.3
-  type: ss
-  udp: true
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🆔lrnbymaa 🔒 VL-TCP- ❔ XX 135ms
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 178.208.186.7
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- cipher: aes-256-gcm
-  name: 🆔ar14n24b 🔒 SS-TCP-TLS ❔ XX 123ms
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 151.242.31.144
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🏳️ ShatakVPN 157263
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 57.129.76.111
-  type: ss
-  udp: true
+  uuid: adbd32cd-5086-413b-bb93-66b01ac33f7c
+  ws-opts:
+    headers: {}
+    path: /media/ws/
 proxy-groups:
 - name: PROXY
   proxies:
-  - 🏳️ ShatakVPN 334564
-  - 🏳️ ShatakVPN 724391
-  - 🆔ar14n24b 🔒 SS-TCP-TLS ❔ XX 119ms
-  - 🔒 VL-WS-TLS 🏴‍☠️ NA-104.21.46.87 443
-  - 🆔ar14n24b 🔒 SS-TCP-TLS ❔ XX 120ms
-  - 🆔ar14n24b 🔒 VL-TCP- ❔ XX 122ms
-  - '🇩🇪 德国 | DEU #6'
-  - 🆔configx2ray 🔒 VL-GRPC-N/A ❔ XX 127ms
-  - 🇩🇪 德国 | DEU
-  - 🆔lrnbymaa 🔒 VL-TCP- ❔ XX 135ms
-  - 🆔ar14n24b 🔒 SS-TCP-TLS ❔ XX 123ms
-  - 🏳️ ShatakVPN 157263
+  - 🔒 VL-GRPC-TLS 🇩🇪 DE-179.254.166.8 443
+  - '🇩🇪[www.v2nodes.com] ss-DE-1626... #1'
+  - 🆔soskeynet 🔒 SS-TCP-TLS 🇩🇪 DE 92ms
+  - 🆔ar14n24b 🔒 VL-WS-N/A ❔ XX 178ms
   type: select
 rules:
 - MATCH,PROXY

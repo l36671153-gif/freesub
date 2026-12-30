@@ -1,0 +1,54 @@
+allow-lan: false
+log-level: info
+mode: rule
+port: 7890
+proxies:
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 🆔ar14n24b 🔒 VL-TCP- ❔ XX 116ms
+  port: 443
+  reality-opts:
+    public-key: 0pHfu_qLUW9ZwWoc-XD86zA3eunem5_xCptVmBs3lTA
+    short-id: 58b281371fb21d07
+  server: 177.202.71.170
+  servername: plcdn-a1.msemse.ru
+  tls: true
+  type: vless
+  udp: true
+  uuid: 06285b43-b428-4512-9e49-715154406d4a
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇵🇱 波兰 | POL
+  port: 7362
+  reality-opts:
+    public-key: jGmjU0vrRXCnIwn0rVatYKf5ihWZhMvqidp2ceY1QAM
+    short-id: 8c01e365
+  server: 151.115.90.20
+  servername: sitvh.info
+  tls: true
+  type: vless
+  udp: true
+  uuid: 859b7d71-a9fc-4234-8e03-42eb876a170a
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 🆔configx2ray 🔒 VL-TCP- 🇵🇱 PL 112ms
+  port: 443
+  reality-opts:
+    public-key: 0pHfu_qLUW9ZwWoc-XD86zA3eunem5_xCptVmBs3lTA
+    short-id: 58b281371fb21d07
+  server: 177.202.71.170
+  servername: plcdn-a1.msemse.ru
+  tls: true
+  type: vless
+  udp: true
+  uuid: 06285b43-b428-4512-9e49-715154406d4a
+proxy-groups:
+- name: PROXY
+  proxies:
+  - 🆔ar14n24b 🔒 VL-TCP- ❔ XX 116ms
+  - 🇵🇱 波兰 | POL
+  - 🆔configx2ray 🔒 VL-TCP- 🇵🇱 PL 112ms
+  type: select
+rules:
+- MATCH,PROXY
+socks-port: 7891

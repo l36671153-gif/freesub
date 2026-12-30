@@ -3,41 +3,77 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🏳️ ShatakVPN 843027
+  port: 23576
+  reality-opts:
+    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
+    short-id: '01'
+  server: 62.210.91.2
+  servername: fuck.rkn
+  tls: true
+  type: vless
+  udp: true
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
 - cipher: aes-256-gcm
-  name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #4'
+  name: 🏳️ ShatakVPN 635578
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 167.17.64.27
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🏳️ ShatakVPN 106895
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 167.17.64.22
   type: ss
   udp: true
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🆔capoit 🔒 VL-TCP- ❔ XX 92ms
+  port: 23576
+  reality-opts:
+    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
+    short-id: '01'
+  server: 62.210.91.10
+  servername: fuck.rkn
+  tls: true
+  type: vless
+  udp: true
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
 - cipher: aes-256-gcm
-  name: shadowsocks-2233462713
+  name: 🏳️ ShatakVPN 363478
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 167.17.64.132
+  server: 167.17.64.128
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 🏳️ ShatakVPN 847261
+  name: 🏳️ ShatakVPN 238706
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 46.105.222.156
+  server: 23.162.152.22
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 🏳️ ShatakVPN 364976
+  name: 🇫🇷[www.v2nodes.com] ss-FR-1625...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 167.17.64.113
+  server: 38.109.228.162
   type: ss
   udp: true
 proxy-groups:
 - name: PROXY
   proxies:
-  - '🇫🇷[www.v2nodes.com] ss-FR-1615... #4'
-  - shadowsocks-2233462713
-  - 🏳️ ShatakVPN 847261
-  - 🏳️ ShatakVPN 364976
+  - 🏳️ ShatakVPN 843027
+  - 🏳️ ShatakVPN 635578
+  - 🏳️ ShatakVPN 106895
+  - 🆔capoit 🔒 VL-TCP- ❔ XX 92ms
+  - 🏳️ ShatakVPN 363478
+  - 🏳️ ShatakVPN 238706
+  - 🇫🇷[www.v2nodes.com] ss-FR-1625...
   type: select
 rules:
 - MATCH,PROXY
