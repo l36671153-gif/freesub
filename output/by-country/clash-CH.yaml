@@ -3,39 +3,54 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🏳️ ShatakVPN 218778
-  port: 443
-  reality-opts:
-    public-key: CajLL200YlPsWdKaBGavBf1ZEP57B8DtUxawQ5xMhl0
-    short-id: 076f4dae5c6b5a15
-  server: 178.83.226.244
-  servername: www.ubuntu.com
+- client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: 138-124-86-230-sslip-io
+  name: '🇸🇪[www.v2nodes.com] vless-SE-1... #2'
+  network: grpc
+  port: 48115
+  server: 138.124.86.230
+  servername: 138-124-86-230.sslip.io
   tls: true
   type: vless
   udp: true
-  uuid: d4094257-3d0f-4fe1-a23d-a96113cfa96b
+  uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
 - cipher: aes-256-gcm
-  name: '🇨🇭[www.v2nodes.com] ss-CH-1625... #3'
+  name: 🏳️ ShatakVPN 746857
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 23.166.88.65
+  server: 149.50.214.4
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 🏳️ ShatakVPN 366502
+  name: '🇨🇭[www.v2nodes.com] ss-CH-1625... #2'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 186.190.215.171
+  server: 79.127.184.118
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: shadowsocks-2186688363
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 82.153.233.9
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: '🇨🇭[www.v2nodes.com] ss-CH-1626... #2'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 186.190.215.25
   type: ss
   udp: true
 proxy-groups:
 - name: PROXY
   proxies:
-  - 🏳️ ShatakVPN 218778
-  - '🇨🇭[www.v2nodes.com] ss-CH-1625... #3'
-  - 🏳️ ShatakVPN 366502
+  - '🇸🇪[www.v2nodes.com] vless-SE-1... #2'
+  - 🏳️ ShatakVPN 746857
+  - '🇨🇭[www.v2nodes.com] ss-CH-1625... #2'
+  - shadowsocks-2186688363
+  - '🇨🇭[www.v2nodes.com] ss-CH-1626... #2'
   type: select
 rules:
 - MATCH,PROXY

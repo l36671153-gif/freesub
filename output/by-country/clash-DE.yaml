@@ -3,11 +3,37 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
-- client-fingerprint: qq
-  name: 🆔v2ray1_ng 🔒 VL-WS-N/A ❔ XX 11ms
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🆔lrnbymaa 🔒 VL-TCP- ❔ XX 145ms
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 82.153.62.188
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  name: 🔒 VL-WS-TLS 🇩🇪 DE-3.69.57.134 443
+  network: ws
+  port: 443
+  server: 3.69.57.134
+  servername: aws100-e525.ir-learn.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: a5842ead-4a3a-48fb-8bf8-40b8cabcb948
+  ws-opts:
+    headers: {}
+    path: /Cpanel/Api/Logs/key=zemhofvjubbzw8zsu0wop3u9df4r1mx7vl4j9cnirq7tw5p5rxu3jr9fofo0dykg
+- client-fingerprint: chrome
+  name: 🔒 VL-WS-TLS 🏴‍☠️ NA-188.114.97.6 2083
   network: ws
   port: 2083
-  server: 188.114.99.137
+  server: 188.114.97.6
   servername: site.check-looks.space
   tls: true
   type: vless
@@ -16,18 +42,25 @@ proxies:
   ws-opts:
     headers:
       Host: site.check-looks.space
-    path: /
+    path: /?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
+- cipher: 2022-blake3-aes-256-gcm
+  name: 🏳️ ShatakVPN 273009
+  password: MAYI9GDAAX7wRA8m3vAYrYsRQ5b5h6WBeh2lkEgzNFA=:rXzaiTc3E5Lxrm1R/BA/9zjfjY3ge5N8F/tJbA0SnRA=
+  port: 555
+  server: 185.199.71.118
+  type: ss
+  udp: true
 - cipher: aes-256-gcm
-  name: 🏳️ ShatakVPN 378560
+  name: 🏳️ ShatakVPN 411212
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 79.127.141.106
   type: ss
   udp: true
-- client-fingerprint: firefox
+- client-fingerprint: chrome
   grpc-opts:
     grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
-  name: 🆔configx2ray 🔒 VL-GRPC-N/A ❔ XX 130ms
+  name: 🔒 VL-GRPC-TLS 🇩🇪 DE-179.254.166.3 443
   network: grpc
   port: 443
   server: 179.254.166.3
@@ -39,9 +72,12 @@ proxies:
 proxy-groups:
 - name: PROXY
   proxies:
-  - 🆔v2ray1_ng 🔒 VL-WS-N/A ❔ XX 11ms
-  - 🏳️ ShatakVPN 378560
-  - 🆔configx2ray 🔒 VL-GRPC-N/A ❔ XX 130ms
+  - 🆔lrnbymaa 🔒 VL-TCP- ❔ XX 145ms
+  - 🔒 VL-WS-TLS 🇩🇪 DE-3.69.57.134 443
+  - 🔒 VL-WS-TLS 🏴‍☠️ NA-188.114.97.6 2083
+  - 🏳️ ShatakVPN 273009
+  - 🏳️ ShatakVPN 411212
+  - 🔒 VL-GRPC-TLS 🇩🇪 DE-179.254.166.3 443
   type: select
 rules:
 - MATCH,PROXY

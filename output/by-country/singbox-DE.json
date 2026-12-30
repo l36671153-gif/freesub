@@ -3,8 +3,49 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🆔v2ray1_ng 🔒 VL-WS-N/A ❔ XX 11ms",
-      "server": "188.114.99.137",
+      "tag": "🆔lrnbymaa 🔒 VL-TCP- ❔ XX 145ms",
+      "server": "82.153.62.188",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🔒 VL-WS-TLS 🇩🇪 DE-3.69.57.134 443",
+      "server": "3.69.57.134",
+      "server_port": 443,
+      "uuid": "a5842ead-4a3a-48fb-8bf8-40b8cabcb948",
+      "tls": {
+        "enabled": true,
+        "server_name": "aws100-e525.ir-learn.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/Cpanel/Api/Logs/key=zemhofvjubbzw8zsu0wop3u9df4r1mx7vl4j9cnirq7tw5p5rxu3jr9fofo0dykg",
+        "headers": {}
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🔒 VL-WS-TLS 🏴‍☠️ NA-188.114.97.6 2083",
+      "server": "188.114.97.6",
       "server_port": 2083,
       "uuid": "bd6c11e0-0233-4fb1-ba97-8d5f16d7155f",
       "tls": {
@@ -12,12 +53,12 @@
         "server_name": "site.check-looks.space",
         "utls": {
           "enabled": true,
-          "fingerprint": "qq"
+          "fingerprint": "chrome"
         }
       },
       "transport": {
         "type": "ws",
-        "path": "/",
+        "path": "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET",
         "headers": {
           "Host": "site.check-looks.space"
         }
@@ -25,7 +66,15 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🏳️ ShatakVPN 378560",
+      "tag": "🏳️ ShatakVPN 273009",
+      "server": "185.199.71.118",
+      "server_port": 555,
+      "method": "2022-blake3-aes-256-gcm",
+      "password": "MAYI9GDAAX7wRA8m3vAYrYsRQ5b5h6WBeh2lkEgzNFA=:rXzaiTc3E5Lxrm1R/BA/9zjfjY3ge5N8F/tJbA0SnRA="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🏳️ ShatakVPN 411212",
       "server": "79.127.141.106",
       "server_port": 19999,
       "method": "aes-256-gcm",
@@ -33,7 +82,7 @@
     },
     {
       "type": "vless",
-      "tag": "🆔configx2ray 🔒 VL-GRPC-N/A ❔ XX 130ms",
+      "tag": "🔒 VL-GRPC-TLS 🇩🇪 DE-179.254.166.3 443",
       "server": "179.254.166.3",
       "server_port": 443,
       "uuid": "1c8a8bf6-f6a6-40a4-a573-4db5010b2bd2",
@@ -42,7 +91,7 @@
         "server_name": "graphregion.cleanfoodshop.org",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
         }
       },
       "transport": {

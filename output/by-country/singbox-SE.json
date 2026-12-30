@@ -3,7 +3,23 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🏳️ ShatakVPN 496787",
+      "tag": "🇸🇪[www.v2nodes.com] vless-SE-1...",
+      "server": "sw3.abyssguard.online",
+      "server_port": 8443,
+      "uuid": "f4826dca-0f6a-4441-9a04-ec25b016eab5",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "sw3.abyssguard.online",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "qq"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🏳️ ShatakVPN 557889",
       "server": "79.108.164.182",
       "server_port": 443,
       "uuid": "12f2c5df-affe-48f1-bd49-614288282dd1",
@@ -21,35 +37,6 @@
           "short_id": "e496f788cd4b7402"
         }
       }
-    },
-    {
-      "type": "vmess",
-      "tag": "🏳️ ShatakVPN 200606",
-      "server": "151.247.88.6",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "alter_id": 0,
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com"
-      }
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇸🇪[www.v2nodes.com] ss-SE-1626... #1",
-      "server": "151.247.88.63",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇸🇪[www.v2nodes.com] ss-SE-1626...",
-      "server": "151.247.88.9",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "type": "direct",

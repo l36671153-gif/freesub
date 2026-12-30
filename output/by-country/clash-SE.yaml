@@ -3,9 +3,19 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
+- client-fingerprint: qq
+  flow: xtls-rprx-vision
+  name: 🇸🇪[www.v2nodes.com] vless-SE-1...
+  port: 8443
+  server: sw3.abyssguard.online
+  servername: sw3.abyssguard.online
+  tls: true
+  type: vless
+  udp: true
+  uuid: f4826dca-0f6a-4441-9a04-ec25b016eab5
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 🏳️ ShatakVPN 496787
+  name: 🏳️ ShatakVPN 557889
   port: 443
   reality-opts:
     public-key: T-qDypPpfavzWteKpx1KjpW1USCjkBvNc6mzpRglw00
@@ -16,37 +26,11 @@ proxies:
   type: vless
   udp: true
   uuid: 12f2c5df-affe-48f1-bd49-614288282dd1
-- alterId: 0
-  cipher: auto
-  name: 🏳️ ShatakVPN 200606
-  port: 11371
-  server: 151.247.88.6
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- cipher: aes-256-gcm
-  name: '🇸🇪[www.v2nodes.com] ss-SE-1626... #1'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 151.247.88.63
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇸🇪[www.v2nodes.com] ss-SE-1626...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 151.247.88.9
-  type: ss
-  udp: true
 proxy-groups:
 - name: PROXY
   proxies:
-  - 🏳️ ShatakVPN 496787
-  - 🏳️ ShatakVPN 200606
-  - '🇸🇪[www.v2nodes.com] ss-SE-1626... #1'
-  - 🇸🇪[www.v2nodes.com] ss-SE-1626...
+  - 🇸🇪[www.v2nodes.com] vless-SE-1...
+  - 🏳️ ShatakVPN 557889
   type: select
 rules:
 - MATCH,PROXY
