@@ -3,17 +3,23 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
-- cipher: aes-256-gcm
-  name: 🇫🇷FR_1|1.5MB/s
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.109.228.99
-  type: ss
+- client-fingerprint: chrome
+  name: 🔒 VL-WS-TLS 🇫🇷 FR-15.224.250.59 443
+  network: ws
+  port: 443
+  server: 15.224.250.59
+  servername: aws96-2b5b.ir-learn.com
+  tls: true
+  type: vless
   udp: true
+  uuid: 7122b26b-d44f-4013-84c7-be94e324dea7
+  ws-opts:
+    headers: {}
+    path: /Cpanel/Api/Logs/key=t3btdn8ivej77va5rf87uvm7zrp8vs5k42tdprssm14wd0qv7uvfanc21pkcc17m
 proxy-groups:
 - name: PROXY
   proxies:
-  - 🇫🇷FR_1|1.5MB/s
+  - 🔒 VL-WS-TLS 🇫🇷 FR-15.224.250.59 443
   type: select
 rules:
 - MATCH,PROXY
