@@ -4,24 +4,24 @@ mode: rule
 port: 7890
 proxies:
 - cipher: aes-256-gcm
-  name: 🏳️ ShatakVPN 710924
+  name: 🇦🇺[www.v2nodes.com] ss-AU-1625...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 172.99.190.209
+  server: 158.173.18.209
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 🆔ar14n24b 🔒 SS-TCP-TLS ❔ XX 87ms
+  name: shadowsocks-2182187236
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 172.99.190.111
+  server: 158.173.18.9
   type: ss
   udp: true
 proxy-groups:
 - name: PROXY
   proxies:
-  - 🏳️ ShatakVPN 710924
-  - 🆔ar14n24b 🔒 SS-TCP-TLS ❔ XX 87ms
+  - 🇦🇺[www.v2nodes.com] ss-AU-1625...
+  - shadowsocks-2182187236
   type: select
 rules:
 - MATCH,PROXY

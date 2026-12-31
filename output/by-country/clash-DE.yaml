@@ -4,51 +4,57 @@ mode: rule
 port: 7890
 proxies:
 - client-fingerprint: chrome
-  grpc-opts:
-    grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
-  name: 🔒 VL-GRPC-TLS 🇩🇪 DE-179.254.166.8 443
-  network: grpc
+  flow: xtls-rprx-vision
+  name: 🏳️ ShatakVPN 532148
   port: 443
-  server: 179.254.166.8
-  servername: rankbackoff.cleanfoodshop.org
+  reality-opts:
+    public-key: Gpu6RSskXPDvAR1aCfo8BZigbsdofWjP2oP_nmq0TnE
+    short-id: b7f1063a40
+  server: 31.77.10.49
+  servername: www.nvidia.com
   tls: true
   type: vless
   udp: true
-  uuid: ae63fc82-33cf-4e57-abf1-431067ee54ff
-- cipher: aes-256-gcm
-  name: '🇩🇪[www.v2nodes.com] ss-DE-1626... #1'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 82.153.62.54
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🆔soskeynet 🔒 SS-TCP-TLS 🇩🇪 DE 92ms
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 151.242.31.90
-  type: ss
-  udp: true
-- client-fingerprint: firefox
-  name: 🆔ar14n24b 🔒 VL-WS-N/A ❔ XX 178ms
-  network: ws
+  uuid: ec602fad-a5af-4b6f-91d0-977bf97b1d2f
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🏳️ ShatakVPN 100113
   port: 443
-  server: voucherportal.cleanfoodshop.org
-  servername: voucherportal.cleanfoodshop.org
+  reality-opts:
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+  server: 104.224.47.158
+  servername: mother-earth.fyi
   tls: true
   type: vless
   udp: true
-  uuid: adbd32cd-5086-413b-bb93-66b01ac33f7c
-  ws-opts:
-    headers: {}
-    path: /media/ws/
+  uuid: 67289a8d-0af5-40cb-84ba-8574bf65650e
+- cipher: aes-256-gcm
+  name: 🏳️ ShatakVPN 606068
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 79.127.141.106
+  type: ss
+  udp: true
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: 🆔lrnbymaa 🔒 VL-TCP- ❔ XX 91ms
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 64.204.147.115
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 proxy-groups:
 - name: PROXY
   proxies:
-  - 🔒 VL-GRPC-TLS 🇩🇪 DE-179.254.166.8 443
-  - '🇩🇪[www.v2nodes.com] ss-DE-1626... #1'
-  - 🆔soskeynet 🔒 SS-TCP-TLS 🇩🇪 DE 92ms
-  - 🆔ar14n24b 🔒 VL-WS-N/A ❔ XX 178ms
+  - 🏳️ ShatakVPN 532148
+  - 🏳️ ShatakVPN 100113
+  - 🏳️ ShatakVPN 606068
+  - 🆔lrnbymaa 🔒 VL-TCP- ❔ XX 91ms
   type: select
 rules:
 - MATCH,PROXY
