@@ -1,0 +1,26 @@
+allow-lan: false
+log-level: info
+mode: rule
+port: 7890
+proxies:
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 🏳️ ShatakVPN 492642
+  port: 443
+  reality-opts:
+    public-key: 7hfcirs6-nnlG8lUlMjxMjAkDYYqcTQ68QtZXFy6SWI
+    short-id: 8a554f2a5bffb13f
+  server: 82.41.188.162
+  servername: 11a3aet.al1.safetunn.shop
+  tls: true
+  type: vless
+  udp: true
+  uuid: 3bdb9b1b-7d0f-4ec0-a9b5-e141ea66ce2d
+proxy-groups:
+- name: PROXY
+  proxies:
+  - 🏳️ ShatakVPN 492642
+  type: select
+rules:
+- MATCH,PROXY
+socks-port: 7891
