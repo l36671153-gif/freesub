@@ -1,0 +1,42 @@
+allow-lan: false
+log-level: info
+mode: rule
+port: 7890
+proxies:
+- alterId: 0
+  cipher: auto
+  name: 🏳️ ShatakVPN 716014
+  network: ws
+  port: 80
+  server: 47.86.198.75
+  type: vmess
+  udp: true
+  uuid: f0d3987f-84f5-417d-95ad-2a2f3df2a00c
+  ws-opts:
+    headers:
+      Host: realname.chinatelecomhk.com
+    path: /spn.html
+- cipher: aes-256-gcm
+  name: shadowsocks-2179486683
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.247.44.18
+  type: ss
+  udp: true
+- name: hysteria2-2170929238
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  port: 443
+  server: 202.146.222.89
+  skip-cert-verify: true
+  sni: https%253a%252f%252ft.me%252fclashv8%255cu0001f1e8%255cu0001f1f3
+  type: hysteria2
+proxy-groups:
+- name: PROXY
+  proxies:
+  - 🏳️ ShatakVPN 716014
+  - shadowsocks-2179486683
+  - hysteria2-2170929238
+  type: select
+rules:
+- MATCH,PROXY
+socks-port: 7891
