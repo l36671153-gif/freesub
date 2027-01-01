@@ -1,0 +1,26 @@
+allow-lan: false
+log-level: info
+mode: rule
+port: 7890
+proxies:
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🏳️ ShatakVPN 541263
+  port: 443
+  reality-opts:
+    public-key: c3LqBd6Y42puabvL9Q3IPxGSwhxUke-Mmn9VqlN3ZSc
+    short-id: e268aaad66c7383e
+  server: 130.94.57.31
+  servername: www.ubuntu.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 418e46e0-288d-46d2-9d81-fcc8474ab52c
+proxy-groups:
+- name: PROXY
+  proxies:
+  - 🏳️ ShatakVPN 541263
+  type: select
+rules:
+- MATCH,PROXY
+socks-port: 7891

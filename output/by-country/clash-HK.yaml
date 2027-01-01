@@ -3,39 +3,53 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
+- client-fingerprint: ios
+  flow: xtls-rprx-vision
+  name: 🆔vpnserverrr 🔒 VL-TCP- ❔ XX 184ms
+  port: 443
+  reality-opts:
+    public-key: k3nlGRWkGBxBsj97xuUU2n50Z2tcSpwVwp343h-6f3A
+    short-id: e9d638b375f67e5b
+  server: 209.9.201.184
+  servername: fastcdn.hoyoverse.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 6fd67056-b936-4e7c-bf43-fc4b69c965d8
 - alterId: 0
   cipher: auto
-  name: 🏳️ ShatakVPN 716014
+  name: 🏳️ ShatakVPN 543113
   network: ws
-  port: 80
-  server: 47.86.198.75
+  port: 8566
+  server: 47.242.90.33
+  servername: ven.spread-dev.com
+  tls: true
   type: vmess
   udp: true
-  uuid: f0d3987f-84f5-417d-95ad-2a2f3df2a00c
+  uuid: 213c7cab-7214-4dbd-bb39-3fc149c6787a
   ws-opts:
     headers:
-      Host: realname.chinatelecomhk.com
-    path: /spn.html
-- cipher: aes-256-gcm
-  name: shadowsocks-2179486683
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 151.247.44.18
-  type: ss
+      Host: ven.spread-dev.com
+    path: /b27d73a/
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🏳️ ShatakVPN 559693
+  port: 2053
+  reality-opts:
+    public-key: IUwuvwwZB62A-Due0C3vUEWXNmZD1oizU4LjWBA_rkI
+    short-id: 855e3367
+  server: 16.106.48.199
+  servername: aws.amazon.com
+  tls: true
+  type: vless
   udp: true
-- name: hysteria2-2170929238
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  port: 443
-  server: 202.146.222.89
-  skip-cert-verify: true
-  sni: https%253a%252f%252ft.me%252fclashv8%255cu0001f1e8%255cu0001f1f3
-  type: hysteria2
+  uuid: 8ab86707-6dc1-43bc-8a90-39000f8ee7c0
 proxy-groups:
 - name: PROXY
   proxies:
-  - 🏳️ ShatakVPN 716014
-  - shadowsocks-2179486683
-  - hysteria2-2170929238
+  - 🆔vpnserverrr 🔒 VL-TCP- ❔ XX 184ms
+  - 🏳️ ShatakVPN 543113
+  - 🏳️ ShatakVPN 559693
   type: select
 rules:
 - MATCH,PROXY

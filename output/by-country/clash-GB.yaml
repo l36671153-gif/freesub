@@ -1,0 +1,26 @@
+allow-lan: false
+log-level: info
+mode: rule
+port: 7890
+proxies:
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🆔v2ray1_ng 🔒 VL-TCP- ❔ XX 120ms
+  port: 443
+  reality-opts:
+    public-key: Vihf0PrVFBwFQKhh5j25gjHFrU9OPjJAuvVcxPSmZ3E
+    short-id: a8f46df4
+  server: 194.164.31.175
+  servername: apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 3c82bbe9-ad4c-4c13-a0d7-da693881b02f
+proxy-groups:
+- name: PROXY
+  proxies:
+  - 🆔v2ray1_ng 🔒 VL-TCP- ❔ XX 120ms
+  type: select
+rules:
+- MATCH,PROXY
+socks-port: 7891

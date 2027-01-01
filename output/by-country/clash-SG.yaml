@@ -3,53 +3,73 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
-- client-fingerprint: chrome
+- client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: vless-2212930073
+  name: vless-2176188670
   port: 443
   reality-opts:
-    public-key: PoU5h5MDdFiwPAjLSl0CkT4IKS_-UzfiAajXTerGv00
-    short-id: 52cec7b7cc6880ad
-  server: 163.128.99.186
+    public-key: 2dvgcrQcd_fUuwvazFFZDi-MfTApR90cxoWlNooJl3I
+    short-id: e148f71a25c7f167
+  server: 66.90.116.78
   servername: www.apple.com
   tls: true
   type: vless
   udp: true
-  uuid: 08e8f802-15b1-4874-8ed5-724a869a359e
-- cipher: aes-256-gcm
-  name: shadowsocks-2174909790
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 158.173.142.9
-  type: ss
+  uuid: 29fa207c-e157-4aac-b0fb-1eda28031788
+- alterId: 0
+  cipher: auto
+  name: vmess-2173871773
+  port: 1270
+  server: 178.83.114.17
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
   udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🏳️ ShatakVPN 847583
+  port: 1270
+  server: 178.83.114.44
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: vless-2224584793
+  name: vless-2226301858
+  port: 443
+  reality-opts:
+    public-key: fWP9KP0Wscz-lyLv3xq36KCSM6vdVtvG2zWu66wHZVs
+    short-id: 147ee475565ba91c
+  server: 163.128.98.104
+  servername: www.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: ea4aec36-df85-4369-b8f1-1d8da83ab1c7
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: vless-2188681032
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  server: 91.124.168.16
+  server: 178.83.114.61
   servername: cloudflare.com
   tls: true
   type: vless
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- name: 🏳️ ShatakVPN 621584
-  password: dca14e9f-0501-4b65-b740-b801c09fd80c
-  port: 16435
-  server: 168.138.161.153
-  skip-cert-verify: false
-  sni: zaobasg.890718.xyz
-  type: hysteria2
 proxy-groups:
 - name: PROXY
   proxies:
-  - vless-2212930073
-  - shadowsocks-2174909790
-  - vless-2224584793
-  - 🏳️ ShatakVPN 621584
+  - vless-2176188670
+  - vmess-2173871773
+  - 🏳️ ShatakVPN 847583
+  - vless-2226301858
+  - vless-2188681032
   type: select
 rules:
 - MATCH,PROXY
