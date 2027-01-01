@@ -4,16 +4,24 @@ mode: rule
 port: 7890
 proxies:
 - cipher: aes-256-gcm
-  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #16'
+  name: shadowsocks-2170321900
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 163.8.44.9
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: shadowsocks-2072887492
   password: '123456'
   port: 5555
-  server: 8.216.14.94
+  server: 8.216.9.190
   type: ss
   udp: true
 proxy-groups:
 - name: PROXY
   proxies:
-  - '🇯🇵[www.v2nodes.com] ss-JP-1625... #16'
+  - shadowsocks-2170321900
+  - shadowsocks-2072887492
   type: select
 rules:
 - MATCH,PROXY

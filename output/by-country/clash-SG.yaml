@@ -3,23 +3,23 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
-- client-fingerprint: firefox
+- client-fingerprint: random
   flow: xtls-rprx-vision
-  name: vless-2071085470
-  port: 443
+  name: vless-2231318582
+  port: 52014
   reality-opts:
-    public-key: tF9nKF6amexok5wKbieQ2QRKQI5_ZTFE6MUj1hUBBkY
-    short-id: c940a3b6d60b8611
-  server: 140.245.113.33
-  servername: learn.microsoft.com
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 91.124.168.16
+  servername: cloudflare.com
   tls: true
   type: vless
   udp: true
-  uuid: f4ca59b2-767d-3425-8dfc-95a96a0e6802
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 proxy-groups:
 - name: PROXY
   proxies:
-  - vless-2071085470
+  - vless-2231318582
   type: select
 rules:
 - MATCH,PROXY
