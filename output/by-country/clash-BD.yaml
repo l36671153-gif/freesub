@@ -3,20 +3,17 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
-- alterId: 0
-  cipher: auto
-  name: vmess-2204849581
-  port: 1270
-  server: 155.117.215.8
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
+- cipher: aes-256-gcm
+  name: shadowsocks-2174909742
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 155.117.215.18
+  type: ss
   udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 proxy-groups:
 - name: PROXY
   proxies:
-  - vmess-2204849581
+  - shadowsocks-2174909742
   type: select
 rules:
 - MATCH,PROXY

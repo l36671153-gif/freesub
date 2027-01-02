@@ -3,65 +3,23 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🆔ar14n24b 🔒 VL-TCP- ❔ XX 208ms
-  port: 443
-  reality-opts:
-    public-key: nR5wnQRneBv-NV-NlHhbpbHFdn6JMMQvRXHJLoHk0DE
-    short-id: d073dd2e8fded097
-  server: 46.250.231.137
-  servername: www.ubuntu.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 34e9c1d1-46ff-4561-bb56-4eafa8d3f195
 - client-fingerprint: random
   flow: xtls-rprx-vision
-  name: vless-2150581895
-  port: 443
-  reality-opts:
-    public-key: lRT7oW-CFYOSZ6xr-e3vF4eMb1ieDO05vTpO0CA18wI
-    short-id: 3694f3a8e358a29d
-  server: 66.90.116.135
-  servername: www.apple.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 6b9aec02-7ea9-4760-bbfa-738341571e01
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: vless-2194716706
+  name: vless-2231318582
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  server: 178.83.114.25
+  server: 91.124.168.16
   servername: cloudflare.com
   tls: true
   type: vless
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: vless-2071085470
-  port: 443
-  reality-opts:
-    public-key: tF9nKF6amexok5wKbieQ2QRKQI5_ZTFE6MUj1hUBBkY
-    short-id: c940a3b6d60b8611
-  server: 140.245.113.33
-  servername: learn.microsoft.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: f4ca59b2-767d-3425-8dfc-95a96a0e6802
 proxy-groups:
 - name: PROXY
   proxies:
-  - 🆔ar14n24b 🔒 VL-TCP- ❔ XX 208ms
-  - vless-2150581895
-  - vless-2194716706
-  - vless-2071085470
+  - vless-2231318582
   type: select
 rules:
 - MATCH,PROXY

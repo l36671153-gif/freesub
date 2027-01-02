@@ -3,35 +3,54 @@ log-level: info
 mode: rule
 port: 7890
 proxies:
+- cipher: aes-256-gcm
+  name: 🏳️ ShatakVPN 420393
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.242.31.126
+  type: ss
+  udp: true
 - client-fingerprint: chrome
-  name: 🏳️ ShatakVPN 538075
-  port: 443
-  reality-opts:
-    public-key: lneTk9CP66okHF_VgXVaSj_QNpRzEmvrAmRxmux5JVU
-    short-id: 08485ad122fafbd5
-  server: 82.24.154.22
-  servername: f3b21at.de23.hopnode.icu
+  name: 🔒 VL-WS-TLS 🏴‍☠️ NA-188.114.97.6 2083
+  network: ws
+  port: 2083
+  server: 188.114.97.6
+  servername: site.check-looks.space
   tls: true
   type: vless
   udp: true
-  uuid: 0381455c-bfd2-44f0-8537-127e168a04a1
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  ws-opts:
+    headers:
+      Host: site.check-looks.space
+    path: /
 - client-fingerprint: chrome
-  name: 🏳️ ShatakVPN 588986
+  flow: xtls-rprx-vision
+  name: 🏳️ ShatakVPN 186831
   port: 443
   reality-opts:
-    public-key: jfPQXsfvAIZNCDFvW_W3n3Akt6HJv1GD6XaWSApmPGk
-    short-id: 3d6eb45b18abfd6a
-  server: 83.243.86.189
-  servername: www.tradingview.com
+    public-key: YURKlEQ3rap4KOXXGsVFZyYev2oDU2gCEbNTXPdKWRY
+    short-id: abcdef
+  server: 45.129.242.56
+  servername: www.cloudflare.com
   tls: true
   type: vless
   udp: true
-  uuid: cd78f948-69a7-43e6-b1b3-fa09eba50d5d
+  uuid: ebdfaf99-41d8-4e48-8196-d54510ffb556
+- cipher: aes-256-gcm
+  name: 🇩🇪[www.v2nodes.com] ss-DE-1627...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 152.233.20.235
+  type: ss
+  udp: true
 proxy-groups:
 - name: PROXY
   proxies:
-  - 🏳️ ShatakVPN 538075
-  - 🏳️ ShatakVPN 588986
+  - 🏳️ ShatakVPN 420393
+  - 🔒 VL-WS-TLS 🏴‍☠️ NA-188.114.97.6 2083
+  - 🏳️ ShatakVPN 186831
+  - 🇩🇪[www.v2nodes.com] ss-DE-1627...
   type: select
 rules:
 - MATCH,PROXY
