@@ -1,0 +1,38 @@
+allow-lan: false
+log-level: info
+mode: rule
+port: 7890
+proxies:
+- client-fingerprint: chrome
+  name: 🏳️ ShatakVPN 538075
+  port: 443
+  reality-opts:
+    public-key: lneTk9CP66okHF_VgXVaSj_QNpRzEmvrAmRxmux5JVU
+    short-id: 08485ad122fafbd5
+  server: 82.24.154.22
+  servername: f3b21at.de23.hopnode.icu
+  tls: true
+  type: vless
+  udp: true
+  uuid: 0381455c-bfd2-44f0-8537-127e168a04a1
+- client-fingerprint: chrome
+  name: 🏳️ ShatakVPN 588986
+  port: 443
+  reality-opts:
+    public-key: jfPQXsfvAIZNCDFvW_W3n3Akt6HJv1GD6XaWSApmPGk
+    short-id: 3d6eb45b18abfd6a
+  server: 83.243.86.189
+  servername: www.tradingview.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: cd78f948-69a7-43e6-b1b3-fa09eba50d5d
+proxy-groups:
+- name: PROXY
+  proxies:
+  - 🏳️ ShatakVPN 538075
+  - 🏳️ ShatakVPN 588986
+  type: select
+rules:
+- MATCH,PROXY
+socks-port: 7891
